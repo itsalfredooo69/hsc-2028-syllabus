@@ -1,218 +1,2355 @@
 {
-  "batch": "HSC 2028",
-  "stream": "Science",
-  "academicYear": "2026–2027",
+  "packId": "hsc-bd-full-2026-27-science",
+  "version": "1.0.0",
+  "verifiedSource": "NCTB Official Full Syllabus",
+  "batchLabel": "HSC Full Syllabus (Science + Compulsory)",
   "subjects": [
     {
-      "id": "physics",
-      "name": "Physics",
-      "nameBn": "পদার্থবিজ্ঞান",
-      "code": "174",
-      "papers": [
+      "id": "ban-1",
+      "code": "101",
+      "stream": "compulsory",
+      "nameBn": "বাংলা ১ম পত্র (সাহিত্যপাঠ ও সহপাঠ)",
+      "nameEn": "Bangla 1st Paper (Sahityapath & Sohopath)",
+      "paper": 1,
+      "marks": { "cq": 70, "mcq": 30, "practical": 0, "total": 100 },
+      "chapters": [
         {
-          "id": "physics-1st",
-          "subjectId": "physics",
-          "paperNumber": 1,
-          "title": "Physics 1st Paper",
-          "titleBn": "পদার্থবিজ্ঞান ১ম পত্র",
-          "code": "174",
-          "chapters": [
-            {
-              "id": "phy-1-ch-1",
-              "number": 1,
-              "title": "Physical World and Measurement",
-              "titleBn": "ভৌত জগৎ ও পরিমাপ",
-              "topics": [
-                {
-                  "id": "phy-1-ch-1-t-1",
-                  "title": "Scope of Physics & Fundamental Forces",
-                  "titleBn": "পদার্থবিজ্ঞানের পরিসর ও মৌলিক বল"
-                },
-                {
-                  "id": "phy-1-ch-1-t-2",
-                  "title": "Physical Quantities, SI Units & Dimensions",
-                  "titleBn": "ভৌত রাশি, এসআই একক ও মাত্রা বিশ্লেষণ"
-                },
-                {
-                  "id": "phy-1-ch-1-t-3",
-                  "title": "Vernier Calipers & Screw Gauge Measurements",
-                  "titleBn": "ভার্নিয়ার ক্যালিপার্স ও স্ক্রু গজের সাহায্যে পরিমাপ"
-                },
-                {
-                  "id": "phy-1-ch-1-t-4",
-                  "title": "Measurement Errors, Percentage Error & Significant Figures",
-                  "titleBn": "পরিমাপের ত্রুটি, শতকরা ত্রুটি ও তাৎপর্যপূর্ণ অঙ্ক"
-                }
-              ]
-            },
-            {
-              "id": "phy-1-ch-2",
-              "number": 2,
-              "title": "Vector",
-              "titleBn": "ভেক্টর",
-              "topics": [
-                {
-                  "id": "phy-1-ch-2-t-1",
-                  "title": "Scalar vs Vector & Types of Vectors",
-                  "titleBn": "স্কেলার ও ভেক্টর রাশি এবং বিভিন্ন প্রকার ভেক্টর"
-                },
-                {
-                  "id": "phy-1-ch-2-t-2",
-                  "title": "Parallelogram Law & Vector Resolution",
-                  "titleBn": "ভেক্টর যোগের সামান্তরিক সূত্র ও উপাংশে বিভাজন"
-                },
-                {
-                  "id": "phy-1-ch-2-t-3",
-                  "title": "River-Boat & Rain-Umbrella Relative Velocity",
-                  "titleBn": "নদী-নৌকা ও বৃষ্টি-ছাতা সংক্রান্ত আপেক্ষিক বেগ"
-                },
-                {
-                  "id": "phy-1-ch-2-t-4",
-                  "title": "Dot Product & Cross Product Applications",
-                  "titleBn": "স্কেলার গুণন (ডট) ও ভেক্টর গুণন (ক্রস)"
-                },
-                {
-                  "id": "phy-1-ch-2-t-5",
-                  "title": "Vector Calculus: Gradient, Divergence & Curl",
-                  "titleBn": "ভেক্টর ক্যালকুলাস: গ্রেডিয়েন্ট, ডাইভারজেন্স ও কার্ল"
-                }
-              ]
-            },
-            {
-              "id": "phy-1-ch-3",
-              "number": 3,
-              "title": "Dynamics",
-              "titleBn": "গতিবিদ্যা",
-              "topics": [
-                {
-                  "id": "phy-1-ch-3-t-1",
-                  "title": "Reference Frame, Position, Velocity & Acceleration Graphs",
-                  "titleBn": "প্রসঙ্গ কাঠামো এবং সরণ-বেগ-ত্বরণ লেখচিত্র"
-                },
-                {
-                  "id": "phy-1-ch-3-t-2",
-                  "title": "Equations of Uniformly Accelerated Linear Motion",
-                  "titleBn": "সুষম ত্বরণে রৈখিক গতির সমীকরণসমূহ"
-                },
-                {
-                  "id": "phy-1-ch-3-t-3",
-                  "title": "Projectile Motion: Range, Max Height & Trajectory",
-                  "titleBn": "প্রাসের গতি: পাল্লা, সর্বাধিক উচ্চতা ও গতিপথ"
-                },
-                {
-                  "id": "phy-1-ch-3-t-4",
-                  "title": "Uniform Circular Motion & Centripetal Acceleration",
-                  "titleBn": "সুষম বৃত্তাকার গতি ও কেন্দ্রমুখী ত্বরণ"
-                }
-              ]
-            }
+          "id": "ban-1-ch-1",
+          "number": 1,
+          "titleBn": "গদ্য: বাঙ্গালার নব্য লেখকদিগের প্রতি নিবেদন — বঙ্কিমচন্দ্র চট্টোপাধ্যায়",
+          "titleEn": "Prose: Bangalar Nabya Lekhakdiger Prati Nibedan — Bankimchandra Chattopadhyay",
+          "recommendedClass": "XI",
+          "estimatedHours": 4,
+          "topics": [
+            { "id": "ban-1-ch-1-t1", "titleBn": "বঙ্কিমচন্দ্র চট্টোপাধ্যায়ের সাহিত্যিক পরিচিতি ও 'বিবিধ প্রবন্ধ' প্রেক্ষাপট", "weight": "medium" },
+            { "id": "ban-1-ch-1-t2", "titleBn": "সাধুরীতি ও প্রবন্ধের ১৩টি মূল নির্দেশনা পাঠ ও শব্দার্থ", "weight": "high" },
+            { "id": "ban-1-ch-1-t3", "titleBn": "সাহিত্য রচনার আদর্শ: সত্য, সৌন্দর্য ও মানবকল্যাণ বনাম যশ-অর্থলোভ", "weight": "high" },
+            { "id": "ban-1-ch-1-t4", "titleBn": "গুরুত্বপূর্ণ উক্তি ও সৃজনশীল-বহুনির্বাচনি প্রশ্ন অনুশীলন", "weight": "medium" }
+          ]
+        },
+        {
+          "id": "ban-1-ch-2",
+          "number": 2,
+          "titleBn": "গদ্য: অপরিচিতা — রবীন্দ্রনাথ ঠাকুর",
+          "titleEn": "Prose: Oporichita — Rabindranath Tagore",
+          "recommendedClass": "XI",
+          "estimatedHours": 6,
+          "topics": [
+            { "id": "ban-1-ch-2-t1", "titleBn": "রবীন্দ্রনাথ ঠাকুরের ছোটগল্পের ধারা ও 'সবুজপত্র' প্রকাশকাল প্রেক্ষাপট", "weight": "medium" },
+            { "id": "ban-1-ch-2-t2", "titleBn": "মূলপাঠ, শব্দার্থ ও টীকা (কল্যাণী, অনুপম, মামা ও শম্ভুনাথ সেন)", "weight": "high" },
+            { "id": "ban-1-ch-2-t3", "titleBn": "যৌতুক প্রথা ও পিতৃতান্ত্রিক সমাজের সমালোচনা এবং নারীর আত্মমর্যাদাবোধ", "weight": "high" },
+            { "id": "ban-1-ch-2-t4", "titleBn": "উত্তম পুরুষের জবানিতে চরিত্র বিশ্লেষণ ও সৃজনশীল-MCQ অনুশীলন", "weight": "high" }
+          ]
+        },
+        {
+          "id": "ban-1-ch-3",
+          "number": 3,
+          "titleBn": "গদ্য: সাহিত্যে খেলা — প্রমথ চৌধুরী",
+          "titleEn": "Prose: Sahitye Khela — Pramatha Chaudhuri",
+          "recommendedClass": "XI",
+          "estimatedHours": 5,
+          "topics": [
+            { "id": "ban-1-ch-3-t1", "titleBn": "প্রমথ চৌধুরী (বীরবল) পরিচিতি ও চলিত গদ্যরীতি প্রবর্তনে অবদান", "weight": "medium" },
+            { "id": "ban-1-ch-3-t2", "titleBn": "প্রবন্ধের মূলপাঠ, দার্শনিক ও পৌরাণিক অনুষঙ্গ এবং শব্দার্থ", "weight": "high" },
+            { "id": "ban-1-ch-3-t3", "titleBn": "সাহিত্যের উদ্দেশ্য: শিক্ষাদান বনাম আনন্দদান (কলাকৈবল্যবাদ)", "weight": "high" },
+            { "id": "ban-1-ch-3-t4", "titleBn": "যুক্তিবাদী গদ্যশৈলী ও সৃজনশীল-MCQ বিশ্লেষণ", "weight": "medium" }
+          ]
+        },
+        {
+          "id": "ban-1-ch-4",
+          "number": 4,
+          "titleBn": "গদ্য: বিলাসী — শরৎচন্দ্র চট্টোপাধ্যায়",
+          "titleEn": "Prose: Bilashi — Sarat Chandra Chattopadhyay",
+          "recommendedClass": "XI",
+          "estimatedHours": 5,
+          "topics": [
+            { "id": "ban-1-ch-4-t1", "titleBn": "শরৎচন্দ্র চট্টোপাধ্যায় পরিচিতি ও কথাসাহিত্যে মানবতাবাদ", "weight": "medium" },
+            { "id": "ban-1-ch-4-t2", "titleBn": "গল্পের মূলপাঠ, ন্যাড়া-মৃত্যুঞ্জয়-বিলাসীর কাহিনি ও শব্দার্থ", "weight": "high" },
+            { "id": "ban-1-ch-4-t3", "titleBn": "রক্ষণশীল সমাজ, জাতপাত-কুসংস্কার ও প্রেমের মহিমা বিশ্লেষণ", "weight": "high" },
+            { "id": "ban-1-ch-4-t4", "titleBn": "গুরুত্বপূর্ণ অনুধাবনমূলক লাইন ও সৃজনশীল-MCQ চর্চা", "weight": "high" }
+          ]
+        },
+        {
+          "id": "ban-1-ch-5",
+          "number": 5,
+          "titleBn": "গদ্য: অর্ধাঙ্গী — রোকেয়া সাখাওয়াত হোসেন",
+          "titleEn": "Prose: Ardhangi — Rokeya Sakhawat Hossain",
+          "recommendedClass": "XI",
+          "estimatedHours": 5,
+          "topics": [
+            { "id": "ban-1-ch-5-t1", "titleBn": "রোকেয়া সাখাওয়াত হোসেনের জীবনকর্ম ও 'মতিচূর' প্রথম খণ্ডের প্রেক্ষাপট", "weight": "medium" },
+            { "id": "ban-1-ch-5-t2", "titleBn": "মূলপাঠ, ব্যঙ্গাত্মক ভাষাশৈলী ও ঐতিহাসিক-পৌরাণিক শব্দার্থ", "weight": "high" },
+            { "id": "ban-1-ch-5-t3", "titleBn": "নারী-পুরুষের সমঅধিকার, স্ত্রীশিক্ষা ও মানসিক দাসত্ব মোচনের আহ্বান", "weight": "high" },
+            { "id": "ban-1-ch-5-t4", "titleBn": "গুরুত্বপূর্ণ উদ্ধৃতি ব্যাখ্যা ও সৃজনশীল-MCQ অনুশীলন", "weight": "medium" }
+          ]
+        },
+        {
+          "id": "ban-1-ch-6",
+          "number": 6,
+          "titleBn": "গদ্য: যৌবনের গান — কাজী নজরুল ইসলাম",
+          "titleEn": "Prose: Jouboner Gaan — Kazi Nazrul Islam",
+          "recommendedClass": "XI",
+          "estimatedHours": 5,
+          "topics": [
+            { "id": "ban-1-ch-6-t1", "titleBn": "কাজী নজরুল ইসলামের প্রবন্ধ সাহিত্য ও সিরাজগঞ্জে প্রদত্ত অভিভাষণ প্রেক্ষাপট", "weight": "medium" },
+            { "id": "ban-1-ch-6-t2", "titleBn": "মূলপাঠ, শব্দার্থ ও পৌরাণিক-ঐতিহাসিক উপমা বিশ্লেষণ", "weight": "high" },
+            { "id": "ban-1-ch-6-t3", "titleBn": "তারুণ্য ও যৌবনশক্তির জয়গান এবং জরা-সংকীর্ণতার বিরুদ্ধে প্রতিবাদ", "weight": "high" },
+            { "id": "ban-1-ch-6-t4", "titleBn": "অভিভাষণের বক্তব্যপ্রবাহ ও সৃজনশীল-MCQ চর্চা", "weight": "medium" }
+          ]
+        },
+        {
+          "id": "ban-1-ch-7",
+          "number": 7,
+          "titleBn": "গদ্য: জীবন ও বৃক্ষ — মোতাহের হোসেন চৌধুরী",
+          "titleEn": "Prose: Jibon o Brikkho — Motaher Hossain Chowdhury",
+          "recommendedClass": "XII",
+          "estimatedHours": 5,
+          "topics": [
+            { "id": "ban-1-ch-7-t1", "titleBn": "মোতাহের হোসেন চৌধুরী পরিচিতি ও 'সংস্কৃতি কথা' প্রবন্ধগ্রন্থ", "weight": "medium" },
+            { "id": "ban-1-ch-7-t2", "titleBn": "মূলপাঠ, দার্শনিক শব্দার্থ ও রবীন্দ্রনাথ-প্রমথ চৌধুরী প্রসঙ্গ", "weight": "high" },
+            { "id": "ban-1-ch-7-t3", "titleBn": "বৃক্ষের নীরব সাধনা, সৃজনশীলতা ও মানবজীবনের সার্থকতার প্রতীকী তুলনা", "weight": "high" },
+            { "id": "ban-1-ch-7-t4", "titleBn": "গুরুত্বপূর্ণ অনুধাবন লাইন ও সৃজনশীল-MCQ অনুশীলন", "weight": "medium" }
+          ]
+        },
+        {
+          "id": "ban-1-ch-8",
+          "number": 8,
+          "titleBn": "গদ্য: গন্তব্য কাবুল — সৈয়দ মুজতবা আলী",
+          "titleEn": "Prose: Gantobbo Kabul — Syed Mujtaba Ali",
+          "recommendedClass": "XII",
+          "estimatedHours": 5,
+          "topics": [
+            { "id": "ban-1-ch-8-t1", "titleBn": "সৈয়দ মুজতবা আলীর ভ্রমণসাহিত্য ও 'দেশে বিদেশে' গ্রন্থের প্রেক্ষাপট", "weight": "medium" },
+            { "id": "ban-1-ch-8-t2", "titleBn": "মূলপাঠ, আফগানিস্তানের ভৌগোলিক-সাংস্কৃতিক শব্দার্থ ও হাস্যরস", "weight": "high" },
+            { "id": "ban-1-ch-8-t3", "titleBn": "আবদুর রহমান চরিত্র, আফগান আতিথেয়তা ও ভ্রমণকাহিনির শিল্পরূপ", "weight": "high" },
+            { "id": "ban-1-ch-8-t4", "titleBn": "তথ্যভিত্তিক MCQ ও সৃজনশীল প্রয়োগ অনুশীলন", "weight": "medium" }
+          ]
+        },
+        {
+          "id": "ban-1-ch-9",
+          "number": 9,
+          "titleBn": "গদ্য: মাসি-পিসি — মানিক বন্দ্যোপাধ্যায়",
+          "titleEn": "Prose: Mashi-Pishi — Manik Bandopadhyay",
+          "recommendedClass": "XII",
+          "estimatedHours": 6,
+          "topics": [
+            { "id": "ban-1-ch-9-t1", "titleBn": "মানিক বন্দ্যোপাধ্যায় পরিচিতি ও ১৯৪৩-এর দুর্ভিক্ষ-পটভূমি", "weight": "medium" },
+            { "id": "ban-1-ch-9-t2", "titleBn": "মূলপাঠ, আঞ্চলিক সংলাপ ও শব্দার্থ (মাসি, পিসি, আহ্লাদী, জগু, গোকুল)", "weight": "high" },
+            { "id": "ban-1-ch-9-t3", "titleBn": "নারীর অস্তিত্ব-সংগ্রাম, দারিদ্র্য ও সামাজিক নিপীড়নের বিরুদ্ধে ঐক্যবদ্ধ প্রতিরোধ", "weight": "high" },
+            { "id": "ban-1-ch-9-t4", "titleBn": "প্রতীকী তাৎপর্য ও সৃজনশীল-MCQ অনুশীলন", "weight": "high" }
+          ]
+        },
+        {
+          "id": "ban-1-ch-10",
+          "number": 10,
+          "titleBn": "গদ্য: কপিলদাস মুর্মুর শেষ কাজ — শওকত আলী",
+          "titleEn": "Prose: Kapildas Murmur Shesh Kaj — Shawkat Ali",
+          "recommendedClass": "XII",
+          "estimatedHours": 5,
+          "topics": [
+            { "id": "ban-1-ch-10-t1", "titleBn": "কথাসাহিত্যিক শওকত আলী পরিচিতি ও 'লেলিহান সাধ' গ্রন্থের প্রেক্ষাপট", "weight": "medium" },
+            { "id": "ban-1-ch-10-t2", "titleBn": "মূলপাঠ, সাঁওতালি জীবনধারা ও আঞ্চলিক শব্দার্থ", "weight": "high" },
+            { "id": "ban-1-ch-10-t3", "titleBn": "কপিলদাস মুর্মু চরিত্র, ভূমির অধিকার ও প্রবীণের আত্মত্যাগী সংগ্রাম", "weight": "high" },
+            { "id": "ban-1-ch-10-t4", "titleBn": "নৃতাত্ত্বিক চেতনা ও সৃজনশীল-MCQ অনুশীলন", "weight": "medium" }
+          ]
+        },
+        {
+          "id": "ban-1-ch-11",
+          "number": 11,
+          "titleBn": "গদ্য: নেকলেস — গী দ্য মোপাসাঁ",
+          "titleEn": "Prose: Necklace — Guy de Maupassant",
+          "recommendedClass": "XII",
+          "estimatedHours": 5,
+          "topics": [
+            { "id": "ban-1-ch-11-t1", "titleBn": "গী দ্য মোপাসাঁর বিশ্বসাহিত্য পরিচিতি ও অনুবাদ-রূপান্তর (পূর্ণেন্দু দস্তিদার)", "weight": "medium" },
+            { "id": "ban-1-ch-11-t2", "titleBn": "মূলপাঠ ও ফরাসি সমাজ-পরিবেশের শব্দার্থ (মাতিলদা, লোইসেল, ফোরস্টিয়ার)", "weight": "high" },
+            { "id": "ban-1-ch-11-t3", "titleBn": "মিথ্যা অহমিকা, উচ্চাকাঙ্ক্ষা বনাম নিয়তির নির্মম পরিহাস ও চমকপ্রদ সমাপ্তি", "weight": "high" },
+            { "id": "ban-1-ch-11-t4", "titleBn": "গল্পের মনস্তাত্ত্বিক বিশ্লেষণ ও সৃজনশীল-MCQ চর্চা", "weight": "high" }
+          ]
+        },
+        {
+          "id": "ban-1-ch-12",
+          "number": 12,
+          "titleBn": "গদ্য: রেইনকোট — আখতারুজ্জামান ইলিয়াস",
+          "titleEn": "Prose: Raincoat — Akhtaruzzaman Elias",
+          "recommendedClass": "XII",
+          "estimatedHours": 6,
+          "topics": [
+            { "id": "ban-1-ch-12-t1", "titleBn": "আখতারুজ্জামান ইলিয়াসের কথাশিল্প ও ১৯৭১-এর মুক্তিযুদ্ধ পটভূমি", "weight": "medium" },
+            { "id": "ban-1-ch-12-t2", "titleBn": "মূলপাঠ, শব্দার্থ ও ঐতিহাসিক অনুষঙ্গ (নুরুল হুদা, মিন্টু, আসমা, ইসহাক)", "weight": "high" },
+            { "id": "ban-1-ch-12-t3", "titleBn": "রেইনকোটের প্রতীকী উষ্ণতা ও ভীতু শিক্ষকের অন্তর্গত রূপান্তর-দেশপ্রেম", "weight": "high" },
+            { "id": "ban-1-ch-12-t4", "titleBn": "স্তরে স্তরে ব্যঙ্গচিত্রণ ও সৃজনশীল-MCQ অনুশীলন", "weight": "high" }
+          ]
+        },
+        {
+          "id": "ban-1-ch-13",
+          "number": 13,
+          "titleBn": "কবিতা: ঋতু বর্ণন — আলাওল",
+          "titleEn": "Poem: Ritu Bornon — Alaol",
+          "recommendedClass": "XI",
+          "estimatedHours": 4,
+          "topics": [
+            { "id": "ban-1-ch-13-t1", "titleBn": "মধ্যযুগের কবি সৈয়দ আলাওল পরিচিতি ও 'পদ্মাবতী' কাব্য প্রেক্ষাপট", "weight": "medium" },
+            { "id": "ban-1-ch-13-t2", "titleBn": "মূলপাঠ, পয়ার ছন্দ ও মধ্যযুগীয় বাংলা শব্দার্থ-টীকা", "weight": "high" },
+            { "id": "ban-1-ch-13-t3", "titleBn": "ষড়ঋতুর বৈচিত্র্যময় প্রকৃতিচিত্র ও মানবিক অনুভবের মেলবন্ধন", "weight": "high" },
+            { "id": "ban-1-ch-13-t4", "titleBn": "গুরুত্বপূর্ণ চরণ ব্যাখ্যা ও MCQ অনুশীলন", "weight": "medium" }
+          ]
+        },
+        {
+          "id": "ban-1-ch-14",
+          "number": 14,
+          "titleBn": "কবিতা: বিভীষণের প্রতি মেঘনাদ — মাইকেল মধুসূদন দত্ত",
+          "titleEn": "Poem: Bibhishoner Prati Meghnad — Michael Madhusudan Dutt",
+          "recommendedClass": "XI",
+          "estimatedHours": 6,
+          "topics": [
+            { "id": "ban-1-ch-14-t1", "titleBn": "মাইকেল মধুসূদন দত্ত, 'মেঘনাদবধ কাব্য' (ষষ্ঠ সর্গ) ও অমিত্রাক্ষর ছন্দ", "weight": "high" },
+            { "id": "ban-1-ch-14-t2", "titleBn": "পৌরাণিক চরিত্র (রাম, রাবণ, লক্ষ্মণ, মেঘনাদ, বিভীষণ) ও কঠিন শব্দার্থ", "weight": "high" },
+            { "id": "ban-1-ch-14-t3", "titleBn": "দেশপ্রেম, ভ্রাতৃদ্রোহিতার প্রতি ধিক্কার ও মেঘনাদের যুক্তিনিষ্ঠ প্রতিবাদ", "weight": "high" },
+            { "id": "ban-1-ch-14-t4", "titleBn": "নাটকীয় সংলাপ বিশ্লেষণ ও সৃজনশীল-MCQ অনুশীলন", "weight": "high" }
+          ]
+        },
+        {
+          "id": "ban-1-ch-15",
+          "number": 15,
+          "titleBn": "কবিতা: সোনার তরী — রবীন্দ্রনাথ ঠাকুর",
+          "titleEn": "Poem: Sonar Tori — Rabindranath Tagore",
+          "recommendedClass": "XI",
+          "estimatedHours": 5,
+          "topics": [
+            { "id": "ban-1-ch-15-t1", "titleBn": "রবীন্দ্রনাথ ঠাকুরের কাব্যধারা, 'সোনার তরী' কাব্য ও শিলাইদহ-পদ্মার পটভূমি", "weight": "medium" },
+            { "id": "ban-1-ch-15-t2", "titleBn": "মূলপাঠ, মাত্রাবৃত্ত ছন্দ ও প্রতীকী শব্দার্থ (কৃষক, সোনার ধান, সোনার তরী, মাঝি)", "weight": "high" },
+            { "id": "ban-1-ch-15-t3", "titleBn": "মহাকালের নির্মোহ স্রোতে কর্ম টিকে থাকা ও ব্যক্তির নিঃসঙ্গ বিলীন হওয়ার জীবনদর্শন", "weight": "high" },
+            { "id": "ban-1-ch-15-t4", "titleBn": "রূপক ও প্রতীকী ব্যাখ্যা এবং সৃজনশীল-MCQ চর্চা", "weight": "high" }
+          ]
+        },
+        {
+          "id": "ban-1-ch-16",
+          "number": 16,
+          "titleBn": "কবিতা: বিদ্রোহী — কাজী নজরুল ইসলাম",
+          "titleEn": "Poem: Bidrohi — Kazi Nazrul Islam",
+          "recommendedClass": "XI",
+          "estimatedHours": 6,
+          "topics": [
+            { "id": "ban-1-ch-16-t1", "titleBn": "কাজী নজরুল ইসলাম, 'অগ্নি-বীণা' কাব্য ও 'বিজলী' পত্রিকায় প্রকাশের ইতিহাস", "weight": "medium" },
+            { "id": "ban-1-ch-16-t2", "titleBn": "হিন্দু-মুসলিম-গ্রিক পুরাণ ও ঐতিহাসিক অনুষঙ্গ এবং কঠিন শব্দার্থ", "weight": "high" },
+            { "id": "ban-1-ch-16-t3", "titleBn": "অন্যায়-শোষণ-পরাধীনতার বিরুদ্ধে চিরবিদ্রোহ ও মানবাত্মার জাগরণ", "weight": "high" },
+            { "id": "ban-1-ch-16-t4", "titleBn": "ধ্বনিময়তা, কাব্যিক অলংকার ও সৃজনশীল-MCQ অনুশীলন", "weight": "high" }
+          ]
+        },
+        {
+          "id": "ban-1-ch-17",
+          "number": 17,
+          "titleBn": "কবিতা: সুচেতনা — জীবনানন্দ দাশ",
+          "titleEn": "Poem: Suchetona — Jibanananda Das",
+          "recommendedClass": "XI",
+          "estimatedHours": 5,
+          "topics": [
+            { "id": "ban-1-ch-17-t1", "titleBn": "জীবনানন্দ দাশের কাব্যভুবন ও 'বনলতা সেন' কাব্যগ্রন্থের প্রেক্ষাপট", "weight": "medium" },
+            { "id": "ban-1-ch-17-t2", "titleBn": "মূলপাঠ, চিত্রকল্প ও প্রতীকী শব্দার্থ (সুচেতনা, দারুচিনি দ্বীপ, রৌদ্র)", "weight": "high" },
+            { "id": "ban-1-ch-17-t3", "titleBn": "আধুনিক মানুষের ক্লান্তি ও সংকট পেরিয়ে শুভবোধ-কল্যাণময় পৃথিবীর প্রত্যাশা", "weight": "high" },
+            { "id": "ban-1-ch-17-t4", "titleBn": "গভীর দার্শনিক চরণ বিশ্লেষণ ও সৃজনশীল-MCQ অনুশীলন", "weight": "medium" }
+          ]
+        },
+        {
+          "id": "ban-1-ch-18",
+          "number": 18,
+          "titleBn": "কবিতা: প্রতিদান — জসীমউদ্দীন",
+          "titleEn": "Poem: Protidan — Jasimuddin",
+          "recommendedClass": "XI",
+          "estimatedHours": 4,
+          "topics": [
+            { "id": "ban-1-ch-18-t1", "titleBn": "পল্লিকবি জসীমউদ্দীন পরিচিতি ও 'বালুচর' কাব্যগ্রন্থ", "weight": "medium" },
+            { "id": "ban-1-ch-18-t2", "titleBn": "মূলপাঠ, মাত্রাবৃত্ত ছন্দ, অন্ত্যমিল ও গ্রামীণ শব্দার্থ", "weight": "high" },
+            { "id": "ban-1-ch-18-t3", "titleBn": "অনিষ্টকারীর প্রতি প্রতিহিংসার বদলে ভালোবাসা ও ক্ষমাশীলতার মানবিক আদর্শ", "weight": "high" },
+            { "id": "ban-1-ch-18-t4", "titleBn": "চরণ-ব্যাখ্যা ও সৃজনশীল-MCQ অনুশীলন", "weight": "medium" }
+          ]
+        },
+        {
+          "id": "ban-1-ch-19",
+          "number": 19,
+          "titleBn": "কবিতা: তাহারেই পড়ে মনে — সুফিয়া কামাল",
+          "titleEn": "Poem: Taharei Pore Mone — Sufia Kamal",
+          "recommendedClass": "XII",
+          "estimatedHours": 4,
+          "topics": [
+            { "id": "ban-1-ch-19-t1", "titleBn": "বেগম সুফিয়া কামাল পরিচিতি ও 'সাঁঝের মায়া' কাব্যগ্রন্থের পটভূমি", "weight": "medium" },
+            { "id": "ban-1-ch-19-t2", "titleBn": "নাটকীয় সংলাপধর্মী গঠন, অক্ষরবৃত্ত ছন্দ ও শব্দার্থ", "weight": "high" },
+            { "id": "ban-1-ch-19-t3", "titleBn": "প্রকৃতি ও মানবমনের সম্পর্ক এবং প্রিয়জন হারানোর বেদনায় কবিহৃদয়ের শূন্যতা", "weight": "high" },
+            { "id": "ban-1-ch-19-t4", "titleBn": "কবি-ভক্ত সংলাপ বিশ্লেষণ ও সৃজনশীল-MCQ চর্চা", "weight": "high" }
+          ]
+        },
+        {
+          "id": "ban-1-ch-20",
+          "number": 20,
+          "titleBn": "কবিতা: পদ্মা — ফররুখ আহমদ",
+          "titleEn": "Poem: Padma — Farrukh Ahmad",
+          "recommendedClass": "XII",
+          "estimatedHours": 4,
+          "topics": [
+            { "id": "ban-1-ch-20-t1", "titleBn": "ফররুখ আহমদ পরিচিতি, সনেট আঙ্গিক ও 'হাতেম তায়ী' কাব্য-পরিপ্রেক্ষিত", "weight": "medium" },
+            { "id": "ban-1-ch-20-t2", "titleBn": "চতুর্দশপদী কবিতার গঠন (অষ্টক ও ষটক), ছন্দ ও শব্দার্থ", "weight": "high" },
+            { "id": "ban-1-ch-20-t3", "titleBn": "পদ্মার প্রলয়ঙ্করী ধ্বংসলীলা বনাম জীবনদায়ী কল্যাণময়ী সত্তার দ্বৈত রূপ", "weight": "high" },
+            { "id": "ban-1-ch-20-t4", "titleBn": "শব্দচিত্র ও সৃজনশীল-MCQ অনুশীলন", "weight": "medium" }
+          ]
+        },
+        {
+          "id": "ban-1-ch-21",
+          "number": 21,
+          "titleBn": "কবিতা: আঠারো বছর বয়স — সুকান্ত ভট্টাচার্য",
+          "titleEn": "Poem: Atharo Bochor Boyos — Sukanta Bhattacharya",
+          "recommendedClass": "XII",
+          "estimatedHours": 4,
+          "topics": [
+            { "id": "ban-1-ch-21-t1", "titleBn": "কিশোর কবি সুকান্ত ভট্টাচার্য পরিচিতি ও 'ছাড়পত্র' কাব্যগ্রন্থ", "weight": "medium" },
+            { "id": "ban-1-ch-21-t2", "titleBn": "মূলপাঠ, মাত্রাবৃত্ত ছন্দ ও তেজস্বী শব্দার্থ-উপমা", "weight": "high" },
+            { "id": "ban-1-ch-21-t3", "titleBn": "কৈশোর-যৌবনের সন্ধিক্ষণের দুঃসাহস, ঝুঁকি, আত্মত্যাগ ও ইতিবাচকতার জয়গান", "weight": "high" },
+            { "id": "ban-1-ch-21-t4", "titleBn": "গুরুত্বপূর্ণ চরণ ও সৃজনশীল-MCQ অনুশীলন", "weight": "high" }
+          ]
+        },
+        {
+          "id": "ban-1-ch-22",
+          "number": 22,
+          "titleBn": "কবিতা: ফেব্রুয়ারি ১৯৬৯ — শামসুর রাহমান",
+          "titleEn": "Poem: February 1969 — Shamsur Rahman",
+          "recommendedClass": "XII",
+          "estimatedHours": 5,
+          "topics": [
+            { "id": "ban-1-ch-22-t1", "titleBn": "নাগরিক কবি শামসুর রাহমান পরিচিতি ও 'নিজ বাসভূমে' কাব্যগ্রন্থ", "weight": "medium" },
+            { "id": "ban-1-ch-22-t2", "titleBn": "মূলপাঠ, গদ্যছন্দ ও ১৯৫২-১৯৬৯ গণঅভ্যুত্থানের ঐতিহাসিক অনুষঙ্গ", "weight": "high" },
+            { "id": "ban-1-ch-22-t3", "titleBn": "একুশের কৃষ্ণচূড়া, সালাম-বরকত-আসাদের আত্মদান ও অপ্রতিরোধ্য গণজাগরণ", "weight": "high" },
+            { "id": "ban-1-ch-22-t4", "titleBn": "প্রতীকী চিত্রকল্প ও সৃজনশীল-MCQ অনুশীলন", "weight": "high" }
+          ]
+        },
+        {
+          "id": "ban-1-ch-23",
+          "number": 23,
+          "titleBn": "কবিতা: আমি কিংবদন্তির কথা বলছি — আবু জাফর ওবায়দুল্লাহ",
+          "titleEn": "Poem: Ami Kingbodontir Kotha Bolchi — Abu Jafar Obaidullah",
+          "recommendedClass": "XII",
+          "estimatedHours": 5,
+          "topics": [
+            { "id": "ban-1-ch-23-t1", "titleBn": "আবু জাফর ওবায়দুল্লাহ পরিচিতি ও একই নামের কাব্যগ্রন্থ", "weight": "medium" },
+            { "id": "ban-1-ch-23-t2", "titleBn": "মূলপাঠ, গদ্যকবিতার ছন্দ-লয় ও 'কবিতা-কিংবদন্তি' রূপক শব্দার্থ", "weight": "high" },
+            { "id": "ban-1-ch-23-t3", "titleBn": "বাঙালি জাতির হাজার বছরের সংগ্রামী ঐতিহ্য, মাতৃভাষা ও মুক্তিসংগ্রামের চেতনা", "weight": "high" },
+            { "id": "ban-1-ch-23-t4", "titleBn": "রক্তজবা, পিঠে রক্তাক্ত জবার ক্ষত প্রতীক ও সৃজনশীল-MCQ চর্চা", "weight": "high" }
+          ]
+        },
+        {
+          "id": "ban-1-ch-24",
+          "number": 24,
+          "titleBn": "কবিতা: প্রত্যাবর্তনের লজ্জা — আল মাহমুদ",
+          "titleEn": "Poem: Protyabortoner Lojja — Al Mahmud",
+          "recommendedClass": "XII",
+          "estimatedHours": 4,
+          "topics": [
+            { "id": "ban-1-ch-24-t1", "titleBn": "কবি আল মাহমুদ পরিচিতি ও বাংলাদেশের কাব্যে গ্রামীণ ঐতিহ্যের রূপায়ণ", "weight": "medium" },
+            { "id": "ban-1-ch-24-t2", "titleBn": "মূলপাঠ, চরণবিন্যাস ও লোকজ-আঞ্চলিক শব্দার্থ", "weight": "high" },
+            { "id": "ban-1-ch-24-t3", "titleBn": "শেকড়ে ফিরে আসার অপরাধবোধ, আত্মগ্লানি ও মাতৃভূমির প্রতি অকৃত্রিম ভালোবাসা", "weight": "high" },
+            { "id": "ban-1-ch-24-t4", "titleBn": "কবিতার আবেগ-বিশ্লেষণ ও সৃজনশীল-MCQ অনুশীলন", "weight": "medium" }
+          ]
+        },
+        {
+          "id": "ban-1-ch-25",
+          "number": 25,
+          "titleBn": "সহপাঠ (উপন্যাস): লালসালু — সৈয়দ ওয়ালীউল্লাহ্",
+          "titleEn": "Supplementary Reader (Novel): Lalsalu — Syed Waliullah",
+          "recommendedClass": "XI",
+          "estimatedHours": 14,
+          "topics": [
+            { "id": "ban-1-ch-25-t1", "titleBn": "সৈয়দ ওয়ালীউল্লাহ্ পরিচিতি ও বাংলা উপন্যাসে আধুনিক মনস্তাত্ত্বিক ধারা", "weight": "medium" },
+            { "id": "ban-1-ch-25-t2", "titleBn": "কাহিনিসংক্ষেপ: মহব্বতনগর গ্রামে মজিদের আগমন, মোদাচ্ছের পীরের মাজার ও প্রতিষ্ঠা", "weight": "high" },
+            { "id": "ban-1-ch-25-t3", "titleBn": "চরিত্র বিশ্লেষণ: মজিদ, রহিমা, জমিলা, খালেক ব্যাপারী, আক্কাস, আওয়ালপুরের পীর", "weight": "high" },
+            { "id": "ban-1-ch-25-t4", "titleBn": "অস্তিত্বের সংকট, ধর্মব্যবসা, কুসংস্কার ও গ্রামীণ সমাজের শোষণ-মনস্তত্ত্ব", "weight": "high" },
+            { "id": "ban-1-ch-25-t5", "titleBn": "জমিলার প্রতিবাদী চেতনা, 'লালসালু' নামকরণের সার্থকতা ও সৃজনশীল-MCQ প্রস্তুতি", "weight": "high" }
+          ]
+        },
+        {
+          "id": "ban-1-ch-26",
+          "number": 26,
+          "titleBn": "সহপাঠ (নাটক): সিরাজউদ্দৌলা — সিকান্দার আবু জাফর",
+          "titleEn": "Supplementary Reader (Drama): Sirajuddaula — Sikandar Abu Jafar",
+          "recommendedClass": "XII",
+          "estimatedHours": 14,
+          "topics": [
+            { "id": "ban-1-ch-26-t1", "titleBn": "নাট্যকার সিকান্দার আবু জাফর ও ১৭৫৭ সালের পলাশী যুদ্ধের ঐতিহাসিক পটভূমি", "weight": "medium" },
+            { "id": "ban-1-ch-26-t2", "titleBn": "প্রথম ও দ্বিতীয় অঙ্ক: ফোর্ট উইলিয়াম দুর্গ আক্রমণ, অন্ধকূপ প্রচার ও দরবারে ষড়যন্ত্র", "weight": "high" },
+            { "id": "ban-1-ch-26-t3", "titleBn": "তৃতীয় ও চতুর্থ অঙ্ক: পলাশীর যুদ্ধ, মীরমদন-মোহনলালের বীরত্ব ও নবাবের ট্র্যাজিক পতন", "weight": "high" },
+            { "id": "ban-1-ch-26-t4", "titleBn": "চরিত্র বিশ্লেষণ: সিরাজউদ্দৌলা, লুৎফুন্নেসা, মীরজাফর, ঘষেটি বেগম, রবার্ট ক্লাইভ, উমিচাঁদ", "weight": "high" },
+            { "id": "ban-1-ch-26-t5", "titleBn": "দেশপ্রেম বনাম বিশ্বাসঘাতকতা, ট্র্যাজেডির স্বরূপ ও সৃজনশীল-MCQ প্রস্তুতি", "weight": "high" }
           ]
         }
       ]
     },
     {
-      "id": "chemistry",
-      "name": "Chemistry",
-      "nameBn": "রসায়ন",
-      "code": "176",
-      "papers": [
+      "id": "ban-2",
+      "code": "102",
+      "stream": "compulsory",
+      "nameBn": "বাংলা ২য় পত্র (ব্যাকরণ ও নির্মিতি)",
+      "nameEn": "Bangla 2nd Paper (Grammar & Composition)",
+      "paper": 2,
+      "marks": { "cq": 100, "mcq": 0, "practical": 0, "total": 100 },
+      "chapters": [
         {
-          "id": "chemistry-1st",
-          "subjectId": "chemistry",
-          "paperNumber": 1,
-          "title": "Chemistry 1st Paper",
-          "titleBn": "রসায়ন ১ম পত্র",
-          "code": "176",
-          "chapters": [
-            {
-              "id": "chem-1-ch-1",
-              "number": 1,
-              "title": "Safe Use of Laboratory",
-              "titleBn": "ল্যাবরেটরির নিরাপদ ব্যবহার",
-              "topics": [
-                {
-                  "id": "chem-1-ch-1-t-1",
-                  "title": "Lab Apron, Safety Goggles & Hazard Symbols",
-                  "titleBn": "ল্যাব পোশাক, নিরাপত্তা চশমা ও ঝুঁকিপূর্ণ চিহ্ন"
-                },
-                {
-                  "id": "chem-1-ch-1-t-2",
-                  "title": "Glassware Cleaning, Burette, Pipette & Analytical Balance",
-                  "titleBn": "কাচসামগ্রী পরিষ্কার, ব্যুরেট, পিপেট ও পল-বুঙ্গি নিক্তি"
-                },
-                {
-                  "id": "chem-1-ch-1-t-3",
-                  "title": "Semi-micro & Micro Analytical Methods",
-                  "titleBn": "সেমিমাইক্রো ও মাইক্রো বিশ্লেষণ পদ্ধতি"
-                },
-                {
-                  "id": "chem-1-ch-1-t-4",
-                  "title": "First Aid & Chemical Waste Disposal",
-                  "titleBn": "প্রাথমিক চিকিৎসা ও রাসায়নিক বর্জ্য অপসারণ"
-                }
-              ]
-            },
-            {
-              "id": "chem-1-ch-2",
-              "number": 2,
-              "title": "Qualitative Chemistry",
-              "titleBn": "গুণগত রসায়ন",
-              "topics": [
-                {
-                  "id": "chem-1-ch-2-t-1",
-                  "title": "Rutherford & Bohr Atomic Models and Spectral Series",
-                  "titleBn": "রাদারফোর্ড ও বোর পরমাণু মডেল এবং পারমাণবিক বর্ণালী"
-                },
-                {
-                  "id": "chem-1-ch-2-t-2",
-                  "title": "Quantum Numbers, Orbitals & Electronic Configuration",
-                  "titleBn": "কোয়ান্টাম সংখ্যা, অরবিটাল ও ইলেকট্রন বিন্যাস"
-                },
-                {
-                  "id": "chem-1-ch-2-t-3",
-                  "title": "Solubility, Solubility Product (Ksp) & Ionic Product (Kip)",
-                  "titleBn": "দ্রাব্যতা, দ্রাব্যতা গুণফল ও আয়নিক গুণফল"
-                },
-                {
-                  "id": "chem-1-ch-2-t-4",
-                  "title": "Common Ion Effect & Wet Test Identification of Ions",
-                  "titleBn": "সম-আয়ন প্রভাব ও সিক্ত পরীক্ষায় আয়ন শনাক্তকরণ"
-                },
-                {
-                  "id": "chem-1-ch-2-t-5",
-                  "title": "Chromatography, Crystallization & Solvent Extraction",
-                  "titleBn": "ক্রোমাটোগ্রাফি, কেলাসন ও দ্রাবক নিষ্কাশন"
-                }
-              ]
-            },
-            {
-              "id": "chem-1-ch-3",
-              "number": 3,
-              "title": "Periodic Properties and Chemical Bonding",
-              "titleBn": "মৌলের পর্যায়বৃত্ত ধর্ম ও রাসায়নিক বন্ধন",
-              "topics": [
-                {
-                  "id": "chem-1-ch-3-t-1",
-                  "title": "s, p, d, f Block Elements & Periodic Trends",
-                  "titleBn": "s, p, d, f ব্লক মৌল ও পর্যায়বৃত্ত ধর্ম"
-                },
-                {
-                  "id": "chem-1-ch-3-t-2",
-                  "title": "Ionization Energy, Electron Affinity & Electronegativity",
-                  "titleBn": "আয়নীকরণ শক্তি, ইলেকট্রন আসক্তি ও তড়িৎ ঋণাত্মকতা"
-                },
-                {
-                  "id": "chem-1-ch-3-t-3",
-                  "title": "Hybridization, VSEPR Theory & Molecular Geometry",
-                  "titleBn": "সংকরায়ণ, VSEPR তত্ত্ব ও অণুর আকৃতি"
-                },
-                {
-                  "id": "chem-1-ch-3-t-4",
-                  "title": "Fajan's Rule, Polarization & Hydrogen Bonding",
-                  "titleBn": "ফাজানের নীতি, পোলারায়ন ও হাইড্রোজেন বন্ধন"
-                }
-              ]
-            }
+          "id": "ban-2-ch-1",
+          "number": 1,
+          "titleBn": "বাংলা উচ্চারণের নিয়ম",
+          "titleEn": "Rules of Bangla Pronunciation",
+          "recommendedClass": "XI",
+          "estimatedHours": 8,
+          "topics": [
+            { "id": "ban-2-ch-1-t1", "titleBn": "প্রমিত বাংলায় অ, আ, এ ধ্বনির উচ্চারণ বিধি (আদ্য, মধ্য ও অন্ত্য অবস্থান)", "weight": "high" },
+            { "id": "ban-2-ch-1-t2", "titleBn": "ব-ফলা, ম-ফলা, য-ফলা ও র/ল-ফলার উচ্চারণ নিয়ম", "weight": "high" },
+            { "id": "ban-2-ch-1-t3", "titleBn": "হ-সংযুক্ত ব্যঞ্জন, ঞ/ক্ষ/জ্ঞ ও বিসর্গ-অনুস্বারের প্রমিত উচ্চারণ", "weight": "medium" },
+            { "id": "ban-2-ch-1-t4", "titleBn": "বোর্ড পরীক্ষায় আগত শব্দের প্রমিত উচ্চারণ লিখন (৫ নম্বর)", "weight": "high" }
+          ]
+        },
+        {
+          "id": "ban-2-ch-2",
+          "number": 2,
+          "titleBn": "বাংলা বানানের নিয়ম",
+          "titleEn": "Rules of Bangla Spelling",
+          "recommendedClass": "XI",
+          "estimatedHours": 8,
+          "topics": [
+            { "id": "ban-2-ch-2-t1", "titleBn": "বাংলা একাডেমি প্রণীত প্রমিত বাংলা বানানের নিয়ম: তৎসম শব্দের বানান", "weight": "high" },
+            { "id": "ban-2-ch-2-t2", "titleBn": "অ-তৎসম (তদ্ভব, দেশি, বিদেশি) শব্দের বানান ও ই/ঈ, উ/ঊ বিধান", "weight": "high" },
+            { "id": "ban-2-ch-2-t3", "titleBn": "ণ-ত্ব বিধান ও ষ-ত্ব বিধান এবং এর ব্যতিক্রমসমূহ", "weight": "high" },
+            { "id": "ban-2-ch-2-t4", "titleBn": "রেফ, হসন্ত, ঙ/ং, ও-কার ও বহুবচন-পদের বানান শুদ্ধিকরণ (৫ নম্বর)", "weight": "high" }
+          ]
+        },
+        {
+          "id": "ban-2-ch-3",
+          "number": 3,
+          "titleBn": "বাংলা ভাষার ব্যাকরণিক শব্দশ্রেণি",
+          "titleEn": "Grammatical Word Classes (Parts of Speech)",
+          "recommendedClass": "XI",
+          "estimatedHours": 9,
+          "topics": [
+            { "id": "ban-2-ch-3-t1", "titleBn": "ব্যাকরণিক শব্দশ্রেণির ধারণা ও আটটি শ্রেণি (প্রমিত পাঠ্যবই অনুযায়ী)", "weight": "medium" },
+            { "id": "ban-2-ch-3-t2", "titleBn": "বিশেষ্য, সর্বনাম ও বিশেষণের প্রকারভেদ ও বাক্যে প্রয়োগ", "weight": "high" },
+            { "id": "ban-2-ch-3-t3", "titleBn": "ক্রিয়াপদ, ক্রিয়াবিশেষণ, যোজক, অনুসর্গ ও আবেগ শব্দের শ্রেণিবিভাগ", "weight": "high" },
+            { "id": "ban-2-ch-3-t4", "titleBn": "প্রদত্ত অনুচ্ছেদ বা বাক্য থেকে শব্দশ্রেণি নির্ণয় অনুশীলন (৫ নম্বর)", "weight": "high" }
+          ]
+        },
+        {
+          "id": "ban-2-ch-4",
+          "number": 4,
+          "titleBn": "বাংলা শব্দগঠন: উপসর্গ, প্রত্যয় ও সমাস",
+          "titleEn": "Bangla Word Formation: Prefix, Suffix and Compound",
+          "recommendedClass": "XII",
+          "estimatedHours": 14,
+          "topics": [
+            { "id": "ban-2-ch-4-t1", "titleBn": "উপসর্গের সংজ্ঞা, অর্থবাচকতা বনাম অর্থদ্যোতকতা এবং বাংলা, তৎসম ও বিদেশি উপসর্গ", "weight": "high" },
+            { "id": "ban-2-ch-4-t2", "titleBn": "প্রকৃতি ও প্রত্যয়: কৃৎ প্রত্যয় ও তদ্ধিত প্রত্যয় নির্ণয়", "weight": "high" },
+            { "id": "ban-2-ch-4-t3", "titleBn": "সমাসের মৌলিক ধারণা ও প্রকারভেদ: দ্বন্দ্ব, কর্মধারয়, তৎপুরুষ", "weight": "high" },
+            { "id": "ban-2-ch-4-t4", "titleBn": "বহুব্রীহি, দ্বিগু ও অব্যয়ীভাব সমাস এবং ব্যাসবাক্যসহ সমাস নির্ণয় (৫ নম্বর)", "weight": "high" }
+          ]
+        },
+        {
+          "id": "ban-2-ch-5",
+          "number": 5,
+          "titleBn": "বাক্যতত্ত্ব",
+          "titleEn": "Syntax and Sentence Transformation",
+          "recommendedClass": "XII",
+          "estimatedHours": 9,
+          "topics": [
+            { "id": "ban-2-ch-5-t1", "titleBn": "সার্থক বাক্যের তিনটি গুণ (আকাঙ্ক্ষা, আসত্তি, যোগ্যতা) ও বাক্যের অংশ", "weight": "high" },
+            { "id": "ban-2-ch-5-t2", "titleBn": "গঠনগত শ্রেণিবিভাগ: সরল, জটিল (মিশ্র) ও যৌগিক বাক্য", "weight": "high" },
+            { "id": "ban-2-ch-5-t3", "titleBn": "অর্থগত শ্রেণিবিভাগ: নির্দেশাত্মক, প্রশ্নবাচক, অনুজ্ঞাসূচক, ইচ্ছাসূচক ও বিস্ময়বোধক বাক্য", "weight": "medium" },
+            { "id": "ban-2-ch-5-t4", "titleBn": "বাক্য রূপান্তর: সরল-জটিল-যৌগিক ও অস্তি-নেতিবাচক রূপান্তর (৫ নম্বর)", "weight": "high" }
+          ]
+        },
+        {
+          "id": "ban-2-ch-6",
+          "number": 6,
+          "titleBn": "বাংলা ভাষার অপপ্রয়োগ ও শুদ্ধ প্রয়োগ",
+          "titleEn": "Incorrect and Correct Usage of Bangla Language",
+          "recommendedClass": "XII",
+          "estimatedHours": 8,
+          "topics": [
+            { "id": "ban-2-ch-6-t1", "titleBn": "বাহুল্যদোষ, গুরুচণ্ডালী দোষ, শব্দগত ও বচন-লিঙ্গজনিত অপপ্রয়োগ", "weight": "high" },
+            { "id": "ban-2-ch-6-t2", "titleBn": "প্রবাদ-প্রবচন ও বাগধারার অশুদ্ধ প্রয়োগ সংশোধন", "weight": "medium" },
+            { "id": "ban-2-ch-6-t3", "titleBn": "সন্ধি, সমাস, প্রত্যয় ও পদক্রমজনিত বাক্যের ভুল সংশোধন", "weight": "high" },
+            { "id": "ban-2-ch-6-t4", "titleBn": "বাক্য ও অনুচ্ছেদ শুদ্ধিকরণ অনুশীলন (৫ নম্বর)", "weight": "high" }
+          ]
+        },
+        {
+          "id": "ban-2-ch-7",
+          "number": 7,
+          "titleBn": "পারিভাষিক শব্দ ও অনুবাদ (ইংরেজি থেকে বাংলা)",
+          "titleEn": "Technical Terminology and Translation",
+          "recommendedClass": "XI",
+          "estimatedHours": 7,
+          "topics": [
+            { "id": "ban-2-ch-7-t1", "titleBn": "প্রশাসনিক, দাপ্তরিক, শিক্ষাসংক্রান্ত ও গণমাধ্যমভিত্তিক পারিভাষিক শব্দ", "weight": "high" },
+            { "id": "ban-2-ch-7-t2", "titleBn": "বিজ্ঞান, অর্থনীতি ও আইনবিষয়ক গুরুত্বপূর্ণ পারিভাষিক শব্দ সংগ্রহ", "weight": "medium" },
+            { "id": "ban-2-ch-7-t3", "titleBn": "ইংরেজি অনুচ্ছেদ থেকে প্রাঞ্জল ভাবানুবাদ করার কৌশল", "weight": "medium" },
+            { "id": "ban-2-ch-7-t4", "titleBn": "পারিভাষিক শব্দ ও অনুবাদ বিকল্প প্রশ্নের অনুশীলন (১০ নম্বর)", "weight": "high" }
+          ]
+        },
+        {
+          "id": "ban-2-ch-8",
+          "number": 8,
+          "titleBn": "দিনলিপি লিখন, অভিজ্ঞতা বর্ণনা, ভাষণ ও প্রতিবেদন রচনা",
+          "titleEn": "Diary Writing, Experience Narrative, Speech and Report Writing",
+          "recommendedClass": "XI",
+          "estimatedHours": 8,
+          "topics": [
+            { "id": "ban-2-ch-8-t1", "titleBn": "দিনলিপি (Diary) ও অভিজ্ঞতা বর্ণনার প্রমিত কাঠামো ও ভাষাশৈলী", "weight": "medium" },
+            { "id": "ban-2-ch-8-t2", "titleBn": "মঞ্চ ভাষণ রচনার কৌশল: জাতীয় দিবস ও সাংস্কৃতিক অনুষ্ঠান", "weight": "medium" },
+            { "id": "ban-2-ch-8-t3", "titleBn": "সংবাদ প্রতিবেদন ও প্রাতিষ্ঠানিক প্রতিবেদন রচনার প্রমিত ছক", "weight": "high" },
+            { "id": "ban-2-ch-8-t4", "titleBn": "দিনলিপি/অভিজ্ঞতা ও ভাষণ/প্রতিবেদন বিকল্প প্রশ্ন অনুশীলন (১০ নম্বর)", "weight": "high" }
+          ]
+        },
+        {
+          "id": "ban-2-ch-9",
+          "number": 9,
+          "titleBn": "বৈদ্যুতিন চিঠি, খুদে বার্তা, পত্রলিখন ও আবেদনপত্র",
+          "titleEn": "Email, SMS, Letter and Application Writing",
+          "recommendedClass": "XI",
+          "estimatedHours": 7,
+          "topics": [
+            { "id": "ban-2-ch-9-t1", "titleBn": "বৈদ্যুতিন চিঠি (ই-মেইল) ও খুদে বার্তা (SMS) লেখার নিয়ম ও কাঠামো", "weight": "high" },
+            { "id": "ban-2-ch-9-t2", "titleBn": "ব্যক্তিগত পত্র, নিমন্ত্রণপত্র ও সংবাদপত্রে প্রকাশের জন্য পত্র", "weight": "medium" },
+            { "id": "ban-2-ch-9-t3", "titleBn": "চাকরির আবেদনপত্র ও জীবনবৃত্তান্ত (CV) তৈরির প্রমিত ফরম্যাট", "weight": "high" },
+            { "id": "ban-2-ch-9-t4", "titleBn": "প্রাতিষ্ঠানিক বা দাপ্তরিক আবেদনপত্র অনুশীলন (১০ নম্বর)", "weight": "high" }
+          ]
+        },
+        {
+          "id": "ban-2-ch-10",
+          "number": 10,
+          "titleBn": "সারাংশ, সারমর্ম, সারসংক্ষেপ ও ভাবসম্প্রসারণ",
+          "titleEn": "Precis, Summary and Amplification of Ideas",
+          "recommendedClass": "XII",
+          "estimatedHours": 7,
+          "topics": [
+            { "id": "ban-2-ch-10-t1", "titleBn": "গদ্যাংশের সারাংশ ও পদ্যাংশের সারমর্ম লেখার নিয়ম ও শব্দসীমা", "weight": "high" },
+            { "id": "ban-2-ch-10-t2", "titleBn": "সারসংক্ষেপ (Abstract/Precis) রচনার কৌশল", "weight": "low" },
+            { "id": "ban-2-ch-10-t3", "titleBn": "ভাবসম্প্রসারণের তিন-স্তর বিশিষ্ট কাঠামো: মূলভাব, সম্প্রসারিত ভাব ও মন্তব্য", "weight": "high" },
+            { "id": "ban-2-ch-10-t4", "titleBn": "গুরুত্বপূর্ণ বোর্ড প্রশ্নের সারাংশ/সারমর্ম ও ভাবসম্প্রসারণ চর্চা (১০ নম্বর)", "weight": "high" }
+          ]
+        },
+        {
+          "id": "ban-2-ch-11",
+          "number": 11,
+          "titleBn": "সংলাপ ও খুদে গল্প রচনা",
+          "titleEn": "Dialogue and Short Story Writing",
+          "recommendedClass": "XII",
+          "estimatedHours": 6,
+          "topics": [
+            { "id": "ban-2-ch-11-t1", "titleBn": "সমসাময়িক, শিক্ষা ও সামাজিক বিষয়ে প্রাণবন্ত সংলাপ রচনার নিয়ম", "weight": "high" },
+            { "id": "ban-2-ch-11-t2", "titleBn": "প্রদত্ত উদ্দীপক বা শিরোনাম অনুসারে সৃজনশীল খুদে গল্প নির্মাণ", "weight": "high" },
+            { "id": "ban-2-ch-11-t3", "titleBn": "খুদে গল্পে চরিত্র, নাটকীয়তা ও নৈতিক বার্তা ফুটিয়ে তোলা", "weight": "medium" },
+            { "id": "ban-2-ch-11-t4", "titleBn": "সংলাপ ও খুদে গল্পের বিকল্প প্রশ্ন অনুশীলন (১০ নম্বর)", "weight": "high" }
+          ]
+        },
+        {
+          "id": "ban-2-ch-12",
+          "number": 12,
+          "titleBn": "প্রবন্ধ-নিবন্ধ রচনা",
+          "titleEn": "Essay and Article Composition",
+          "recommendedClass": "XII",
+          "estimatedHours": 10,
+          "topics": [
+            { "id": "ban-2-ch-12-t1", "titleBn": "প্রবন্ধ রচনার কাঠামো: ভূমিকা, বিষয়ভিত্তিক অনুচ্ছেদ, তথ্য-উদ্ধৃতি ও উপসংহার", "weight": "high" },
+            { "id": "ban-2-ch-12-t2", "titleBn": "বিজ্ঞান, প্রযুক্তি ও কৃত্রিম বুদ্ধিমত্তাবিষয়ক প্রবন্ধ প্রস্তুতি", "weight": "high" },
+            { "id": "ban-2-ch-12-t3", "titleBn": "বাংলাদেশের অর্থনীতি, কৃষি, পরিবেশ দূষণ ও পর্যটন শিল্পবিষয়ক প্রবন্ধ", "weight": "high" },
+            { "id": "ban-2-ch-12-t4", "titleBn": "মূল্যবোধ, শিক্ষা, সাহিত্য ও সমসাময়িক জাতীয় বিষয়াবলি অনুশীলন (২০ নম্বর)", "weight": "high" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "eng-1",
+      "code": "107",
+      "stream": "compulsory",
+      "nameBn": "ইংরেজি ১ম পত্র (English for Today)",
+      "nameEn": "English 1st Paper (English for Today)",
+      "paper": 1,
+      "marks": { "cq": 100, "mcq": 0, "practical": 0, "total": 100 },
+      "chapters": [
+        {
+          "id": "eng-1-ch-1",
+          "number": 1,
+          "titleBn": "Unit 1: Myths and Literature (পুরাণ ও সাহিত্য)",
+          "titleEn": "Unit 1: Myths and Literature",
+          "recommendedClass": "XI",
+          "estimatedHours": 6,
+          "topics": [
+            { "id": "eng-1-ch-1-t1", "titleBn": "Lesson 1: Myths of Bengal — বাংলার লোকপুরাণ ও সাহিত্যিক ঐতিহ্য", "weight": "high" },
+            { "id": "eng-1-ch-1-t2", "titleBn": "Lesson 2: Icarus — গ্রিক পুরাণে ইকারাস ও মানুষের উচ্চাকাঙ্ক্ষার প্রতীক", "weight": "medium" },
+            { "id": "eng-1-ch-1-t3", "titleBn": "Lesson 3: The Legend of Gazi — গাজীর পট ও বাংলার কিংবদন্তি", "weight": "high" },
+            { "id": "eng-1-ch-1-t4", "titleBn": "Lesson 4: Khona — খনার বচন, কৃষি ও জ্যোতির্বিজ্ঞানবিষয়ক প্রজ্ঞা", "weight": "medium" }
+          ]
+        },
+        {
+          "id": "eng-1-ch-2",
+          "number": 2,
+          "titleBn": "Unit 2: Education and Life (শিক্ষা ও জীবন)",
+          "titleEn": "Unit 2: Education and Life",
+          "recommendedClass": "XI",
+          "estimatedHours": 7,
+          "topics": [
+            { "id": "eng-1-ch-2-t1", "titleBn": "Lesson 1: The Parrot's Tale — রবীন্দ্রনাথের 'তোতাকাহিনী' ও যান্ত্রিক শিক্ষাব্যবস্থার ব্যঙ্গ", "weight": "high" },
+            { "id": "eng-1-ch-2-t2", "titleBn": "Lesson 2: Education and Technology — আধুনিক শিক্ষায় প্রযুক্তির ভূমিকা", "weight": "high" },
+            { "id": "eng-1-ch-2-t3", "titleBn": "Lesson 3: Children in School — বিদ্যালয়ে শিশুদের শিখন পরিবেশ", "weight": "medium" },
+            { "id": "eng-1-ch-2-t4", "titleBn": "Lesson 4: Civic Engagement — নাগরিক সম্পৃক্ততা ও শিক্ষার সামাজিক দায়বদ্ধতা", "weight": "high" }
+          ]
+        },
+        {
+          "id": "eng-1-ch-3",
+          "number": 3,
+          "titleBn": "Unit 3: Art and Craft (শিল্প ও কারুকলা)",
+          "titleEn": "Unit 3: Art and Craft",
+          "recommendedClass": "XI",
+          "estimatedHours": 6,
+          "topics": [
+            { "id": "eng-1-ch-3-t1", "titleBn": "Lesson 1: What is Beauty? — সৌন্দর্যের সংজ্ঞা ও শৈল্পিক উপলব্ধি", "weight": "high" },
+            { "id": "eng-1-ch-3-t2", "titleBn": "Lesson 2: Folk Music — বাংলাদেশের লোকসংগীত ও এর ধারা", "weight": "high" },
+            { "id": "eng-1-ch-3-t3", "titleBn": "Lesson 3: Art — চিত্রকলা ও বাংলাদেশের আধুনিক শিল্প-আন্দোলন", "weight": "medium" },
+            { "id": "eng-1-ch-3-t4", "titleBn": "Lesson 4: Craft — বাংলাদেশের ঐতিহ্যবাহী কারুশিল্প ও নকশিকাঁথা", "weight": "high" }
+          ]
+        },
+        {
+          "id": "eng-1-ch-4",
+          "number": 4,
+          "titleBn": "Unit 4: History (ইতিহাস)",
+          "titleEn": "Unit 4: History",
+          "recommendedClass": "XI",
+          "estimatedHours": 7,
+          "topics": [
+            { "id": "eng-1-ch-4-t1", "titleBn": "Lesson 1: July Uprising: A Transformative Movement — ২০২৪-এর জুলাই গণঅভ্যুত্থান ও পটভূমি", "weight": "high" },
+            { "id": "eng-1-ch-4-t2", "titleBn": "Lesson 2: Transformative Speeches — ইতিহাস-বদলে-দেওয়া ভাষণসমূহ (মার্টিন লুথার কিং জুনিয়র, নেলসন ম্যান্ডেলা প্রমুখ)", "weight": "high" },
+            { "id": "eng-1-ch-4-t3", "titleBn": "Lesson 3: Great Women — ইতিহাসের মহীয়সী নারীবৃন্দ ও তাদের অবদান", "weight": "high" },
+            { "id": "eng-1-ch-4-t4", "titleBn": "Vocabulary, Flowchart ও Summary অনুশীলন (Unit 4)", "weight": "high" }
+          ]
+        },
+        {
+          "id": "eng-1-ch-5",
+          "number": 5,
+          "titleBn": "Unit 5: Human Rights (মানবাধিকার)",
+          "titleEn": "Unit 5: Human Rights",
+          "recommendedClass": "XI",
+          "estimatedHours": 7,
+          "topics": [
+            { "id": "eng-1-ch-5-t1", "titleBn": "Lesson 1: Are We Aware of These Rights-I — মৌলিক মানবাধিকার সচেতনতা (পর্ব-১)", "weight": "medium" },
+            { "id": "eng-1-ch-5-t2", "titleBn": "Lesson 2: Are We Aware of These Rights-II — মানবাধিকার সনদ ও প্রয়োগ (পর্ব-২)", "weight": "medium" },
+            { "id": "eng-1-ch-5-t3", "titleBn": "Lesson 3: Rights to Health and Education — স্বাস্থ্য ও শিক্ষার অধিকার", "weight": "high" },
+            { "id": "eng-1-ch-5-t4", "titleBn": "Lesson 4: Coal Miners — কয়লা খনির শ্রমিকদের জীবন ও অধিকার", "weight": "medium" },
+            { "id": "eng-1-ch-5-t5", "titleBn": "Lesson 5: Frederick Douglass — দাসপ্রথাবিরোধী সংগ্রামী ফ্রেডরিক ডগলাস", "weight": "high" }
+          ]
+        },
+        {
+          "id": "eng-1-ch-6",
+          "number": 6,
+          "titleBn": "Unit 6: Dreams (স্বপ্ন)",
+          "titleEn": "Unit 6: Dreams",
+          "recommendedClass": "XI",
+          "estimatedHours": 5,
+          "topics": [
+            { "id": "eng-1-ch-6-t1", "titleBn": "Lesson 1: What is a Dream? — স্বপ্নের মনোবৈজ্ঞানিক তত্ত্ব (ফ্রয়েড ও আধুনিক বিজ্ঞান)", "weight": "high" },
+            { "id": "eng-1-ch-6-t2", "titleBn": "Lesson 2: Dreams in Literature — সাহিত্যে স্বপ্ন (D.H. Lawrence ও Langston Hughes-এর কবিতা)", "weight": "high" },
+            { "id": "eng-1-ch-6-t3", "titleBn": "Theme Writing ও Comprehension অনুশীলন (Unit 6)", "weight": "high" },
+            { "id": "eng-1-ch-6-t4", "titleBn": "Contextual Vocabulary ও Summary অনুশীলন (Unit 6)", "weight": "medium" }
+          ]
+        },
+        {
+          "id": "eng-1-ch-7",
+          "number": 7,
+          "titleBn": "Unit 7: Youthful Achievers (তরুণ অর্জনকারীরা)",
+          "titleEn": "Unit 7: Youthful Achievers",
+          "recommendedClass": "XI",
+          "estimatedHours": 6,
+          "topics": [
+            { "id": "eng-1-ch-7-t1", "titleBn": "Lesson 1: Brojen Das: On Crossing the English Channel — ব্রজেন দাসের ইংলিশ চ্যানেল জয়", "weight": "high" },
+            { "id": "eng-1-ch-7-t2", "titleBn": "Lesson 2: Scaling a Mountain Peak — পর্বতশৃঙ্গ জয় (নিশাত মজুমদার ও ওয়াসফিয়া নাজরীন)", "weight": "high" },
+            { "id": "eng-1-ch-7-t3", "titleBn": "Lesson 3: The Unbeaten Girls — কলসিন্দুরের অপরাজিতা কিশোরী ফুটবলারদের সাফল্যগাথা", "weight": "high" },
+            { "id": "eng-1-ch-7-t4", "titleBn": "Information Transfer / Flowchart ও MCQ চর্চা (Unit 7)", "weight": "medium" }
+          ]
+        },
+        {
+          "id": "eng-1-ch-8",
+          "number": 8,
+          "titleBn": "Unit 8: Relationships (সম্পর্ক)",
+          "titleEn": "Unit 8: Relationships",
+          "recommendedClass": "XII",
+          "estimatedHours": 6,
+          "topics": [
+            { "id": "eng-1-ch-8-t1", "titleBn": "Lesson 1: Family Relationship — পারিবারিক বন্ধন ও আন্তঃসম্পর্ক", "weight": "medium" },
+            { "id": "eng-1-ch-8-t2", "titleBn": "Lesson 2: Warmth in Relationships — সম্পর্কের উষ্ণতা ও মানবিক অনুভূতি", "weight": "medium" },
+            { "id": "eng-1-ch-8-t3", "titleBn": "Lesson 3: A Mother in Mannville — মার্জোরি কিনান রলিংসের গল্প ও জেরি চরিত্র", "weight": "high" },
+            { "id": "eng-1-ch-8-t4", "titleBn": "Lesson 4: Love — সাহিত্যে ভালোবাসার নানা রূপ ও প্রাসঙ্গিক পাঠ", "weight": "medium" }
+          ]
+        },
+        {
+          "id": "eng-1-ch-9",
+          "number": 9,
+          "titleBn": "Unit 9: Adolescence (বয়ঃসন্ধিকাল)",
+          "titleEn": "Unit 9: Adolescence",
+          "recommendedClass": "XII",
+          "estimatedHours": 6,
+          "topics": [
+            { "id": "eng-1-ch-9-t1", "titleBn": "Lesson 1: Storm and Stresses of Adolescence — বয়ঃসন্ধিকালের মানসিক ও শারীরিক পরিবর্তন", "weight": "high" },
+            { "id": "eng-1-ch-9-t2", "titleBn": "Lesson 2: Adolescence and Some (Related) Problems in Bangladesh — বাংলাদেশে কিশোর-কিশোরীদের সমস্যা", "weight": "high" },
+            { "id": "eng-1-ch-9-t3", "titleBn": "Lesson 3: The Story of Shilpi — বাল্যবিয়ে প্রতিরোধ ও শিল্পীর সংগ্রাম", "weight": "high" },
+            { "id": "eng-1-ch-9-t4", "titleBn": "Lesson 4: Say 'No' to Bullying — বুলিং প্রতিরোধ ও সচেতনতা", "weight": "medium" }
+          ]
+        },
+        {
+          "id": "eng-1-ch-10",
+          "number": 10,
+          "titleBn": "Unit 10: Lifestyle (জীবনযাত্রা)",
+          "titleEn": "Unit 10: Lifestyle",
+          "recommendedClass": "XII",
+          "estimatedHours": 6,
+          "topics": [
+            { "id": "eng-1-ch-10-t1", "titleBn": "Lesson 1: Manners around the World — বিশ্বজুড়ে শিষ্টাচারের বৈচিত্র্য", "weight": "medium" },
+            { "id": "eng-1-ch-10-t2", "titleBn": "Lesson 2: Etiquette Netiquette — সামাজিক আচরণ ও ইন্টারনেট শিষ্টাচার", "weight": "high" },
+            { "id": "eng-1-ch-10-t3", "titleBn": "Lesson 3: Food and Culture — খাদ্যভ্যাস ও সংস্কৃতির সম্পর্ক", "weight": "medium" },
+            { "id": "eng-1-ch-10-t4", "titleBn": "Lesson 4: Fitness — সুস্বাস্থ্য, যোগব্যায়াম ও মেডিটেশন", "weight": "medium" },
+            { "id": "eng-1-ch-10-t5", "titleBn": "Lesson 5: Consumerism — ভোগবাদী সংস্কৃতি ও সচেতন ভোক্তা আচরণ", "weight": "high" }
+          ]
+        },
+        {
+          "id": "eng-1-ch-11",
+          "number": 11,
+          "titleBn": "Unit 11: Environment and Nature (পরিবেশ ও প্রকৃতি)",
+          "titleEn": "Unit 11: Environment and Nature",
+          "recommendedClass": "XII",
+          "estimatedHours": 7,
+          "topics": [
+            { "id": "eng-1-ch-11-t1", "titleBn": "Lesson 1: Water, Water Everywhere... — বুড়িগঙ্গা ও বাংলাদেশের নদী-জলাশয় দূষণ", "weight": "high" },
+            { "id": "eng-1-ch-11-t2", "titleBn": "Lesson 2: The Greta Effect — জলবায়ু আন্দোলন ও গ্রেটা থুনবার্গের প্রভাব", "weight": "high" },
+            { "id": "eng-1-ch-11-t3", "titleBn": "Lesson 3: Endangered Species — বিলুপ্তপ্রায় বন্যপ্রাণী ও জীববৈচিত্র্য রক্ষা", "weight": "high" },
+            { "id": "eng-1-ch-11-t4", "titleBn": "Lesson 4: What is Environmental Justice? — পরিবেশগত ন্যায়বিচার", "weight": "medium" },
+            { "id": "eng-1-ch-11-t5", "titleBn": "Lesson 5: Limits of the Scientific Method — বৈজ্ঞানিক পদ্ধতির সীমাবদ্ধতা ও প্রকৃতি", "weight": "medium" }
+          ]
+        },
+        {
+          "id": "eng-1-ch-12",
+          "number": 12,
+          "titleBn": "Unit 12: Peace and Conflict (শান্তি ও সংঘাত)",
+          "titleEn": "Unit 12: Peace and Conflict",
+          "recommendedClass": "XII",
+          "estimatedHours": 7,
+          "topics": [
+            { "id": "eng-1-ch-12-t1", "titleBn": "Lesson 1: Situations of Conflict — সংঘাতের ধরন ও কারণসমূহ", "weight": "medium" },
+            { "id": "eng-1-ch-12-t2", "titleBn": "Lesson 2: 'The Old Man at the Bridge' by Ernest Hemingway — যুদ্ধবিধ্বস্ত মানুষের মানবিক বিপর্যয়", "weight": "high" },
+            { "id": "eng-1-ch-12-t3", "titleBn": "Lesson 3: Stories from Gaza — গাজার মানবিক সংকট ও মানুষের টিকে থাকার গল্প", "weight": "high" },
+            { "id": "eng-1-ch-12-t4", "titleBn": "Lesson 4: Peace in Literature — সাহিত্যে শান্তির বাণী", "weight": "medium" },
+            { "id": "eng-1-ch-12-t5", "titleBn": "Lesson 5: Opinions through Images — চিত্র ও আলোকচিত্রের মাধ্যমে মতপ্রকাশ", "weight": "medium" }
+          ]
+        },
+        {
+          "id": "eng-1-ch-13",
+          "number": 13,
+          "titleBn": "Reading for Pleasure (আনন্দপাঠ: ছোটগল্প, কবিতা ও নাটক)",
+          "titleEn": "Reading for Pleasure (Short Stories, Poems & Drama)",
+          "recommendedClass": "XII",
+          "estimatedHours": 8,
+          "topics": [
+            { "id": "eng-1-ch-13-t1", "titleBn": "Short Story: Sultana's Dream — রোকেয়া সাখাওয়াত হোসেন", "weight": "high" },
+            { "id": "eng-1-ch-13-t2", "titleBn": "Short Story: Thank You, Ma'am — ল্যাংস্টন হিউজ (Langston Hughes)", "weight": "high" },
+            { "id": "eng-1-ch-13-t3", "titleBn": "Short Story: Toba Tek Singh — সাদাত হাসান মান্টো (Saadat Hasan Manto)", "weight": "high" },
+            { "id": "eng-1-ch-13-t4", "titleBn": "Poem: Deathbed — ইমাম আল-গাজ্জালি (Imam Al-Ghazali)", "weight": "medium" },
+            { "id": "eng-1-ch-13-t5", "titleBn": "Poem: 'Hope' is the thing with feathers — এমিলি ডিকিনসন (Emily Dickinson)", "weight": "high" },
+            { "id": "eng-1-ch-13-t6", "titleBn": "Poem: Bird — পাবলো নেরুদা (Pablo Neruda)", "weight": "medium" },
+            { "id": "eng-1-ch-13-t7", "titleBn": "Drama: The Proposal — আন্তন চেখভ (Anton Chekhov)", "weight": "high" }
+          ]
+        },
+        {
+          "id": "eng-1-ch-14",
+          "number": 14,
+          "titleBn": "আনসিন পঠন ও লিখিত রচনা দক্ষতা (Unseen Reading & Guided Writing Skills)",
+          "titleEn": "Unseen Reading & Guided Writing Skills",
+          "recommendedClass": "XII",
+          "estimatedHours": 10,
+          "topics": [
+            { "id": "eng-1-ch-14-t1", "titleBn": "Cloze Test with Clues (৫ নম্বর) ও Cloze Test without Clues (১০ নম্বর)", "weight": "high" },
+            { "id": "eng-1-ch-14-t2", "titleBn": "Rearranging Unseen Sentences (১০ নম্বর) অনুশীলন", "weight": "high" },
+            { "id": "eng-1-ch-14-t3", "titleBn": "Writing Paragraph by Answering Questions (১০ নম্বর) ও Completing a Story (৭ নম্বর)", "weight": "high" },
+            { "id": "eng-1-ch-14-t4", "titleBn": "Writing Informal Letters / E-mails (৫ নম্বর)", "weight": "medium" },
+            { "id": "eng-1-ch-14-t5", "titleBn": "Analyzing Maps / Graphs / Charts (১০ নম্বর)", "weight": "high" },
+            { "id": "eng-1-ch-14-t6", "titleBn": "Appreciating Short Stories / Poems — Theme Writing (৮ নম্বর)", "weight": "high" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "eng-2",
+      "code": "108",
+      "stream": "compulsory",
+      "nameBn": "ইংরেজি ২য় পত্র (Grammar & Composition)",
+      "nameEn": "English 2nd Paper (Grammar & Composition)",
+      "paper": 2,
+      "marks": { "cq": 100, "mcq": 0, "practical": 0, "total": 100 },
+      "chapters": [
+        {
+          "id": "eng-2-ch-1",
+          "number": 1,
+          "titleBn": "আর্টিকেলের ব্যবহার (Gap Filling with Articles)",
+          "titleEn": "Gap Filling Activities without Clues (Articles)",
+          "recommendedClass": "XI",
+          "estimatedHours": 4,
+          "topics": [
+            { "id": "eng-2-ch-1-t1", "titleBn": "Indefinite Articles (A / An) ব্যবহারের মৌলিক ও ধ্বনিভিত্তিক নিয়ম", "weight": "high" },
+            { "id": "eng-2-ch-1-t2", "titleBn": "Definite Article (The) ব্যবহারের ক্ষেত্র ও নির্দিষ্টকরণ", "weight": "high" },
+            { "id": "eng-2-ch-1-t3", "titleBn": "Zero Article / Omission of Articles (× চিহ্নের ব্যবহার)", "weight": "high" },
+            { "id": "eng-2-ch-1-t4", "titleBn": "বোর্ড প্রশ্নভিত্তিক অনুচ্ছেদ অনুশীলন (০.৫×১০ = ৫ নম্বর)", "weight": "high" }
+          ]
+        },
+        {
+          "id": "eng-2-ch-2",
+          "number": 2,
+          "titleBn": "উপযুক্ত প্রিপজিশনের ব্যবহার (Gap Filling with Prepositions)",
+          "titleEn": "Gap Filling Activities without Clues (Prepositions)",
+          "recommendedClass": "XI",
+          "estimatedHours": 6,
+          "topics": [
+            { "id": "eng-2-ch-2-t1", "titleBn": "স্থান, কাল ও দিক নির্দেশক প্রিপজিশন (in, on, at, by, for, since, into, through)", "weight": "high" },
+            { "id": "eng-2-ch-2-t2", "titleBn": "Verb, Adjective ও Noun-ভিত্তিক Appropriate Prepositions", "weight": "high" },
+            { "id": "eng-2-ch-2-t3", "titleBn": "Phrase Prepositions ও প্রাসঙ্গিক অর্থভেদে প্রয়োগ", "weight": "medium" },
+            { "id": "eng-2-ch-2-t4", "titleBn": "Contextual Passage অনুশীলন (০.৫×১০ = ৫ নম্বর)", "weight": "high" }
+          ]
+        },
+        {
+          "id": "eng-2-ch-3",
+          "number": 3,
+          "titleBn": "বিশেষ শব্দ ও ফ্রেজের ব্যবহার (Special Uses of Words & Phrases)",
+          "titleEn": "Gap Filling with Clues (Special Uses of Words & Phrases)",
+          "recommendedClass": "XI",
+          "estimatedHours": 4,
+          "topics": [
+            { "id": "eng-2-ch-3-t1", "titleBn": "Modal-like Phrases: was born, have to/has to, would rather, had better, let alone", "weight": "high" },
+            { "id": "eng-2-ch-3-t2", "titleBn": "Conjunctional & Correlative Uses: as soon as, what if, as if, unless, no sooner had", "weight": "high" },
+            { "id": "eng-2-ch-3-t3", "titleBn": "Interrogative & Introductory Structures: what's...like, what does...look like, introductory 'there' & 'it'", "weight": "high" },
+            { "id": "eng-2-ch-3-t4", "titleBn": "বোর্ড প্রশ্নভিত্তিক বক্স-সহ শূন্যস্থান পূরণ (০.৫×১০ = ৫ নম্বর)", "weight": "high" }
+          ]
+        },
+        {
+          "id": "eng-2-ch-4",
+          "number": 4,
+          "titleBn": "বাক্য সম্পূর্ণকরণ (Completing Sentences)",
+          "titleEn": "Completing Sentences (Conditionals, Clauses & Phrases)",
+          "recommendedClass": "XI",
+          "estimatedHours": 6,
+          "topics": [
+            { "id": "eng-2-ch-4-t1", "titleBn": "Zero, First, Second ও Third Conditionals-এর গঠন ও প্রয়োগ", "weight": "high" },
+            { "id": "eng-2-ch-4-t2", "titleBn": "সমাপিকা ও অসমাপিকা সূত্র: it is high time, lest, so that, in order to, with a view to", "weight": "high" },
+            { "id": "eng-2-ch-4-t3", "titleBn": "Noun, Adjective, Adverbial Clause ও প্রবাদ-প্রবচন ব্যবহারে বাক্য সমাপ্তি", "weight": "medium" },
+            { "id": "eng-2-ch-4-t4", "titleBn": "বোর্ড প্রশ্ন অনুশীলন (০.৫×১০ = ৫ নম্বর)", "weight": "high" }
+          ]
+        },
+        {
+          "id": "eng-2-ch-5",
+          "number": 5,
+          "titleBn": "ক্রিয়ার সঠিক রূপ ও কর্তা-ক্রিয়ার সামঞ্জস্য (Right Form of Verbs)",
+          "titleEn": "Use of Verbs (Right Form of Verbs & Subject-Verb Agreement)",
+          "recommendedClass": "XI",
+          "estimatedHours": 7,
+          "topics": [
+            { "id": "eng-2-ch-5-t1", "titleBn": "Subject-Verb Agreement-এর পূর্ণাঙ্গ নিয়মাবলি", "weight": "high" },
+            { "id": "eng-2-ch-5-t2", "titleBn": "Tense, Sequence of Tenses ও Passive Voice-এ ক্রিয়ার রূপ", "weight": "high" },
+            { "id": "eng-2-ch-5-t3", "titleBn": "Gerund, Participle, Infinitive, Causative ও Subjunctive Verb", "weight": "high" },
+            { "id": "eng-2-ch-5-t4", "titleBn": "Contextual Passage-এ ক্রিয়ার রূপ নির্ণয় অনুশীলন (০.৫×১০ = ৫ নম্বর)", "weight": "high" }
+          ]
+        },
+        {
+          "id": "eng-2-ch-6",
+          "number": 6,
+          "titleBn": "বাক্য রূপান্তর (Changing Sentences)",
+          "titleEn": "Changing Sentences (Voice, Sentence Types & Degree)",
+          "recommendedClass": "XI",
+          "estimatedHours": 6,
+          "topics": [
+            { "id": "eng-2-ch-6-t1", "titleBn": "Simple, Complex ও Compound Sentence-এর পারস্পরিক রূপান্তর", "weight": "high" },
+            { "id": "eng-2-ch-6-t2", "titleBn": "Active ও Passive Voice পরিবর্তন (বিভিন্ন Tense ও ব্যতিক্রমসহ)", "weight": "high" },
+            { "id": "eng-2-ch-6-t3", "titleBn": "Positive, Comparative ও Superlative Degree পরিবর্তন", "weight": "medium" },
+            { "id": "eng-2-ch-6-t4", "titleBn": "Assertive, Interrogative, Imperative, Exclamatory, Affirmative ও Negative রূপান্তর (১×৫ = ৫ নম্বর)", "weight": "high" }
+          ]
+        },
+        {
+          "id": "eng-2-ch-7",
+          "number": 7,
+          "titleBn": "উক্তি পরিবর্তন (Narrative Style)",
+          "titleEn": "Narrative Style (Direct to Indirect and Vice Versa)",
+          "recommendedClass": "XI",
+          "estimatedHours": 5,
+          "topics": [
+            { "id": "eng-2-ch-7-t1", "titleBn": "Person, Tense ও Adverbial-এর পরিবর্তন নিয়ম", "weight": "high" },
+            { "id": "eng-2-ch-7-t2", "titleBn": "পাঁচ প্রকার Sentence (Assertive থেকে Exclamatory)-এর উক্তি পরিবর্তন", "weight": "high" },
+            { "id": "eng-2-ch-7-t3", "titleBn": "Passage Narration: একাধিক বক্তা, সম্বোধন, Sir/Yes/No ও সংযোগ বাক্য", "weight": "high" },
+            { "id": "eng-2-ch-7-t4", "titleBn": "Direct ও Indirect উভয়মুখী Passage Narration অনুশীলন (৫ নম্বর)", "weight": "high" }
+          ]
+        },
+        {
+          "id": "eng-2-ch-8",
+          "number": 8,
+          "titleBn": "সর্বনামের সুস্পষ্ট ব্যবহার (Pronoun Reference)",
+          "titleEn": "Pronoun Reference and Pronoun Agreement",
+          "recommendedClass": "XII",
+          "estimatedHours": 4,
+          "topics": [
+            { "id": "eng-2-ch-8-t1", "titleBn": "Unclear / Ambiguous Pronoun Reference শনাক্তকরণ", "weight": "high" },
+            { "id": "eng-2-ch-8-t2", "titleBn": "Antecedent-এর সাথে Number, Gender ও Person সামঞ্জস্য (Agreement)", "weight": "high" },
+            { "id": "eng-2-ch-8-t3", "titleBn": "Demonstrative, Relative ও Indefinite Pronoun সংশোধন", "weight": "medium" },
+            { "id": "eng-2-ch-8-t4", "titleBn": "অনুচ্ছেদ পুনর্লিখন ও পরিবর্তিত অংশ Underline অনুশীলন (১×৫ = ৫ নম্বর)", "weight": "high" }
+          ]
+        },
+        {
+          "id": "eng-2-ch-9",
+          "number": 9,
+          "titleBn": "মডিফায়ারের ব্যবহার (Use of Modifiers)",
+          "titleEn": "Use of Modifiers (Pre-modifiers & Post-modifiers)",
+          "recommendedClass": "XII",
+          "estimatedHours": 5,
+          "topics": [
+            { "id": "eng-2-ch-9-t1", "titleBn": "Pre-modifiers: Adjective, Noun-adjective, Determiner, Quantifier, Participle ও Possessive", "weight": "high" },
+            { "id": "eng-2-ch-9-t2", "titleBn": "Post-modifiers: Appositive, Infinitive Phrase, Prepositional Phrase ও Relative Clause", "weight": "high" },
+            { "id": "eng-2-ch-9-t3", "titleBn": "Intensifiers ও Adverbial Modifiers-এর প্রয়োগ", "weight": "medium" },
+            { "id": "eng-2-ch-9-t4", "titleBn": "নির্দেশনা অনুযায়ী শূন্যস্থানে Modifier বসানো (০.৫×১০ = ৫ নম্বর)", "weight": "high" }
+          ]
+        },
+        {
+          "id": "eng-2-ch-10",
+          "number": 10,
+          "titleBn": "বাক্য সংযোজকের ব্যবহার (Use of Sentence Connectors)",
+          "titleEn": "Use of Sentence Connectors",
+          "recommendedClass": "XII",
+          "estimatedHours": 5,
+          "topics": [
+            { "id": "eng-2-ch-10-t1", "titleBn": "Addition ও Sequence Connectors (moreover, furthermore, firstly, finally)", "weight": "high" },
+            { "id": "eng-2-ch-10-t2", "titleBn": "Contrast ও Concession Connectors (however, nevertheless, although, on the contrary)", "weight": "high" },
+            { "id": "eng-2-ch-10-t3", "titleBn": "Cause, Effect, Condition ও Example Connectors (therefore, consequently, for instance)", "weight": "high" },
+            { "id": "eng-2-ch-10-t4", "titleBn": "অনুচ্ছেদ-ভিত্তিক Sentence Connectors অনুশীলন (০.৫×১০ = ৫ নম্বর)", "weight": "high" }
+          ]
+        },
+        {
+          "id": "eng-2-ch-11",
+          "number": 11,
+          "titleBn": "সমার্থক ও বিপরীতার্থক শব্দ (Synonyms & Antonyms)",
+          "titleEn": "Use of Synonym and Antonym",
+          "recommendedClass": "XII",
+          "estimatedHours": 5,
+          "topics": [
+            { "id": "eng-2-ch-11-t1", "titleBn": "Part of Speech ও Tense বজায় রেখে Synonym ও Antonym নির্ণয়ের নিয়ম", "weight": "high" },
+            { "id": "eng-2-ch-11-t2", "titleBn": "Prefix ও Suffix যুক্ত করে Antonym গঠনের কৌশল", "weight": "medium" },
+            { "id": "eng-2-ch-11-t3", "titleBn": "প্রসঙ্গভিত্তিক অর্থ (Contextual Meaning) নির্ণয়", "weight": "high" },
+            { "id": "eng-2-ch-11-t4", "titleBn": "বোর্ড প্রশ্নভিত্তিক শব্দভাণ্ডার অনুশীলন (০.৫×১০ = ৫ নম্বর)", "weight": "high" }
+          ]
+        },
+        {
+          "id": "eng-2-ch-12",
+          "number": 12,
+          "titleBn": "বিরাম চিহ্ন ও বড় হাতের অক্ষর (Punctuation & Capitalization)",
+          "titleEn": "Punctuation and Capitalization",
+          "recommendedClass": "XII",
+          "estimatedHours": 4,
+          "topics": [
+            { "id": "eng-2-ch-12-t1", "titleBn": "Full Stop, Comma, Semicolon ও Colon ব্যবহারের নিয়ম", "weight": "high" },
+            { "id": "eng-2-ch-12-t2", "titleBn": "Inverted Commas (Quotation Marks), Apostrophe ও Hyphen-এর সঠিক প্রয়োগ", "weight": "high" },
+            { "id": "eng-2-ch-12-t3", "titleBn": "Question Mark, Exclamation Mark ও Capitalization বিধি", "weight": "medium" },
+            { "id": "eng-2-ch-12-t4", "titleBn": "সংলাপ ও অনুচ্ছেদে ১০টি ত্রুটি সংশোধন অনুশীলন (০.৫×১০ = ৫ নম্বর)", "weight": "high" }
+          ]
+        },
+        {
+          "id": "eng-2-ch-13",
+          "number": 13,
+          "titleBn": "আনুষ্ঠানিক পত্র ও ই-মেইল (Formal Letter / E-mail)",
+          "titleEn": "Formal Letter and E-mail Writing",
+          "recommendedClass": "XI",
+          "estimatedHours": 5,
+          "topics": [
+            { "id": "eng-2-ch-13-t1", "titleBn": "কলেজ অধ্যক্ষ বা কর্তৃপক্ষের নিকট আবেদনপত্রের আধুনিক প্রমিত ফরম্যাট", "weight": "high" },
+            { "id": "eng-2-ch-13-t2", "titleBn": "অভিযোগপত্র (Complaint Letter), অনলাইন ক্রয়-ত্রুটি ও নাগরিক সমস্যাবিষয়ক পত্র", "weight": "high" },
+            { "id": "eng-2-ch-13-t3", "titleBn": "দাপ্তরিক ও প্রাতিষ্ঠানিক Formal E-mail কাঠামো ও ভাষাশৈলী", "weight": "medium" },
+            { "id": "eng-2-ch-13-t4", "titleBn": "বোর্ড স্ট্যান্ডার্ড Formal Letter ও E-mail অনুশীলন (৮ নম্বর)", "weight": "high" }
+          ]
+        },
+        {
+          "id": "eng-2-ch-14",
+          "number": 14,
+          "titleBn": "সংবাদপত্র প্রতিবেদন রচনা (Report Writing)",
+          "titleEn": "Report Writing for Newspapers",
+          "recommendedClass": "XII",
+          "estimatedHours": 5,
+          "topics": [
+            { "id": "eng-2-ch-14-t1", "titleBn": "Newspaper Report-এর কাঠামো: Headline, Byline, Dateline, Lead & Body", "weight": "high" },
+            { "id": "eng-2-ch-14-t2", "titleBn": "সামাজিক সমস্যা (কিশোর গ্যাং, মাদক, যানজট, দ্রব্যমূল্য, খাদ্য ভেজাল) বিষয়ক প্রতিবেদন", "weight": "high" },
+            { "id": "eng-2-ch-14-t3", "titleBn": "সাংস্কৃতিক অনুষ্ঠান, প্রদর্শনী, পুরস্কার বিতরণী ও দুর্যোগবিষয়ক প্রতিবেদন", "weight": "medium" },
+            { "id": "eng-2-ch-14-t4", "titleBn": "নমুনা প্রতিবেদন অনুশীলন (৮ নম্বর)", "weight": "high" }
+          ]
+        },
+        {
+          "id": "eng-2-ch-15",
+          "number": 15,
+          "titleBn": "অনুচ্ছেদ রচনা (Paragraph Writing)",
+          "titleEn": "Paragraph Writing (Listing, Cause-Effect, Comparison & Contrast)",
+          "recommendedClass": "XI",
+          "estimatedHours": 6,
+          "topics": [
+            { "id": "eng-2-ch-15-t1", "titleBn": "Topic Sentence, Supporting Details ও Concluding Sentence-এর সুবিন্যস্ত গঠন", "weight": "high" },
+            { "id": "eng-2-ch-15-t2", "titleBn": "Listing / Description ও Narration ভিত্তিক অনুচ্ছেদ", "weight": "high" },
+            { "id": "eng-2-ch-15-t3", "titleBn": "Comparison and Contrast অনুচ্ছেদ (যেমন—Early vs Late Rising, City vs Village Life)", "weight": "high" },
+            { "id": "eng-2-ch-15-t4", "titleBn": "Cause and Effect অনুচ্ছেদ (যেমন—Climate Change, Deforestation, Road Accidents) (১০ নম্বর)", "weight": "high" }
+          ]
+        },
+        {
+          "id": "eng-2-ch-16",
+          "number": 16,
+          "titleBn": "মুক্ত প্রবন্ধ রচনা (Free Writing / Short Composition)",
+          "titleEn": "Free Writing / Short Composition (200-250 words)",
+          "recommendedClass": "XII",
+          "estimatedHours": 6,
+          "topics": [
+            { "id": "eng-2-ch-16-t1", "titleBn": "Descriptive ও Narrative Composition লিখন কৌশল (২০০–২৫০ শব্দ)", "weight": "high" },
+            { "id": "eng-2-ch-16-t2", "titleBn": "Persuasive / Argumentative ও সমসাময়িক সমস্যামূলক রচনা", "weight": "high" },
+            { "id": "eng-2-ch-16-t3", "titleBn": "বিজ্ঞান, প্রযুক্তি, নৈতিক মূল্যবোধ, পরিবেশ ও পেশাভিত্তিক প্রবন্ধ", "weight": "high" },
+            { "id": "eng-2-ch-16-t4", "titleBn": "সংগঠিত অনুচ্ছেদবিন্যাস ও প্রমিত ইংরেজি উপস্থাপন অনুশীলন (১৪ নম্বর)", "weight": "high" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ict",
+      "code": "275",
+      "stream": "compulsory",
+      "nameBn": "তথ্য ও যোগাযোগ প্রযুক্তি",
+      "nameEn": "Information and Communication Technology",
+      "paper": 1,
+      "marks": { "cq": 50, "mcq": 25, "practical": 25, "total": 100 },
+      "chapters": [
+        {
+          "id": "ict-ch-1",
+          "number": 1,
+          "titleBn": "তথ্য ও যোগাযোগ প্রযুক্তি: বিশ্ব ও বাংলাদেশ প্রেক্ষিত",
+          "titleEn": "Information and Communication Technology: World and Bangladesh Perspective",
+          "recommendedClass": "XI",
+          "estimatedHours": 10,
+          "topics": [
+            { "id": "ict-ch-1-t1", "titleBn": "বিশ্বগ্রামের ধারণা (Global Village), প্রতিষ্ঠার উপাদান ও প্রভাব (যোগাযোগ, শিক্ষা, চিকিৎসা, কর্মসংস্থান)", "weight": "high" },
+            { "id": "ict-ch-1-t2", "titleBn": "ভার্চুয়াল রিয়েলিটি (Virtual Reality): উপাদান ও প্রাত্যহিক জীবনে ব্যবহার", "weight": "high" },
+            { "id": "ict-ch-1-t3", "titleBn": "কৃত্রিম বুদ্ধিমত্তা (Artificial Intelligence) ও রোবোটিক্স (Robotics)", "weight": "high" },
+            { "id": "ict-ch-1-t4", "titleBn": "ক্রায়োসার্জারি (Cryosurgery) ও মহাকাশ অভিযান (Space Exploration)", "weight": "medium" },
+            { "id": "ict-ch-1-t5", "titleBn": "বায়োমেট্রিক্স (Biometrics) ও বায়োইনফরমেটিক্স (Bioinformatics)", "weight": "high" },
+            { "id": "ict-ch-1-t6", "titleBn": "জেনেটিক ইঞ্জিনিয়ারিং (Genetic Engineering) ও ন্যানোটেকনোলজি (Nanotechnology)", "weight": "high" },
+            { "id": "ict-ch-1-t7", "titleBn": "তথ্য ও যোগাযোগ প্রযুক্তি ব্যবহারের নৈতিকতা ও সাইবার অপরাধ", "weight": "medium" }
+          ]
+        },
+        {
+          "id": "ict-ch-2",
+          "number": 2,
+          "titleBn": "কমিউনিকেশন সিস্টেমস ও নেটওয়ার্কিং",
+          "titleEn": "Communication Systems and Networking",
+          "recommendedClass": "XI",
+          "estimatedHours": 14,
+          "topics": [
+            { "id": "ict-ch-2-t1", "titleBn": "ডেটা কমিউনিকেশন সিস্টেমের উপাদান ও ব্যান্ডউইথ (Bandwidth)", "weight": "high" },
+            { "id": "ict-ch-2-t2", "titleBn": "ডেটা ট্রান্সমিশন মেথড: অ্যাসিনক্রোনাস, সিনক্রোনাস ও আইসোক্রোনাস", "weight": "high" },
+            { "id": "ict-ch-2-t3", "titleBn": "ডেটা ট্রান্সমিশন মোড: সিমপ্লেক্স, হাফ-ডুপ্লেক্স, ফুল-ডুপ্লেক্স ও মাল্টিকাস্ট/ব্রডকাস্ট", "weight": "high" },
+            { "id": "ict-ch-2-t4", "titleBn": "তারযুক্ত মাধ্যম (Wired Media): টুইস্টেড পেয়ার, কো-অ্যাক্সিয়াল ও অপটিক্যাল ফাইবার ক্যাবল", "weight": "high" },
+            { "id": "ict-ch-2-t5", "titleBn": "তারবিহীন মাধ্যম (Wireless Media): রেডিও ওয়েভ, মাইক্রোওয়েভ, ইনফ্রারেড, ব্লুটুথ, Wi-Fi ও WiMAX", "weight": "high" },
+            { "id": "ict-ch-2-t6", "titleBn": "মোবাইল যোগাযোগের প্রজন্ম (1G থেকে 5G) ও প্রযুক্তি (GSM, CDMA)", "weight": "medium" },
+            { "id": "ict-ch-2-t7", "titleBn": "নেটওয়ার্কের প্রকারভেদ (PAN, LAN, MAN, WAN), নেটওয়ার্ক ডিভাইস (Hub, Switch, Router, Modem, Bridge, Gateway) ও টপোলজি", "weight": "high" },
+            { "id": "ict-ch-2-t8", "titleBn": "ক্লাউড কম্পিউটিং (Cloud Computing): ধারণা, মডেল ও সুবিধা", "weight": "medium" }
+          ]
+        },
+        {
+          "id": "ict-ch-3",
+          "number": 3,
+          "titleBn": "সংখ্যা পদ্ধতি ও ডিজিটাল ডিভাইস",
+          "titleEn": "Number System and Digital Devices",
+          "recommendedClass": "XI",
+          "estimatedHours": 18,
+          "topics": [
+            { "id": "ict-ch-3-t1", "titleBn": "সংখ্যা পদ্ধতির প্রকারভেদ (Decimal, Binary, Octal, Hexadecimal) ও পারস্পরিক রূপান্তর", "weight": "high" },
+            { "id": "ict-ch-3-t2", "titleBn": "বাইনারি যোগ-বিয়োগ, চিহ্নযুক্ত সংখ্যা (Signed Number) ও ২-এর পরিপূরক (2's Complement)", "weight": "high" },
+            { "id": "ict-ch-3-t3", "titleBn": "কোড (Codes): BCD, EBCDIC, ASCII এবং Unicode (বাংলা বর্ণমালার সমর্থন)", "weight": "high" },
+            { "id": "ict-ch-3-t4", "titleBn": "বুলিয়ান বীজগণিত (Boolean Algebra), মৌলিক উপপাদ্য ও ডি-মরগ্যানের উপপাদ্য (De Morgan's Theorems)", "weight": "high" },
+            { "id": "ict-ch-3-t5", "titleBn": "সত্যক সারণি (Truth Table) ও বুলিয়ান ফাংশন সরলীকরণ", "weight": "high" },
+            { "id": "ict-ch-3-t6", "titleBn": "লজিক গেইট (Logic Gates): মৌলিক গেইট, যৌগিক গেইট ও সর্বজনীন গেইট (NAND, NOR) বাস্তবায়ন", "weight": "high" },
+            { "id": "ict-ch-3-t7", "titleBn": "এনকোডার (Encoder), ডিকোডার (Decoder) ও অ্যাডার (Half Adder ও Full Adder)", "weight": "high" },
+            { "id": "ict-ch-3-t8", "titleBn": "ফ্লিপ-ফ্লপ (Flip-Flop), রেজিস্টার (Register) ও কাউন্টার (Counter)", "weight": "medium" }
+          ]
+        },
+        {
+          "id": "ict-ch-4",
+          "number": 4,
+          "titleBn": "ওয়েব ডিজাইন পরিচিতি এবং HTML",
+          "titleEn": "Introduction to Web Design and HTML",
+          "recommendedClass": "XI",
+          "estimatedHours": 14,
+          "topics": [
+            { "id": "ict-ch-4-t1", "titleBn": "ওয়েব ডিজাইনের মৌলিক ধারণা, ক্লায়েন্ট-সার্ভার, Static বনাম Dynamic ওয়েবসাইট", "weight": "medium" },
+            { "id": "ict-ch-4-t2", "titleBn": "আইপি অ্যাড্রেস (IP Address), ডোমেইন নেম (Domain Name), URL ও ওয়েব ব্রাউজার", "weight": "high" },
+            { "id": "ict-ch-4-t3", "titleBn": "ওয়েবসাইটের কাঠামো (Structure): Linear, Tree/Hierarchical, Network ও Hybrid", "weight": "high" },
+            { "id": "ict-ch-4-t4", "titleBn": "HTML-এর মৌলিক কাঠামো, ট্যাগ, অ্যাট্রিবিউট ও টেক্সট ফরম্যাটিং ট্যাগ (b, i, u, sup, sub, pre, font)", "weight": "high" },
+            { "id": "ict-ch-4-t5", "titleBn": "HTML-এ লিস্ট তৈরি: Ordered List (<ol>), Unordered List (<ul>) ও Definition List", "weight": "high" },
+            { "id": "ict-ch-4-t6", "titleBn": "HTML-এ হাইপারলিঙ্ক (<a>) ও চিত্র সংযুক্তি (<img>)", "weight": "high" },
+            { "id": "ict-ch-4-t7", "titleBn": "HTML টেবিল তৈরি (<table>, <tr>, <th>, <td>, rowspan, colspan ও cell alignment)", "weight": "high" },
+            { "id": "ict-ch-4-t8", "titleBn": "ওয়েব পেজ ডিজাইন, ফর্ম ও ওয়েবসাইট পাবলিশিং (Domain Registration ও Web Hosting)", "weight": "medium" }
+          ]
+        },
+        {
+          "id": "ict-ch-5",
+          "number": 5,
+          "titleBn": "প্রোগ্রামিং ভাষা",
+          "titleEn": "Programming Language",
+          "recommendedClass": "XII",
+          "estimatedHours": 20,
+          "topics": [
+            { "id": "ict-ch-5-t1", "titleBn": "প্রোগ্রামিং ভাষার প্রজন্ম (1GL–5GL) ও অনুবাদক প্রোগ্রাম (Compiler, Interpreter, Assembler)", "weight": "high" },
+            { "id": "ict-ch-5-t2", "titleBn": "প্রোগ্রাম তৈরির ধাপ, অ্যালগরিদম (Algorithm) ও ফ্লোচার্ট (Flowchart) অঙ্কন", "weight": "high" },
+            { "id": "ict-ch-5-t3", "titleBn": "সি প্রোগ্রামিং-এর মৌলিক গঠন, ডেটা টাইপ, চলক (Variable), ধ্রুবক ও ইনপুট/আউটপুট (scanf, printf)", "weight": "high" },
+            { "id": "ict-ch-5-t4", "titleBn": "অপারেটর ও রাশিমালা (Operators & Expressions): গাণিতিক, রিলেশনাল ও লজিক্যাল", "weight": "high" },
+            { "id": "ict-ch-5-t5", "titleBn": "কন্ট্রোল স্টেটমেন্ট: সিদ্ধান্তমূলক (if, if-else, else-if ladder, switch-case)", "weight": "high" },
+            { "id": "ict-ch-5-t6", "titleBn": "লুপ স্টেটমেন্ট (Loop Control): for, while ও do-while লুপ এবং break/continue", "weight": "high" },
+            { "id": "ict-ch-5-t7", "titleBn": "ধারার যোগফল, গ.সা.গু, মৌলিক সংখ্যা, ফ্যাক্টোরিয়াল ও ফিবোনাচ্চি প্রোগ্রাম অনুশীলন", "weight": "high" },
+            { "id": "ict-ch-5-t8", "titleBn": "অ্যারে (Array) ও ফাংশন (Function) — C প্রোগ্রামে মৌলিক ব্যবহার", "weight": "medium" }
+          ]
+        },
+        {
+          "id": "ict-ch-6",
+          "number": 6,
+          "titleBn": "ডেটাবেজ ম্যানেজমেন্ট সিস্টেম",
+          "titleEn": "Database Management System",
+          "recommendedClass": "XII",
+          "estimatedHours": 12,
+          "topics": [
+            { "id": "ict-ch-6-t1", "titleBn": "ডেটা, ইনফরমেশন, ডেটাবেজ ও DBMS-এর মৌলিক ধারণা এবং RDBMS", "weight": "high" },
+            { "id": "ict-ch-6-t2", "titleBn": "ডেটাবেজ ফিল্ড, রেকর্ড, টেবিল ও ডেটা টাইপ (Text, Number, Currency, Date/Time, Boolean)", "weight": "high" },
+            { "id": "ict-ch-6-t3", "titleBn": "কী (Keys): Primary Key, Composite Primary Key ও Foreign Key", "weight": "high" },
+            { "id": "ict-ch-6-t4", "titleBn": "ডেটাবেজ রিলেশন (Relationships): One-to-One, One-to-Many, Many-to-One ও Many-to-Many", "weight": "high" },
+            { "id": "ict-ch-6-t5", "titleBn": "SQL কুয়েরি: DDL (CREATE, ALTER, DROP) ও DML (SELECT, INSERT, UPDATE, DELETE)", "weight": "high" },
+            { "id": "ict-ch-6-t6", "titleBn": "ডেটা সর্টিং (Sorting) ও ইনডেক্সিং (Indexing)-এর পার্থক্য ও ব্যবহার", "weight": "high" },
+            { "id": "ict-ch-6-t7", "titleBn": "ডেটাবেজ নিরাপত্তা (Data Security) ও এনক্রিপশন (Cryptography/Encryption)", "weight": "medium" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "phy-1",
+      "code": "174",
+      "stream": "science",
+      "nameBn": "পদার্থবিজ্ঞান ১ম পত্র",
+      "nameEn": "Physics 1st Paper",
+      "paper": 1,
+      "marks": { "cq": 50, "mcq": 25, "practical": 25, "total": 100 },
+      "chapters": [
+        {
+          "id": "phy-1-ch-1",
+          "number": 1,
+          "titleBn": "ভৌত জগৎ ও পরিমাপ",
+          "titleEn": "Physical World and Measurement",
+          "recommendedClass": "XI",
+          "estimatedHours": 6,
+          "topics": [
+            { "id": "phy-1-ch-1-t1", "titleBn": "পদার্থবিজ্ঞানের পরিসর, প্রকৃতির মৌলিক বলসমূহ ও বিজ্ঞানের অবদান", "weight": "medium" },
+            { "id": "phy-1-ch-1-t2", "titleBn": "রাশি, মৌলিক ও লব্ধ একক (SI Units) এবং মাত্রা সমীকরণ (Dimensional Analysis)", "weight": "high" },
+            { "id": "phy-1-ch-1-t3", "titleBn": "পরিমাপের যন্ত্রপাতি: ভার্নিয়ার স্কেল (Vernier Scale), স্ক্রু গজ (Screw Gauge) ও স্ফেরোমিটার (Spherometer)", "weight": "high" },
+            { "id": "phy-1-ch-1-t4", "titleBn": "পরিমাপে ত্রুটি (Error Analysis): পরম, আপেক্ষিক ও শতকরা ত্রুটি হিসাব", "weight": "high" },
+            { "id": "phy-1-ch-1-t5", "titleBn": "তাৎপর্যপূর্ণ অঙ্কসংখ্যা (Significant Figures) ও বৈজ্ঞানিক পরিভাষা", "weight": "medium" }
+          ]
+        },
+        {
+          "id": "phy-1-ch-2",
+          "number": 2,
+          "titleBn": "ভেক্টর",
+          "titleEn": "Vectors",
+          "recommendedClass": "XI",
+          "estimatedHours": 14,
+          "topics": [
+            { "id": "phy-1-ch-2-t1", "titleBn": "স্কেলার ও ভেক্টর রাশি, বিভিন্ন প্রকার ভেক্টর ও একক ভেক্টর (Unit Vector)", "weight": "medium" },
+            { "id": "phy-1-ch-2-t2", "titleBn": "ভেক্টর যোগের ত্রিভুজ, বহুভুজ ও সামান্তরিক সূত্র (Parallelogram Law)", "weight": "high" },
+            { "id": "phy-1-ch-2-t3", "titleBn": "ভেক্টর উপাংশ বিভাজন (Resolution of Vectors), আপেক্ষিক বেগ ও নদী-নৌকা/বৃষ্টি-ছাতা সমস্যা", "weight": "high" },
+            { "id": "phy-1-ch-2-t4", "titleBn": "আয়ত একক ভেক্টর (i, j, k) ও অবস্থান ভেক্টর", "weight": "high" },
+            { "id": "phy-1-ch-2-t5", "titleBn": "ভেক্টরের স্কেলার গুণন (Dot Product) ও ভেক্টর গুণন (Cross Product) এবং জ্যামিতিক প্রয়োগ", "weight": "high" },
+            { "id": "phy-1-ch-2-t6", "titleBn": "ভেক্টর ক্যালকুলাস: গ্র্যাডিয়েন্ট (Gradient), ডাইভারজেন্স (Divergence) ও কার্ল (Curl)", "weight": "high" }
+          ]
+        },
+        {
+          "id": "phy-1-ch-3",
+          "number": 3,
+          "titleBn": "গতিবিদ্যা",
+          "titleEn": "Dynamics",
+          "recommendedClass": "XI",
+          "estimatedHours": 12,
+          "topics": [
+            { "id": "phy-1-ch-3-t1", "titleBn": "প্রসঙ্গ কাঠামো (Reference Frame), সরণ, বেগ ও ত্বরণের ক্যালকুলাস-ভিত্তিক সম্পর্ক", "weight": "high" },
+            { "id": "phy-1-ch-3-t2", "titleBn": "একমাত্রিক গতির সমীকরণসমূহ ও বেগ-সময়/সরণ-সময় লেখচিত্র (Graphs)", "weight": "high" },
+            { "id": "phy-1-ch-3-t3", "titleBn": "পড়ন্ত বস্তুর গতি (Motion under Gravity) ও উল্লম্ব নিক্ষেপ", "weight": "high" },
+            { "id": "phy-1-ch-3-t4", "titleBn": "দ্বিমাত্রিক গতি: প্রাস বা প্রক্ষেপকের গতি (Projectile Motion — বিচরণকাল, পাল্লা, সর্বোচ্চ উচ্চতা)", "weight": "high" },
+            { "id": "phy-1-ch-3-t5", "titleBn": "সুষম বৃত্তাকার গতি (Uniform Circular Motion), কৌণিক বেগ ও কেন্দ্রমুখী ত্বরণ", "weight": "high" }
+          ]
+        },
+        {
+          "id": "phy-1-ch-4",
+          "number": 4,
+          "titleBn": "নিউটনিয়ান বলবিদ্যা",
+          "titleEn": "Newtonian Mechanics",
+          "recommendedClass": "XI",
+          "estimatedHours": 16,
+          "topics": [
+            { "id": "phy-1-ch-4-t1", "titleBn": "নিউটনের গতিসূত্রসমূহ, জড়তা, ভরবেগ, বলের ঘাত (Impulse) ও ঘাতবল", "weight": "high" },
+            { "id": "phy-1-ch-4-t2", "titleBn": "রৈখিক ভরবেগের নিত্যতা সূত্র (Conservation of Linear Momentum) ও রকেটের গতি", "weight": "high" },
+            { "id": "phy-1-ch-4-t3", "titleBn": "কেন্দ্রমুখী বল (Centripetal Force) ও রাস্তার ব্যাংকিং (Banking of Roads)", "weight": "high" },
+            { "id": "phy-1-ch-4-t4", "titleBn": "জড়তার ভ্রামক (Moment of Inertia), চক্রগতির ব্যাসার্ধ ও লম্ব/সমান্তরাল অক্ষ উপপাদ্য", "weight": "high" },
+            { "id": "phy-1-ch-4-t5", "titleBn": "টর্ক (Torque), কৌণিক ভরবেগ (Angular Momentum) ও এর নিত্যতা সূত্র", "weight": "high" },
+            { "id": "phy-1-ch-4-t6", "titleBn": "ঘর্ষণ বল (Friction): স্থিতি, গতীয় ও আবর্ত ঘর্ষণ এবং আনত তলে গতি", "weight": "high" },
+            { "id": "phy-1-ch-4-t7", "titleBn": "স্থিতিস্থাপক ও অস্থিতিস্থাপক সংঘর্ষ (Elastic & Inelastic Collision)", "weight": "high" }
+          ]
+        },
+        {
+          "id": "phy-1-ch-5",
+          "number": 5,
+          "titleBn": "কাজ, শক্তি ও ক্ষমতা",
+          "titleEn": "Work, Energy and Power",
+          "recommendedClass": "XI",
+          "estimatedHours": 10,
+          "topics": [
+            { "id": "phy-1-ch-5-t1", "titleBn": "ধ্রুব বল ও পরিবর্তনশীল বল (স্প্রিং বল) দ্বারা কৃত কাজ এবং কাজের ভেক্টর রূপ", "weight": "high" },
+            { "id": "phy-1-ch-5-t2", "titleBn": "গতিশক্তি (Kinetic Energy), বিভব শক্তি (Potential Energy) ও কাজ-শক্তি উপপাদ্য (Work-Energy Theorem)", "weight": "high" },
+            { "id": "phy-1-ch-5-t3", "titleBn": "সংরক্ষণশীল ও অসংরক্ষণশীল বল (Conservative & Non-conservative Forces)", "weight": "high" },
+            { "id": "phy-1-ch-5-t4", "titleBn": "যান্ত্রিক শক্তির নিত্যতা সূত্র (Conservation of Mechanical Energy) ও সরল দোলক/আনত তল প্রয়োগ", "weight": "high" },
+            { "id": "phy-1-ch-5-t5", "titleBn": "ক্ষমতা (Power), কর্মদক্ষতা (Efficiency) এবং কুয়া খালি করা/পাম্পের অঙ্ক", "weight": "high" }
+          ]
+        },
+        {
+          "id": "phy-1-ch-6",
+          "number": 6,
+          "titleBn": "মহাকর্ষ ও অভিকর্ষ",
+          "titleEn": "Gravitation and Gravity",
+          "recommendedClass": "XI",
+          "estimatedHours": 10,
+          "topics": [
+            { "id": "phy-1-ch-6-t1", "titleBn": "কেপলারের গ্রহীয় গতির সূত্রসমূহ (Kepler's Laws) ও নিউটনের মহাকর্ষ সূত্র", "weight": "high" },
+            { "id": "phy-1-ch-6-t2", "titleBn": "অভিকর্ষজ ত্বরণ (g)-এর পরিবর্তন: উচ্চতা, গভীরতা ও পৃথিবীর আহ্নিক গতির প্রভাব", "weight": "high" },
+            { "id": "phy-1-ch-6-t3", "titleBn": "মহাকর্ষীয় প্রাবল্য (Gravitational Field Intensity) ও মহাকর্ষীয় বিভব (Gravitational Potential)", "weight": "high" },
+            { "id": "phy-1-ch-6-t4", "titleBn": "মুক্তিবেগ (Escape Velocity) নির্ণয় ও প্রয়োগ", "weight": "high" },
+            { "id": "phy-1-ch-6-t5", "titleBn": "কৃত্রিম উপগ্রহের বেগ, আবর্তনকাল, উচ্চতা ও ভূ-স্থির উপগ্রহ (Geostationary Satellite)", "weight": "high" }
+          ]
+        },
+        {
+          "id": "phy-1-ch-7",
+          "number": 7,
+          "titleBn": "পদার্থের গাঠনিক ধর্ম",
+          "titleEn": "Structural Properties of Matter",
+          "recommendedClass": "XI",
+          "estimatedHours": 10,
+          "topics": [
+            { "id": "phy-1-ch-7-t1", "titleBn": "আন্তঃআণবিক বল, পদার্থের বন্ধন ও স্থিতিস্থাপকতা (Elasticity)", "weight": "medium" },
+            { "id": "phy-1-ch-7-t2", "titleBn": "পীড়ন (Stress), বিকৃতি (Strain), হুকের সূত্র (Hooke's Law) ও স্থিতিস্থাপক গুণাঙ্ক (Y, K, η)", "weight": "high" },
+            { "id": "phy-1-ch-7-t3", "titleBn": "পয়সনের অনুপাত (Poisson's Ratio) ও তারের একক আয়তনে সঞ্চিত স্থিতিশক্তি", "weight": "high" },
+            { "id": "phy-1-ch-7-t4", "titleBn": "প্রবাহী পদার্থের সান্দ্রতা (Viscosity), স্টোকসের সূত্র (Stokes' Law) ও প্রান্তবেগ (Terminal Velocity)", "weight": "high" },
+            { "id": "phy-1-ch-7-t5", "titleBn": "পৃষ্ঠটান (Surface Tension), পৃষ্ঠশক্তি, স্পর্শ কোণ (Angle of Contact) ও কৈশিক নলে তরলের আরোহণ", "weight": "high" }
+          ]
+        },
+        {
+          "id": "phy-1-ch-8",
+          "number": 8,
+          "titleBn": "পর্যাবৃত্ত গতি",
+          "titleEn": "Periodic Motion",
+          "recommendedClass": "XI",
+          "estimatedHours": 10,
+          "topics": [
+            { "id": "phy-1-ch-8-t1", "titleBn": "পর্যাবৃত্ত গতি ও সরল ছন্দিত স্পন্দন (Simple Harmonic Motion — SHM)-এর ব্যবকলনীয় সমীকরণ", "weight": "high" },
+            { "id": "phy-1-ch-8-t2", "titleBn": "SHM-এর সরণ, বেগ, ত্বরণ, দশা (Phase), বিস্তার ও পর্যায়কালের রাশিমালা", "weight": "high" },
+            { "id": "phy-1-ch-8-t3", "titleBn": "সরল ছন্দিত স্পন্দনে গতিশক্তি, বিভব শক্তি ও মোট যান্ত্রিক শক্তি সংরক্ষণ", "weight": "high" },
+            { "id": "phy-1-ch-8-t4", "titleBn": "সরল দোলক (Simple Pendulum), সেকেন্ড দোলক, দোলক ঘড়ির সময় হারানো-লাভ ও পাহাড়ের উচ্চতা/g নির্ণয়", "weight": "high" },
+            { "id": "phy-1-ch-8-t5", "titleBn": "উল্লম্ব ও অনুভূমিক স্প্রিংয়ের দোলন, স্প্রিংয়ের শ্রেণি-সমান্তরাল সমবায় ও অনুরণন", "weight": "high" }
+          ]
+        },
+        {
+          "id": "phy-1-ch-9",
+          "number": 9,
+          "titleBn": "তরঙ্গ",
+          "titleEn": "Waves",
+          "recommendedClass": "XI",
+          "estimatedHours": 10,
+          "topics": [
+            { "id": "phy-1-ch-9-t1", "titleBn": "যান্ত্রিক তরঙ্গ: আড় ও অনুদৈর্ঘ্য তরঙ্গ এবং তরঙ্গ-সংক্রান্ত রাশিমালা", "weight": "medium" },
+            { "id": "phy-1-ch-9-t2", "titleBn": "অগ্রগামী তরঙ্গের সমীকরণ (Equation of Progressive Wave) ও দশা পার্থক্য-পথ পার্থক্য সম্পর্ক", "weight": "high" },
+            { "id": "phy-1-ch-9-t3", "titleBn": "তরঙ্গের উপরিপাতন নীতি (Superposition), স্থির তরঙ্গ (Standing Wave), সুস্পন্দ ও নিস্পন্দ বিন্দু", "weight": "high" },
+            { "id": "phy-1-ch-9-t4", "titleBn": "বীট বা স্বরকম্প (Beats) ও শব্দের তীব্রতা, তীব্রতা লেভেল (Decibel) এবং মুক্ত/পরবশ কম্পন", "weight": "high" },
+            { "id": "phy-1-ch-9-t5", "titleBn": "টানা তারের আড় কম্পনের সূত্র ও সনোমিটার (Sonometer) এবং বায়ুস্তম্ভ ও অর্গান নল (Organ Pipe)", "weight": "high" }
+          ]
+        },
+        {
+          "id": "phy-1-ch-10",
+          "number": 10,
+          "titleBn": "আদর্শ গ্যাস ও গ্যাসের গতিতত্ত্ব",
+          "titleEn": "Ideal Gas and Kinetic Theory of Gases",
+          "recommendedClass": "XI",
+          "estimatedHours": 10,
+          "topics": [
+            { "id": "phy-1-ch-10-t1", "titleBn": "বয়েল, চার্লস ও চাপীয় সূত্র এবং আদর্শ গ্যাস সমীকরণ (PV = nRT)", "weight": "high" },
+            { "id": "phy-1-ch-10-t2", "titleBn": "গ্যাসের গতিতত্ত্বের স্বীকার্যসমূহ, চাপের সমীকরণ ও মূল গড় বর্গবেগ (RMS Velocity)", "weight": "high" },
+            { "id": "phy-1-ch-10-t3", "titleBn": "গ্যাসের গতিশক্তি, স্বাধীনতার মাত্রা (Degrees of Freedom) ও শক্তির সমবিভাজন নীতি", "weight": "high" },
+            { "id": "phy-1-ch-10-t4", "titleBn": "গড় মুক্ত পথ (Mean Free Path — ক্লসিয়াস, ম্যাক্সওয়েল ও বোল্টজম্যান সমীকরণ)", "weight": "medium" },
+            { "id": "phy-1-ch-10-t5", "titleBn": "সম্পৃক্ত ও অসম্পৃক্ত বাষ্প, শিশিরাঙ্ক (Dew Point), আপেক্ষিক আর্দ্রতা ও হাইগ্রোমিটার", "weight": "high" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "phy-2",
+      "code": "175",
+      "stream": "science",
+      "nameBn": "পদার্থবিজ্ঞান ২য় পত্র",
+      "nameEn": "Physics 2nd Paper",
+      "paper": 2,
+      "marks": { "cq": 50, "mcq": 25, "practical": 25, "total": 100 },
+      "chapters": [
+        {
+          "id": "phy-2-ch-1",
+          "number": 1,
+          "titleBn": "তাপগতিবিদ্যা",
+          "titleEn": "Thermodynamics",
+          "recommendedClass": "XII",
+          "estimatedHours": 12,
+          "topics": [
+            { "id": "phy-2-ch-1-t1", "titleBn": "তাপীয় সমতা, তাপগতিবিদ্যার শূন্যতম সূত্র ও তাপমাত্রা পরিমাপের স্কেল", "weight": "high" },
+            { "id": "phy-2-ch-1-t2", "titleBn": "তাপগতিবিদ্যার প্রথম সূত্র (dQ = dU + dW) ও মোলার আপেক্ষিক তাপ (Cp - Cv = R)", "weight": "high" },
+            { "id": "phy-2-ch-1-t3", "titleBn": "তাপগতীয় প্রক্রিয়াসমূহ: সমোষ্ণ (Isothermal), রুদ্ধতাপীয় (Adiabatic), সমচাপ ও সমআয়তন প্রক্রিয়া ও কৃতকাজ", "weight": "high" },
+            { "id": "phy-2-ch-1-t4", "titleBn": "প্রত্যাগামী ও অপ্রত্যাগামী প্রক্রিয়া, কার্নো চক্র (Carnot Cycle), তাপীয় ইঞ্জিন ও রেফ্রিজারেটর", "weight": "high" },
+            { "id": "phy-2-ch-1-t5", "titleBn": "তাপগতিবিদ্যার দ্বিতীয় সূত্র ও এনট্রপি (Entropy) পরিবর্তন হিসাব", "weight": "high" }
+          ]
+        },
+        {
+          "id": "phy-2-ch-2",
+          "number": 2,
+          "titleBn": "স্থির তড়িৎ",
+          "titleEn": "Static Electricity",
+          "recommendedClass": "XII",
+          "estimatedHours": 12,
+          "topics": [
+            { "id": "phy-2-ch-2-t1", "titleBn": "কুলম্বের সূত্র (Coulomb's Law), ভেক্টর রূপ ও তড়িৎ আধানের কোয়ান্টায়ন", "weight": "high" },
+            { "id": "phy-2-ch-2-t2", "titleBn": "তড়িৎ প্রাবল্য (Electric Field Intensity), বলরেখা ও গাউসের সূত্র (Gauss's Law)", "weight": "high" },
+            { "id": "phy-2-ch-2-t3", "titleBn": "তড়িৎ বিভব (Electric Potential), তড়িৎ দ্বিমেরু (Electric Dipole) ও সমবিভব তল", "weight": "high" },
+            { "id": "phy-2-ch-2-t4", "titleBn": "আহিত পরিবাহীর ধারকত্ব (Capacitance), সমান্তরাল পাত ধারক ও পরাবৈদ্যুতিক মাধ্যম (Dielectric)", "weight": "high" },
+            { "id": "phy-2-ch-2-t5", "titleBn": "ধারকের শ্রেণি ও সমান্তরাল সমবায় এবং ধারকে সঞ্চিত তড়িৎশক্তি", "weight": "high" }
+          ]
+        },
+        {
+          "id": "phy-2-ch-3",
+          "number": 3,
+          "titleBn": "চল তড়িৎ",
+          "titleEn": "Current Electricity",
+          "recommendedClass": "XII",
+          "estimatedHours": 14,
+          "topics": [
+            { "id": "phy-2-ch-3-t1", "titleBn": "তড়িৎ প্রবাহ, তাড়ন বেগ (Drift Velocity), ওহমের সূত্র (Ohm's Law) ও আপেক্ষিক রোধ", "weight": "high" },
+            { "id": "phy-2-ch-3-t2", "titleBn": "রোধের ওপর তাপমাত্রার প্রভাব, রোধের সমবায়, তড়িৎচালক শক্তি ও অভ্যন্তরীণ রোধ", "weight": "high" },
+            { "id": "phy-2-ch-3-t3", "titleBn": "জুলের তাপীয় ক্রিয়া (Joule's Heating Law), তড়িৎ ক্ষমতা ও বৈদ্যুতিক শক্তি (kWh) হিসাব", "weight": "high" },
+            { "id": "phy-2-ch-3-t4", "titleBn": "কার্শফের সূত্রাবলি (Kirchhoff's Laws — KCL ও KVL) ও জটিল বর্তনী বিশ্লেষণ", "weight": "high" },
+            { "id": "phy-2-ch-3-t5", "titleBn": "হুইটস্টোন ব্রিজ (Wheatstone Bridge), মিটার ব্রিজ ও পটেনশিওমিটার", "weight": "high" },
+            { "id": "phy-2-ch-3-t6", "titleBn": "অ্যামিটার ও ভোল্টমিটারের পাল্লা বৃদ্ধি এবং শান্ট (Shunt) ব্যবহার", "weight": "high" }
+          ]
+        },
+        {
+          "id": "phy-2-ch-4",
+          "number": 4,
+          "titleBn": "তড়িৎ প্রবাহের চৌম্বক ক্রিয়া ও চুম্বকত্ব",
+          "titleEn": "Magnetic Effect of Electric Current and Magnetism",
+          "recommendedClass": "XII",
+          "estimatedHours": 11,
+          "topics": [
+            { "id": "phy-2-ch-4-t1", "titleBn": "চৌম্বক ক্ষেত্র, বায়ো-স্যাভার্টের সূত্র (Biot-Savart Law) ও বৃত্তাকার/সোজাতারের চৌম্বক ক্ষেত্র", "weight": "high" },
+            { "id": "phy-2-ch-4-t2", "titleBn": "অ্যাম্পিয়ারের সূত্র (Ampere's Law), সলিনয়েড ও টরয়েড", "weight": "medium" },
+            { "id": "phy-2-ch-4-t3", "titleBn": "লরেঞ্জ বল (Lorentz Force), চৌম্বক ক্ষেত্রে আধান ও তড়িৎবাহী তারের ওপর বল এবং হল ক্রিয়া (Hall Effect)", "weight": "high" },
+            { "id": "phy-2-ch-4-t4", "titleBn": "চৌম্বক দ্বিমেরু ও টর্ক, ভূ-চৌম্বকত্ব (বিনতি, বিচ্যুতি ও ভূ-চৌম্বক ক্ষেত্রের উপাংশ)", "weight": "high" },
+            { "id": "phy-2-ch-4-t5", "titleBn": "চৌম্বক পদার্থের শ্রেণিবিভাগ: ডায়া, প্যারা ও ফেরোচৌম্বক পদার্থ এবং হিস্টেরেসিস লুপ", "weight": "medium" }
+          ]
+        },
+        {
+          "id": "phy-2-ch-5",
+          "number": 5,
+          "titleBn": "তাড়িতচৌম্বক আবেশ ও পরিবর্তী প্রবাহ",
+          "titleEn": "Electromagnetic Induction and Alternating Current",
+          "recommendedClass": "XII",
+          "estimatedHours": 10,
+          "topics": [
+            { "id": "phy-2-ch-5-t1", "titleBn": "চৌম্বক ফ্লাক্স (Magnetic Flux), ফ্যারাডের তাড়িতচৌম্বক আবেশ সূত্র ও লেঞ্জের সূত্র (Lenz's Law)", "weight": "high" },
+            { "id": "phy-2-ch-5-t2", "titleBn": "স্বকীয় আবেশ (Self-Induction) ও পারস্পরিক আবেশ (Mutual Induction)", "weight": "high" },
+            { "id": "phy-2-ch-5-t3", "titleBn": "পরিবর্তী প্রবাহ (AC) উৎপাদন, শীর্ষমান, গড়মান ও মূল গড় বর্গমান (RMS Value)", "weight": "high" },
+            { "id": "phy-2-ch-5-t4", "titleBn": "জেনারেটর (AC/DC Generator) ও ট্রান্সফর্মারের (Transformer) কার্যনীতি ও কর্মদক্ষতা", "weight": "high" },
+            { "id": "phy-2-ch-5-t5", "titleBn": "এসি বর্তনীতে আবেশক ও ধারকের প্রতিবন্ধকতা (Impedance)", "weight": "medium" }
+          ]
+        },
+        {
+          "id": "phy-2-ch-6",
+          "number": 6,
+          "titleBn": "জ্যামিতিক আলোকবিজ্ঞান",
+          "titleEn": "Geometrical Optics",
+          "recommendedClass": "XII",
+          "estimatedHours": 10,
+          "topics": [
+            { "id": "phy-2-ch-6-t1", "titleBn": "আলোর প্রতিসরণ, স্নেলের সূত্র, সংকট কোণ, পূর্ণ অভ্যন্তরীণ প্রতিফলন ও অপটিক্যাল ফাইবার", "weight": "high" },
+            { "id": "phy-2-ch-6-t2", "titleBn": "প্রিজমের মধ্য দিয়ে আলোর প্রতিসরণ, ন্যূনতম বিচ্যুতি কোণ ও আলোর বিচ্ছুরণ", "weight": "high" },
+            { "id": "phy-2-ch-6-t3", "titleBn": "গোলীয় তলে আলোর প্রতিসরণ, লেন্স প্রস্তুতকারকের সূত্র ও লেন্সের সমবায়", "weight": "high" },
+            { "id": "phy-2-ch-6-t4", "titleBn": "লেন্সের ক্ষমতা ও আলোকযন্ত্রসমূহ: সরল ও যৌগিক অণুবীক্ষণ যন্ত্র (Compound Microscope)", "weight": "high" },
+            { "id": "phy-2-ch-6-t5", "titleBn": "নভো-দূরবীক্ষণ যন্ত্র (Astronomical Telescope): বিবর্ধন ও নলের দৈর্ঘ্য", "weight": "high" }
+          ]
+        },
+        {
+          "id": "phy-2-ch-7",
+          "number": 7,
+          "titleBn": "ভৌত আলোকবিজ্ঞান",
+          "titleEn": "Physical Optics",
+          "recommendedClass": "XII",
+          "estimatedHours": 10,
+          "topics": [
+            { "id": "phy-2-ch-7-t1", "titleBn": "তাড়িতচৌম্বক তরঙ্গ (Electromagnetic Wave), পয়েন্টিং ভেক্টর ও হাইগেনসের তরঙ্গ তত্ত্ব", "weight": "medium" },
+            { "id": "phy-2-ch-7-t2", "titleBn": "আলোর ব্যতিচার (Interference): সুসংগত উৎস ও ইয়ং-এর দ্বি-চিড় পরীক্ষা (Young's Double Slit)", "weight": "high" },
+            { "id": "phy-2-ch-7-t3", "titleBn": "ডোরার প্রস্থ, উজ্জ্বল ও অন্ধকার ডোরার অবস্থান এবং পাতলা ফিল্মে ব্যতিচার", "weight": "high" },
+            { "id": "phy-2-ch-7-t4", "titleBn": "আলোর অপবর্তন (Diffraction): একক চিড় ও অপবর্তন গ্রেটিং (Diffraction Grating)", "weight": "high" },
+            { "id": "phy-2-ch-7-t5", "titleBn": "আলোর সমবর্তন (Polarization), ম্যালুসের সূত্র ও ব্রুস্টারের সূত্র", "weight": "high" }
+          ]
+        },
+        {
+          "id": "phy-2-ch-8",
+          "number": 8,
+          "titleBn": "আধুনিক পদার্থবিজ্ঞানের সূচনা",
+          "titleEn": "Introduction to Modern Physics",
+          "recommendedClass": "XII",
+          "estimatedHours": 11,
+          "topics": [
+            { "id": "phy-2-ch-8-t1", "titleBn": "জড় প্রসঙ্গ কাঠামো, গ্যালিলিও ও লরেঞ্জ রূপান্তর এবং আইনস্টাইনের বিশেষ আপেক্ষিক তত্ত্ব", "weight": "high" },
+            { "id": "phy-2-ch-8-t2", "titleBn": "কাল দীর্ঘায়ন (Time Dilation), দৈর্ঘ্য সংকোচন (Length Contraction) ও আপেক্ষিক ভর বৃদ্ধি", "weight": "high" },
+            { "id": "phy-2-ch-8-t3", "titleBn": "ভর-শক্তি সমীকরণ (E = mc²) ও আপেক্ষিক গতিশক্তি", "weight": "high" },
+            { "id": "phy-2-ch-8-t4", "titleBn": "কৃষ্ণবস্তু বিকিরণ, প্লাঙ্কের কোয়ান্টাম তত্ত্ব ও আলোক-তড়িৎ ক্রিয়া (Photoelectric Effect)", "weight": "high" },
+            { "id": "phy-2-ch-8-t5", "titleBn": "কম্পটন ক্রিয়া (Compton Effect), এক্স-রশ্মি ও ডি-ব্রগলি বস্তু তরঙ্গ (de Broglie Wavelength)", "weight": "high" },
+            { "id": "phy-2-ch-8-t6", "titleBn": "হাইজেনবার্গের অনিশ্চয়তা নীতি (Uncertainty Principle)", "weight": "medium" }
+          ]
+        },
+        {
+          "id": "phy-2-ch-9",
+          "number": 9,
+          "titleBn": "পরমাণুর মডেল ও নিউক্লিয়ার পদার্থবিজ্ঞান",
+          "titleEn": "Atomic Model and Nuclear Physics",
+          "recommendedClass": "XII",
+          "estimatedHours": 10,
+          "topics": [
+            { "id": "phy-2-ch-9-t1", "titleBn": "রাদারফোর্ড ও বোর পরমাণু মডেল: কক্ষপথের ব্যাসার্ধ, ইলেকট্রনের বেগ ও শক্তি নির্ণয়", "weight": "high" },
+            { "id": "phy-2-ch-9-t2", "titleBn": "হাইড্রোজেন পারমাণবিক বর্ণালি (লাইম্যান, বামার ও অন্যান্য সিরিজ)", "weight": "high" },
+            { "id": "phy-2-ch-9-t3", "titleBn": "নিউক্লিয়াসের গঠন, ভর ত্রুটি (Mass Defect) ও নিউক্লীয় বন্ধন শক্তি (Binding Energy)", "weight": "high" },
+            { "id": "phy-2-ch-9-t4", "titleBn": "তেজস্ক্রিয়তা (Radioactivity): ক্ষয় সূত্র, অর্ধায়ু (Half-life), গড় আয়ু ও সক্রিয়তা", "weight": "high" },
+            { "id": "phy-2-ch-9-t5", "titleBn": "নিউক্লীয় ফিশন, ফিউশন বিক্রিয়া ও পারমাণবিক চুল্লি", "weight": "high" }
+          ]
+        },
+        {
+          "id": "phy-2-ch-10",
+          "number": 10,
+          "titleBn": "সেমিকন্ডাক্টর ও ইলেকট্রনিক্স",
+          "titleEn": "Semiconductor and Electronics",
+          "recommendedClass": "XII",
+          "estimatedHours": 10,
+          "topics": [
+            { "id": "phy-2-ch-10-t1", "titleBn": "শক্তি ব্যান্ড তত্ত্বের ভিত্তিতে পরিবাহী, অন্তরক ও অর্ধপরিবাহী (Semiconductor)", "weight": "medium" },
+            { "id": "phy-2-ch-10-t2", "titleBn": "বিশুদ্ধ (Intrinsic) ও ভেজালযুক্ত (Extrinsic: p-type ও n-type) সেমিকন্ডাক্টর এবং ডোপিং", "weight": "high" },
+            { "id": "phy-2-ch-10-t3", "titleBn": "p-n জাংশন ডায়োড, সম্মুখ ও বিমুখী বায়াস (Forward & Reverse Bias), জেনার ডায়োড ও রেকটিফায়ার", "weight": "high" },
+            { "id": "phy-2-ch-10-t4", "titleBn": "বাইপোলার জাংশন ট্রানজিস্টর (BJT: p-n-p ও n-p-n), প্রবাহ বিবর্ধন গুণক (α, β) ও অ্যামপ্লিফায়ার", "weight": "high" },
+            { "id": "phy-2-ch-10-t5", "titleBn": "ডিজিটাল ইলেকট্রনিক্স, মৌলিক ও যৌগিক লজিক গেইট (AND, OR, NOT, NAND, NOR)", "weight": "high" }
+          ]
+        },
+        {
+          "id": "phy-2-ch-11",
+          "number": 11,
+          "titleBn": "জ্যোতির্বিজ্ঞান",
+          "titleEn": "Astronomy",
+          "recommendedClass": "XII",
+          "estimatedHours": 6,
+          "topics": [
+            { "id": "phy-2-ch-11-t1", "titleBn": "সৌরজগৎ, মহাজাগতিক দূরত্বের একক (আলোকবর্ষ, পারসেক, AU) ও দূরবীক্ষণ যন্ত্রের বিবর্তন", "weight": "medium" },
+            { "id": "phy-2-ch-11-t2", "titleBn": "নক্ষত্রের জন্ম ও জীবনচক্র: শ্বেত বামন, নিউট্রন তারা, পালসার ও কৃষ্ণগহ্বর (Black Hole)", "weight": "high" },
+            { "id": "phy-2-ch-11-t3", "titleBn": "শোয়ার্জশিল্ড ব্যাসার্ধ (Schwarzschild Radius) ও চন্দ্রশেখর সীমা", "weight": "high" },
+            { "id": "phy-2-ch-11-t4", "titleBn": "গ্যালাক্সি, সম্প্রসারণশীল মহাবিশ্ব, হাবলের সূত্র (Hubble's Law), মহাবিস্ফোরণ তত্ত্ব ও ডার্ক ম্যাটার", "weight": "high" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chem-1",
+      "code": "176",
+      "stream": "science",
+      "nameBn": "রসায়ন ১ম পত্র",
+      "nameEn": "Chemistry 1st Paper",
+      "paper": 1,
+      "marks": { "cq": 50, "mcq": 25, "practical": 25, "total": 100 },
+      "chapters": [
+        {
+          "id": "chem-1-ch-1",
+          "number": 1,
+          "titleBn": "ল্যাবরেটরির নিরাপদ ব্যবহার",
+          "titleEn": "Safe Use of Laboratory",
+          "recommendedClass": "XI",
+          "estimatedHours": 10,
+          "topics": [
+            { "id": "chem-1-ch-1-t1", "titleBn": "ল্যাবরেটরির পোশাক, নিরাপদ চশমা, মাস্ক ও নিরাপত্তা বিধি", "weight": "medium" },
+            { "id": "chem-1-ch-1-t2", "titleBn": "পল-বুঙ্গি ও ডিজিটাল ব্যালেন্স (4-digit & 2-digit) ব্যবহার ও পরিমাপ", "weight": "high" },
+            { "id": "chem-1-ch-1-t3", "titleBn": "কাচযন্ত্রপাতি পরিষ্কার, ক্রোমিক এসিড মিশ্রণ, পিপেট, ব্যুরেট ও আয়তনমিতিক ফ্লাস্ক", "weight": "high" },
+            { "id": "chem-1-ch-1-t4", "titleBn": "রাসায়নিক দ্রব্য সংরক্ষণ, হ্যাজার্ড সিম্বল (Hazard Symbols), R-Phrase ও S-Phrase", "weight": "high" },
+            { "id": "chem-1-ch-1-t5", "titleBn": "ল্যাবে তাপ প্রদান পদ্ধতি, গ্রিন কেমিস্ট্রির (Green Chemistry) ১২টি নীতি ও প্রাথমিক চিকিৎসা", "weight": "high" }
+          ]
+        },
+        {
+          "id": "chem-1-ch-2",
+          "number": 2,
+          "titleBn": "গুণগত রসায়ন",
+          "titleEn": "Qualitative Chemistry",
+          "recommendedClass": "XI",
+          "estimatedHours": 22,
+          "topics": [
+            { "id": "chem-1-ch-2-t1", "titleBn": "পরমাণুর মৌলিক কণিকা, আইসোটোপ, আইসোবার, আইসোটোন ও রাদারফোর্ড-বোর পরমাণু মডেল", "weight": "high" },
+            { "id": "chem-1-ch-2-t2", "titleBn": "বোর মডেল-ভিত্তিক হাইড্রোজেন পারমাণবিক বর্ণালি (রিডবার্গ সমীকরণ) ও জাল টাকা/পাসপোর্ট শনাক্তকরণে UV", "weight": "high" },
+            { "id": "chem-1-ch-2-t3", "titleBn": "কোয়ান্টাম সংখ্যা (n, l, m, s), অরবিট ও অরবিটাল ধারণা এবং আউফবাউ, হুন্ড ও পাউলির নীতি", "weight": "high" },
+            { "id": "chem-1-ch-2-t4", "titleBn": "তড়িৎচৌম্বকীয় বর্ণালি, IR, MRI ও চিকিৎসা ক্ষেত্রে রশ্মির ব্যবহার", "weight": "medium" },
+            { "id": "chem-1-ch-2-t5", "titleBn": "দ্রাব্যতা (Solubility) ও দ্রাব্যতা গুণফল (Ksp) এবং আয়নিক গুণফল (Kip) দ্বারা অধঃক্ষেপণ নির্ণয়", "weight": "high" },
+            { "id": "chem-1-ch-2-t6", "titleBn": "সমআয়ন প্রভাব (Common Ion Effect) ও শিখা পরীক্ষায় (Flame Test) ধাতব আয়ন শনাক্তকরণ", "weight": "high" },
+            { "id": "chem-1-ch-2-t7", "titleBn": "অজৈব লবণের দ্রবণে ক্ষারীয় ও অম্লীয় মূলক শনাক্তকরণ (আংশিক ও পূর্ণাঙ্গ বিশ্লেষণ)", "weight": "high" },
+            { "id": "chem-1-ch-2-t8", "titleBn": "কেলাসন (Crystallization), পাতন, আংশিক পাতন, বাষ্প পাতন, দ্রাবক নিষ্কাশন ও ক্রোমাটোগ্রাফি (Rf মান)", "weight": "high" }
+          ]
+        },
+        {
+          "id": "chem-1-ch-3",
+          "number": 3,
+          "titleBn": "মৌলের পর্যায়বৃত্ত ধর্ম ও রাসায়নিক বন্ধন",
+          "titleEn": "Periodic Properties of Elements and Chemical Bonding",
+          "recommendedClass": "XI",
+          "estimatedHours": 22,
+          "topics": [
+            { "id": "chem-1-ch-3-t1", "titleBn": "ইলেকট্রন বিন্যাসের ভিত্তিতে পর্যায় সারণিতে মৌলের অবস্থান ও s, p, d, f ব্লক মৌলের সাধারণ ধর্ম", "weight": "high" },
+            { "id": "chem-1-ch-3-t2", "titleBn": "অবস্থান্তর মৌল (Transition Elements), রঙিন যৌগ গঠন, পরিবর্তনশীল জারণ অবস্থা ও জটিল আয়ন", "weight": "high" },
+            { "id": "chem-1-ch-3-t3", "titleBn": "পর্যায়বৃত্ত ধর্ম: পারমাণবিক ব্যাসার্ধ, আয়নীকরণ শক্তি, ইলেকট্রন আসক্তি ও তড়িৎ ঋণাত্মকতা", "weight": "high" },
+            { "id": "chem-1-ch-3-t4", "titleBn": "ব্লকভিত্তিক মৌলের অক্সাইডসমূহের প্রকৃতি (অম্লীয়, ক্ষারীয়, উভধর্মী ও নিরপেক্ষ অক্সাইড)", "weight": "high" },
+            { "id": "chem-1-ch-3-t5", "titleBn": "আয়নিক ও সমযোজী বন্ধন, সিগমা (σ) ও পাই (π) বন্ধন এবং অরবিটাল সংকরণ (sp, sp², sp³, sp³d, sp³d²)", "weight": "high" },
+            { "id": "chem-1-ch-3-t6", "titleBn": "VSEPR তত্ত্ব: অণুর আকৃতি ও বন্ধন কোণের ওপর মুক্তজোড় ইলেকট্রনের প্রভাব", "weight": "high" },
+            { "id": "chem-1-ch-3-t7", "titleBn": "ফাজানের নীতি (Fajan's Rules): পোলারায়ন, পোলারিটি ও ডাইপোল মোমেন্ট", "weight": "high" },
+            { "id": "chem-1-ch-3-t8", "titleBn": "আন্তঃআণবিক আকর্ষণ বল: ভ্যান্ডার ওয়ালস বল ও হাইড্রোজেন বন্ধন (H₂O তরল বনাম H₂S গ্যাস)", "weight": "high" }
+          ]
+        },
+        {
+          "id": "chem-1-ch-4",
+          "number": 4,
+          "titleBn": "রাসায়নিক পরিবর্তন",
+          "titleEn": "Chemical Changes",
+          "recommendedClass": "XI",
+          "estimatedHours": 20,
+          "topics": [
+            { "id": "chem-1-ch-4-t1", "titleBn": "সবুজ রসায়ন, রাসায়নিক বিক্রিয়ার হার (Reaction Rate), সংঘর্ষ তত্ত্ব ও সক্রিয়ন শক্তি (Activation Energy)", "weight": "high" },
+            { "id": "chem-1-ch-4-t2", "titleBn": "বিক্রিয়ার হারের ওপর তাপমাত্রা (আরহেনিয়াস সমীকরণ), ঘনমাত্রা ও প্রভাবকের (Catalyst) প্রভাব", "weight": "high" },
+            { "id": "chem-1-ch-4-t3", "titleBn": "উভমুখী বিক্রিয়া, রাসায়নিক সাম্যাবস্থা, ভরক্রিয়া সূত্র, Kp ও Kc সম্পর্ক এবং গাণিতিক সমস্যা", "weight": "high" },
+            { "id": "chem-1-ch-4-t4", "titleBn": "লা-শাতেলিয়ারের নীতি (Le Chatelier's Principle) ও শিল্পক্ষেত্রে প্রয়োগ (অ্যামোনিয়া ও সালফিউরিক এসিড)", "weight": "high" },
+            { "id": "chem-1-ch-4-t5", "titleBn": "পানির আয়নিক গুণফল (Kw), pH স্কেল, তীব্র ও মৃদু এসিড-ক্ষারের বিয়োজন ধ্রুবক (Ka, Kb) ও অসওয়াল্ডের লঘুকরণ সূত্র", "weight": "high" },
+            { "id": "chem-1-ch-4-t6", "titleBn": "বাফার দ্রবণ (Buffer Solution): ক্রিয়াকৌশল ও হেন্ডারসন-হ্যাসেলবাখ সমীকরণ", "weight": "high" },
+            { "id": "chem-1-ch-4-t7", "titleBn": "তাপরসায়ন (Thermochemistry): বিক্রিয়া তাপ, গঠন তাপ, দহন তাপ, প্রশমন তাপ ও হেসের সূত্র (Hess's Law)", "weight": "high" }
+          ]
+        },
+        {
+          "id": "chem-1-ch-5",
+          "number": 5,
+          "titleBn": "কর্মমুখী রসায়ন",
+          "titleEn": "Vocational Chemistry",
+          "recommendedClass": "XI",
+          "estimatedHours": 14,
+          "topics": [
+            { "id": "chem-1-ch-5-t1", "titleBn": "খাদ্য নিরাপত্তা ও রসায়ন এবং খাদ্য সংরক্ষণের প্রাকৃতিক ও কৃত্রিম প্রিজারভেটিভস", "weight": "high" },
+            { "id": "chem-1-ch-5-t2", "titleBn": "ক্যানিং (Canning) বা কৌটাজাতকরণ প্রক্রিয়া ও খাদ্য পচন রোধের কৌশল", "weight": "high" },
+            { "id": "chem-1-ch-5-t3", "titleBn": "ভিনেগার ও মল্ট ভিনেগার উৎপাদন প্রক্রিয়া (ফার্মেন্টেশন ও অ্যাসিটোব্যাক্টর)", "weight": "high" },
+            { "id": "chem-1-ch-5-t4", "titleBn": "সাসপেনশন, কলয়েড, ইমালশন ও কোয়াগুলেশন এবং দুধ থেকে মাখন/ছানা প্রস্তুতি", "weight": "high" },
+            { "id": "chem-1-ch-5-t5", "titleBn": "টয়লেট্রিজ ও পরিষ্কারক: সাবান, ডিটারজেন্ট, গ্লাস ক্লিনার ও টয়লেট ক্লিনার প্রস্তুতি ও কার্যনীতি", "weight": "high" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chem-2",
+      "code": "177",
+      "stream": "science",
+      "nameBn": "রসায়ন ২য় পত্র",
+      "nameEn": "Chemistry 2nd Paper",
+      "paper": 2,
+      "marks": { "cq": 50, "mcq": 25, "practical": 25, "total": 100 },
+      "chapters": [
+        {
+          "id": "chem-2-ch-1",
+          "number": 1,
+          "titleBn": "পরিবেশ রসায়ন",
+          "titleEn": "Environmental Chemistry",
+          "recommendedClass": "XII",
+          "estimatedHours": 18,
+          "topics": [
+            { "id": "chem-2-ch-1-t1", "titleBn": "বায়ুমণ্ডলের স্তরবিন্যাস, ঘূর্ণিঝড়, জলোচ্ছ্বাস এবং গ্যাস সূত্রাবলি (বয়েল, চার্লস, অ্যাভোগ্যাড্রো, গে-লুসাক)", "weight": "high" },
+            { "id": "chem-2-ch-1-t2", "titleBn": "ডাল্টনের আংশিক চাপ সূত্র, গ্রাহামের ব্যাপন সূত্র (Graham's Law) ও গ্যাসের গতিতত্ত্ব", "weight": "high" },
+            { "id": "chem-2-ch-1-t3", "titleBn": "বাস্তব গ্যাস, সংকোচনশীলতা গুণাঙ্ক (Z) ও ভ্যান্ডার ওয়ালস সমীকরণ (van der Waals Equation)", "weight": "high" },
+            { "id": "chem-2-ch-1-t4", "titleBn": "এসিড বৃষ্টি, গ্রিনহাউস প্রভাব, CFC ও ওজোন স্তর ক্ষয় এবং ফটোকেমিক্যাল স্মগ", "weight": "high" },
+            { "id": "chem-2-ch-1-t5", "titleBn": "অম্ল-ক্ষারকের আধুনিক মতবাদ: আরহেনিয়াস, ব্রনস্টেড-লাউরি (অনুবন্ধী অম্ল-ক্ষারক) ও লুইস মতবাদ", "weight": "high" },
+            { "id": "chem-2-ch-1-t6", "titleBn": "পানি বিশুদ্ধতার মানদণ্ড: DO, BOD, COD, TDS, খরতা এবং ভারী ধাতু (As, Pb, Cd, Cr) দূষণ", "weight": "high" }
+          ]
+        },
+        {
+          "id": "chem-2-ch-2",
+          "number": 2,
+          "titleBn": "জৈব রসায়ন",
+          "titleEn": "Organic Chemistry",
+          "recommendedClass": "XII",
+          "estimatedHours": 30,
+          "topics": [
+            { "id": "chem-2-ch-2-t1", "titleBn": "জৈব যৌগের শ্রেণিবিভাগ, কার্যকরী মূলক, IUPAC নামকরণ ও সমগোত্রীয় শ্রেণি", "weight": "high" },
+            { "id": "chem-2-ch-2-t2", "titleBn": "সমাণুতা (Isomerism): গাঠনিক সমাণুতা ও স্টেরিওসমাণুতা (জ্যামিতিক cis-trans ও আলোক সমাণুতা)", "weight": "high" },
+            { "id": "chem-2-ch-2-t3", "titleBn": "হাকেল নীতি, অ্যারোমেটিসিটি, বেনজিনের ইলেকট্রনাকর্ষী প্রতিস্থাপন বিক্রিয়া ও অর্থো-প্যারা/মেটা নির্দেশক", "weight": "high" },
+            { "id": "chem-2-ch-2-t4", "titleBn": "অ্যালকেন, অ্যালকিন (মারকনিকভ ও খারাশ নীতি, ওজোনোলাইসিস) ও অ্যালকাইনের প্রস্তুতি-বিক্রিয়া", "weight": "high" },
+            { "id": "chem-2-ch-2-t5", "titleBn": "অ্যালকাইল ও অ্যারাইল হ্যালাইড: SN1, SN2, E1, E2 বিক্রিয়ার কৌশল ও গ্রিগনার্ড বিকারক (RMgX)", "weight": "high" },
+            { "id": "chem-2-ch-2-t6", "titleBn": "অ্যালকোহল (১°, ২°, ৩° পার্থক্যকরণ ও লুকাস বিকারক), ফেনল (অম্লধর্মিতা) ও ইথার", "weight": "high" },
+            { "id": "chem-2-ch-2-t7", "titleBn": "অ্যালডিহাইড ও কিটোন: কেন্দ্রাকর্ষী সংযোজন, টলেন ও ফেহলিং পরীক্ষা, অ্যালডল ঘনীভবন, ক্যানিজারো ও হ্যালোফর্ম বিক্রিয়া", "weight": "high" },
+            { "id": "chem-2-ch-2-t8", "titleBn": "কার্বক্সিলিক এসিড ও জাতকসমূহ, অ্যামিন ও ডায়াজোনিয়াম লবণ এবং পলিমার (নাইলন, পলিথিন, বায়ো-অণু)", "weight": "high" }
+          ]
+        },
+        {
+          "id": "chem-2-ch-3",
+          "number": 3,
+          "titleBn": "পরিমাণগত রসায়ন",
+          "titleEn": "Quantitative Chemistry",
+          "recommendedClass": "XII",
+          "estimatedHours": 18,
+          "topics": [
+            { "id": "chem-2-ch-3-t1", "titleBn": "মোল ধারণা, স্টয়কিওমেট্রি (Stoichiometry), লিমিটিং বিক্রিয়ক ও শতকরা সংযুক্তি", "weight": "high" },
+            { "id": "chem-2-ch-3-t2", "titleBn": "ঘনমাত্রার একক: মোলারিটি (M), মোলালিটি (m), শতকরা হার (w/v, w/w) ও ppm/ppb রূপান্তর", "weight": "high" },
+            { "id": "chem-2-ch-3-t3", "titleBn": "প্রাইমারি ও সেকেন্ডারি স্ট্যান্ডার্ড পদার্থ, প্রমাণ দ্রবণ প্রস্তুতি ও লঘুকরণ সূত্র (V₁S₁ = V₂S₂)", "weight": "high" },
+            { "id": "chem-2-ch-3-t4", "titleBn": "অম্ল-ক্ষার প্রশমন টাইট্রেশন, মিশ্রণের প্রকৃতি-pH নির্ণয় ও উপযুক্ত নির্দেশকের (Indicator) নির্বাচন", "weight": "high" },
+            { "id": "chem-2-ch-3-t5", "titleBn": "জারণ-বিজারণ বিক্রিয়া: জারণ সংখ্যা, আয়ন-ইলেকট্রন পদ্ধতিতে সমতাকরণ ও বিজারক/জারকের সমতা", "weight": "high" },
+            { "id": "chem-2-ch-3-t6", "titleBn": "রেডক্স টাইট্রেশন (KMnO₄ ও K₂Cr₂O₇ দিয়ে Fe²⁺, অক্সালেট নির্ণয়), আয়োডোমিতি ও আয়োডিমিতি", "weight": "high" },
+            { "id": "chem-2-ch-3-t7", "titleBn": "বিয়ার-ল্যাম্বার্ট সূত্র (Beer-Lambert Law) ও স্পেকট্রোফটোমেট্রির মৌলিক ধারণা", "weight": "medium" }
+          ]
+        },
+        {
+          "id": "chem-2-ch-4",
+          "number": 4,
+          "titleBn": "তড়িৎ রসায়ন",
+          "titleEn": "Electrochemistry",
+          "recommendedClass": "XII",
+          "estimatedHours": 14,
+          "topics": [
+            { "id": "chem-2-ch-4-t1", "titleBn": "ধাতব ও তড়িৎ বিশ্লেষ্য পরিবাহী এবং আপেক্ষিক/তুল্য/মোলার পরিবাহিতা", "weight": "medium" },
+            { "id": "chem-2-ch-4-t2", "titleBn": "ফ্যারাডের তড়িৎ বিশ্লেষণের ১ম ও ২য় সূত্র (W = ZIt) ও তড়িৎ-রাসায়নিক তুল্যাঙ্ক", "weight": "high" },
+            { "id": "chem-2-ch-4-t3", "titleBn": "ধাতুর সক্রিয়তা সিরিজ (Electrochemical Series) ও তড়িৎ বিশ্লেষণে আয়নের চার্জমুক্ত হওয়ার অগ্রাধিকার", "weight": "high" },
+            { "id": "chem-2-ch-4-t4", "titleBn": "গ্যালভানিক কোষ (ড্যানিয়েল কোষ), কোষ ডায়াগ্রাম, লবণ সেতু ও প্রমাণ হাইড্রোজেন তড়িৎদ্বার (SHE)", "weight": "high" },
+            { "id": "chem-2-ch-4-t5", "titleBn": "কোষ বিভব নির্ণয় (E°cell), নার্নস্ট সমীকরণ (Nernst Equation) ও বিক্রিয়ার স্বতঃস্ফূর্ততা (ΔG)", "weight": "high" },
+            { "id": "chem-2-ch-4-t6", "titleBn": "সঞ্চয়ী ব্যাটারি (Lead-acid Storage Battery), লিথিয়াম আয়ন ব্যাটারি ও ফুয়েল সেল (H₂-O₂ Fuel Cell)", "weight": "high" }
+          ]
+        },
+        {
+          "id": "chem-2-ch-5",
+          "number": 5,
+          "titleBn": "অর্থনৈতিক রসায়ন",
+          "titleEn": "Economic Chemistry",
+          "recommendedClass": "XII",
+          "estimatedHours": 12,
+          "topics": [
+            { "id": "chem-2-ch-5-t1", "titleBn": "বাংলাদেশের প্রাকৃতিক সম্পদ: প্রাকৃতিক গ্যাস ও কয়লার খনি, উপাদান ও শিল্প ব্যবহার", "weight": "high" },
+            { "id": "chem-2-ch-5-t2", "titleBn": "ইউরিয়া সার উৎপাদন (অ্যামোনিয়া ও কার্বামেট ধাপ) ও সার কারখানার রসায়ন", "weight": "high" },
+            { "id": "chem-2-ch-5-t3", "titleBn": "পোর্টল্যান্ড সিমেন্ট (জমাট বাঁধা) ও কাচ (Glass) শিল্পের কাঁচামাল ও উৎপাদন প্রক্রিয়া", "weight": "high" },
+            { "id": "chem-2-ch-5-t4", "titleBn": "পাল্প ও কাগজ শিল্প (ক্রাফট পদ্ধতি), চিনি ও সিরামিক শিল্প", "weight": "medium" },
+            { "id": "chem-2-ch-5-t5", "titleBn": "চামড়া ট্যানিং প্রক্রিয়া (Chrome Tanning) ও বর্জ্য পরিশোধন (ETP)", "weight": "high" },
+            { "id": "chem-2-ch-5-t6", "titleBn": "শিল্পবর্জ্য পুনর্ব্যবহার (Recycling) ও রসায়নে ন্যানোপ্রযুক্তির প্রয়োগ", "weight": "medium" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "math-1",
+      "code": "265",
+      "stream": "science",
+      "nameBn": "উচ্চতর গণিত ১ম পত্র",
+      "nameEn": "Higher Mathematics 1st Paper",
+      "paper": 1,
+      "marks": { "cq": 50, "mcq": 25, "practical": 25, "total": 100 },
+      "chapters": [
+        {
+          "id": "math-1-ch-1",
+          "number": 1,
+          "titleBn": "ম্যাট্রিক্স ও নির্ণায়ক",
+          "titleEn": "Matrices and Determinants",
+          "recommendedClass": "XI",
+          "estimatedHours": 12,
+          "topics": [
+            { "id": "math-1-ch-1-t1", "titleBn": "ম্যাট্রিক্সের প্রকারভেদ, যোগ, বিয়োগ, স্কেলার গুণন ও ম্যাট্রিক্স গুণন", "weight": "high" },
+            { "id": "math-1-ch-1-t2", "titleBn": "প্রতিসম, বিপ্রতিসম, সমঘাতী, অভেদঘাতী, শূন্যঘাতী ও ট্রেস ম্যাট্রিক্স", "weight": "medium" },
+            { "id": "math-1-ch-1-t3", "titleBn": "নির্ণায়কের (Determinant) মান, অনুরাশি (Minor), সহগুণক (Cofactor) ও নির্ণায়কের ধর্মাবলি", "weight": "high" },
+            { "id": "math-1-ch-1-t4", "titleBn": "বিপরীত ম্যাট্রিক্স (Inverse Matrix — A⁻¹) নির্ণয় ও অ্যাডজয়েন্ট ম্যাট্রিক্স", "weight": "high" },
+            { "id": "math-1-ch-1-t5", "titleBn": "ক্রেমারের নিয়ম (Cramer's Rule) ও ম্যাট্রিক্স পদ্ধতিতে রৈখিক সমীকরণ জোট সমাধান", "weight": "high" }
+          ]
+        },
+        {
+          "id": "math-1-ch-2",
+          "number": 2,
+          "titleBn": "ভেক্টর",
+          "titleEn": "Vectors",
+          "recommendedClass": "XI",
+          "estimatedHours": 8,
+          "topics": [
+            { "id": "math-1-ch-2-t1", "titleBn": "ভেক্টরের জ্যামিতিক ও স্থানাঙ্ক ধারণা, অবস্থান ভেক্টর ও দিক কোসাইন (Direction Cosines)", "weight": "high" },
+            { "id": "math-1-ch-2-t2", "titleBn": "ভেক্টর যোগ, অন্তর্বিভক্তি-বহির্বিভক্তি সূত্র ও জ্যামিতিক প্রমাণ", "weight": "medium" },
+            { "id": "math-1-ch-2-t3", "titleBn": "ডট গুণন (Dot Product): মধ্যবর্তী কোণ, লম্ব অভিক্ষেপ (Orthogonal Projection) ও উপাংশ", "weight": "high" },
+            { "id": "math-1-ch-2-t4", "titleBn": "ক্রস গুণন (Cross Product): লম্ব একক ভেক্টর এবং ত্রিভুজ ও সামান্তরিকের ক্ষেত্রফল", "weight": "high" },
+            { "id": "math-1-ch-2-t5", "titleBn": "স্কেলার ত্রিগুণন ও ঘনবস্তুর আয়তন/সমতলীয়তা (Coplanarity) যাচাই", "weight": "medium" }
+          ]
+        },
+        {
+          "id": "math-1-ch-3",
+          "number": 3,
+          "titleBn": "সরলরেখা",
+          "titleEn": "Straight Lines",
+          "recommendedClass": "XI",
+          "estimatedHours": 18,
+          "topics": [
+            { "id": "math-1-ch-3-t1", "titleBn": "কার্তেসীয় ও পোলার স্থানাঙ্ক এবং পারস্পরিক রূপান্তর", "weight": "high" },
+            { "id": "math-1-ch-3-t2", "titleBn": "দুটি বিন্দুর মধ্যবর্তী দূরত্ব ও রেখাংশের অন্তর্বিভক্তি/বহির্বিভক্তি (অক্ষ দ্বারা বিভক্তি)", "weight": "high" },
+            { "id": "math-1-ch-3-t3", "titleBn": "ত্রিভুজ ও বহুভুজের ক্ষেত্রফল এবং সঞ্চারপথ (Locus) নির্ণয়", "weight": "high" },
+            { "id": "math-1-ch-3-t4", "titleBn": "সরলরেখার ঢাল (Slope) ও বিভিন্ন আকারের সমীকরণ (উভয় অক্ষ ছেদক, লম্ব আকার, বিন্দু-ঢাল)", "weight": "high" },
+            { "id": "math-1-ch-3-t5", "titleBn": "দুটি সরলরেখার মধ্যবর্তী কোণ, সমান্তরাল ও লম্ব হওয়ার শর্ত এবং ছেদবিন্দুগামী রেখার সমীকরণ", "weight": "high" },
+            { "id": "math-1-ch-3-t6", "titleBn": "বিন্দু থেকে রেখার লম্ব দূরত্ব, সমান্তরাল রেখাদ্বয়ের মধ্যবর্তী দূরত্ব ও কোণের সমদ্বিখণ্ডক", "weight": "high" }
+          ]
+        },
+        {
+          "id": "math-1-ch-4",
+          "number": 4,
+          "titleBn": "বৃত্ত",
+          "titleEn": "Circle",
+          "recommendedClass": "XI",
+          "estimatedHours": 12,
+          "topics": [
+            { "id": "math-1-ch-4-t1", "titleBn": "বৃত্তের আদর্শ ও সাধারণ সমীকরণ, কেন্দ্র ও ব্যাসার্ধ নির্ণয় এবং অক্ষ স্পর্শ/ছেদ করার শর্ত", "weight": "high" },
+            { "id": "math-1-ch-4-t2", "titleBn": "বিভিন্ন শর্তাধীনে বৃত্তের সমীকরণ নির্ণয় (তিন বিন্দু, ব্যাসের প্রান্তবিন্দু ও পোলার সমীকরণ)", "weight": "high" },
+            { "id": "math-1-ch-4-t3", "titleBn": "সরলরেখা ও বৃত্তের অবস্থান: জ্যা-এর দৈর্ঘ্য, স্পর্শক ও অভিলম্বের সমীকরণ", "weight": "high" },
+            { "id": "math-1-ch-4-t4", "titleBn": "বহিঃস্থ বিন্দু হতে স্পর্শকের দৈর্ঘ্য ও জ্যা-এর মধ্যবিন্দু সংক্রান্ত সমস্যা", "weight": "high" },
+            { "id": "math-1-ch-4-t5", "titleBn": "দুটি বৃত্তের পরস্পর স্পর্শ বা ছেদের শর্ত, সাধারণ জ্যা এবং সাধারণ স্পর্শক", "weight": "high" }
+          ]
+        },
+        {
+          "id": "math-1-ch-5",
+          "number": 5,
+          "titleBn": "বিন্যাস ও সমাবেশ",
+          "titleEn": "Permutations and Combinations",
+          "recommendedClass": "XI",
+          "estimatedHours": 12,
+          "topics": [
+            { "id": "math-1-ch-5-t1", "titleBn": "গণনার যোজন ও গুণন বিধি এবং সাধারণ বিন্যাস (nPr)", "weight": "high" },
+            { "id": "math-1-ch-5-t2", "titleBn": "পুনরাবৃত্তিমূলক বিন্যাস (শব্দগঠন ও অঙ্কগঠন: স্বরবর্ণ একত্রে/পাশাপাশি না রেখে)", "weight": "high" },
+            { "id": "math-1-ch-5-t3", "titleBn": "চক্রবিন্যাস (Circular Permutation) ও শর্তযুক্ত বিন্যাস", "weight": "medium" },
+            { "id": "math-1-ch-5-t4", "titleBn": "সমাবেশের সূত্র (nCr) ও ধর্মাবলি, জ্যামিতিক সমাবেশ (কর্ণ ও ত্রিভুজ সংখ্যা) এবং দল/কমিটি গঠন", "weight": "high" },
+            { "id": "math-1-ch-5-t5", "titleBn": "উৎপাদক/ভাজক সংখ্যা ও বিন্যাস-সমাবেশের মিশ্র সমস্যাবলি", "weight": "high" }
+          ]
+        },
+        {
+          "id": "math-1-ch-6",
+          "number": 6,
+          "titleBn": "ত্রিকোণমিতিক অনুপাত",
+          "titleEn": "Trigonometric Ratios",
+          "recommendedClass": "XI",
+          "estimatedHours": 7,
+          "topics": [
+            { "id": "math-1-ch-6-t1", "titleBn": "কোণ পরিমাপের ষাটমূলক ও বৃত্তীয় পদ্ধতি, বৃত্তচাপের দৈর্ঘ্য (s = rθ) ও বৃত্তকলার ক্ষেত্রফল", "weight": "high" },
+            { "id": "math-1-ch-6-t2", "titleBn": "চতুর্ভাগ (Quadrant) অনুসারে ত্রিকোণমিতিক অনুপাতের চিহ্ন ও অভেদসমূহ", "weight": "high" },
+            { "id": "math-1-ch-6-t3", "titleBn": "ঋণাত্মক ও স্থূল কোণের ত্রিকোণমিতিক অনুপাত ও মান নির্ণয়", "weight": "medium" },
+            { "id": "math-1-ch-6-t4", "titleBn": "ত্রিকোণমিতিক ফাংশনের লেখচিত্র (sin, cos, tan), পর্যায়কাল ও ডোমেন-রেঞ্জ", "weight": "medium" }
+          ]
+        },
+        {
+          "id": "math-1-ch-7",
+          "number": 7,
+          "titleBn": "সংযুক্ত কোণের ত্রিকোণমিতিক অনুপাত",
+          "titleEn": "Trigonometric Ratios of Associated Angles",
+          "recommendedClass": "XI",
+          "estimatedHours": 14,
+          "topics": [
+            { "id": "math-1-ch-7-t1", "titleBn": "n·(π/2) ± θ আকারের সংযুক্ত কোণের ত্রিকোণমিতিক অনুপাত", "weight": "high" },
+            { "id": "math-1-ch-7-t2", "titleBn": "যৌগিক কোণ (A ± B)-এর ত্রিকোণমিতিক সূত্র ও অভেদ প্রমাণ", "weight": "high" },
+            { "id": "math-1-ch-7-t3", "titleBn": "যোগফল-বিয়োগফল থেকে গুণফল এবং গুণফল থেকে যোগফল-বিয়োগফলে রূপান্তর সূত্র", "weight": "high" },
+            { "id": "math-1-ch-7-t4", "titleBn": "গুণিতক কোণ (2A, 3A) ও উপগুণিতক কোণ (A/2)-এর সূত্র ও প্রয়োগ", "weight": "high" },
+            { "id": "math-1-ch-7-t5", "titleBn": "ত্রিভুজের কোণসমূহের সম্পর্ক (A + B + C = π) ও ত্রিভুজের বাহু-কোণের সাইন/কোসাইন সূত্র", "weight": "high" }
+          ]
+        },
+        {
+          "id": "math-1-ch-8",
+          "number": 8,
+          "titleBn": "ফাংশন ও ফাংশনের লেখচিত্র",
+          "titleEn": "Functions and Graphs of Functions",
+          "recommendedClass": "XI",
+          "estimatedHours": 8,
+          "topics": [
+            { "id": "math-1-ch-8-t1", "titleBn": "অন্বয় ও ফাংশনের ধারণা, ডোমেন, কো-ডোমেন ও রেঞ্জ নির্ণয়", "weight": "high" },
+            { "id": "math-1-ch-8-t2", "titleBn": "এক-এক (One-to-One), সার্বিক (Onto), জোড়-বিজোড় ও খণ্ডিত ফাংশন", "weight": "high" },
+            { "id": "math-1-ch-8-t3", "titleBn": "সংযোজিত ফাংশন (Composite Function: f∘g) ও বিপরীত ফাংশন (Inverse Function: f⁻¹)", "weight": "high" },
+            { "id": "math-1-ch-8-t4", "titleBn": "বিভিন্ন মৌলিক, সূচকীয়, লগারিদমিক ও পরমমান ফাংশনের লেখচিত্র অঙ্কন", "weight": "medium" }
+          ]
+        },
+        {
+          "id": "math-1-ch-9",
+          "number": 9,
+          "titleBn": "অন্তরীকরণ",
+          "titleEn": "Differentiation",
+          "recommendedClass": "XI",
+          "estimatedHours": 20,
+          "topics": [
+            { "id": "math-1-ch-9-t1", "titleBn": "ফাংশনের সীমা (Limit) ও অবিচ্ছিন্নতা (Continuity) এবং L'Hospital's/অসীম সীমা", "weight": "high" },
+            { "id": "math-1-ch-9-t2", "titleBn": "মূল নিয়মে অন্তরজ নির্ণয় ও অন্তরজের জ্যামিতিক ব্যাখ্যা", "weight": "high" },
+            { "id": "math-1-ch-9-t3", "titleBn": "বীজগাণিতিক, ত্রিকোণমিতিক, সূচকীয়, লগারিদমিক ও বিপরীত ত্রিকোণমিতিক ফাংশনের অন্তরজ", "weight": "high" },
+            { "id": "math-1-ch-9-t4", "titleBn": "চেইন রুল, গুণের ও ভাগের সূত্র, অব্যক্ত (Implicit), প্যারামেট্রিক ও লগারিদমিক অন্তরীকরণ", "weight": "high" },
+            { "id": "math-1-ch-9-t5", "titleBn": "পর্যায়ক্রমিক অন্তরীকরণ (Successive Differentiation) ও লিবনিজের উপপাদ্যের প্রয়োগ", "weight": "high" },
+            { "id": "math-1-ch-9-t6", "titleBn": "অন্তরীকরণের প্রয়োগ: স্পর্শক ও অভিলম্ব, ক্রমবর্ধমান-হ্রাসমান ও গুরুমান-লঘুমান (Maxima & Minima)", "weight": "high" }
+          ]
+        },
+        {
+          "id": "math-1-ch-10",
+          "number": 10,
+          "titleBn": "যোগজীকরণ",
+          "titleEn": "Integration",
+          "recommendedClass": "XI",
+          "estimatedHours": 20,
+          "topics": [
+            { "id": "math-1-ch-10-t1", "titleBn": "অনির্দিষ্ট যোগজ (Indefinite Integral) ও মৌলিক যোগজীকরণ সূত্রাবলি", "weight": "high" },
+            { "id": "math-1-ch-10-t2", "titleBn": "প্রতিস্থাপন পদ্ধতিতে যোগজীকরণ (Method of Substitution) ও ত্রিকোণমিতিক প্রতিস্থাপন", "weight": "high" },
+            { "id": "math-1-ch-10-t3", "titleBn": "আংশিক ভগ্নাংশের মাধ্যমে মূলদ ফাংশনের যোগজীকরণ (Partial Fractions)", "weight": "high" },
+            { "id": "math-1-ch-10-t4", "titleBn": "আংশিক যোগজীকরণ (Integration by Parts: ∫u v dx) ও আদর্শ রূপ", "weight": "high" },
+            { "id": "math-1-ch-10-t5", "titleBn": "নির্দিষ্ট যোগজ (Definite Integral), সীমা পরিবর্তন ও নির্দিষ্ট যোগজের ধর্মাবলি", "weight": "high" },
+            { "id": "math-1-ch-10-t6", "titleBn": "নির্দিষ্ট যোগজের সাহায্যে আবদ্ধ ক্ষেত্রের ক্ষেত্রফল নির্ণয় (সরলরেখা, বৃত্ত, পরাবৃত্ত ও উপবৃত্ত)", "weight": "high" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "math-2",
+      "code": "266",
+      "stream": "science",
+      "nameBn": "উচ্চতর গণিত ২য় পত্র",
+      "nameEn": "Higher Mathematics 2nd Paper",
+      "paper": 2,
+      "marks": { "cq": 50, "mcq": 25, "practical": 25, "total": 100 },
+      "chapters": [
+        {
+          "id": "math-2-ch-1",
+          "number": 1,
+          "titleBn": "বাস্তব সংখ্যা ও অসমতা",
+          "titleEn": "Real Numbers and Inequalities",
+          "recommendedClass": "XII",
+          "estimatedHours": 7,
+          "topics": [
+            { "id": "math-2-ch-1-t1", "titleBn": "বাস্তব সংখ্যার শ্রেণিবিভাগ, ফিল্ড ও ক্রম স্বীকার্য এবং অমূলদত্ব প্রমাণ", "weight": "medium" },
+            { "id": "math-2-ch-1-t2", "titleBn": "পরমমান (Absolute Value): ধর্মাবলি ও পরমমান চিহ্নের সাহায্যে প্রকাশ", "weight": "high" },
+            { "id": "math-2-ch-1-t3", "titleBn": "একমাত্রিক ও দ্বিঘাত অসমতা সমাধান এবং সংখ্যারেখায় সমাধান সেট প্রদর্শন", "weight": "high" },
+            { "id": "math-2-ch-1-t4", "titleBn": "পরমমান-বিশিষ্ট সমীকরণ ও অসমতার সমাধান", "weight": "high" }
+          ]
+        },
+        {
+          "id": "math-2-ch-2",
+          "number": 2,
+          "titleBn": "যোগাশ্রয়ী প্রোগ্রাম",
+          "titleEn": "Linear Programming",
+          "recommendedClass": "XII",
+          "estimatedHours": 6,
+          "topics": [
+            { "id": "math-2-ch-2-t1", "titleBn": "যোগাশ্রয়ী প্রোগ্রামের মৌলিক ধারণা: সিদ্ধান্ত চলক, অভিষ্ট ফাংশন ও শর্তাবলি", "weight": "medium" },
+            { "id": "math-2-ch-2-t2", "titleBn": "বাস্তব সমস্যা থেকে যোগাশ্রয়ী প্রোগ্রাম মডেল (গাণিতিক অসমতা) গঠন", "weight": "high" },
+            { "id": "math-2-ch-2-t3", "titleBn": "লেখচিত্রের সাহায্যে অনুকূল এলাকা (Feasible Region) ও কৌণিক বিন্দু নির্ণয়", "weight": "high" },
+            { "id": "math-2-ch-2-t4", "titleBn": "লেখচিত্রের মাধ্যমে সর্বোচ্চ ও সর্বনিম্ন মান (Optimization) নির্ণয়", "weight": "high" }
+          ]
+        },
+        {
+          "id": "math-2-ch-3",
+          "number": 3,
+          "titleBn": "জটিল সংখ্যা",
+          "titleEn": "Complex Numbers",
+          "recommendedClass": "XII",
+          "estimatedHours": 11,
+          "topics": [
+            { "id": "math-2-ch-3-t1", "titleBn": "কাল্পনিক একক (i), জটিল সংখ্যা, অনুবন্ধী জটিল সংখ্যা ও বীজগাণিতিক প্রক্রিয়া", "weight": "high" },
+            { "id": "math-2-ch-3-t2", "titleBn": "আর্গন্ড চিত্র, মডুলাস (Modulus), আর্গুমেন্ট (Argument) ও পোলার/অয়লার আকার", "weight": "high" },
+            { "id": "math-2-ch-3-t3", "titleBn": "জটিল সংখ্যার বর্গমূল, এককের ঘনমূল (1, ω, ω²) ও চতুর্থ/ষষ্ঠ মূল সংক্রান্ত প্রমাণ", "weight": "high" },
+            { "id": "math-2-ch-3-t4", "titleBn": "ডি-মাইভারের উপপাদ্য (De Moivre's Theorem) ও জটিল সংখ্যার সঞ্চারপথ (Locus)", "weight": "high" }
+          ]
+        },
+        {
+          "id": "math-2-ch-4",
+          "number": 4,
+          "titleBn": "বহুপদী ও বহুপদী সমীকরণ",
+          "titleEn": "Polynomials and Polynomial Equations",
+          "recommendedClass": "XII",
+          "estimatedHours": 12,
+          "topics": [
+            { "id": "math-2-ch-4-t1", "titleBn": "বহুপদী ও বহুপদী সমীকরণ, ভাগশেষ উপপাদ্য ও উৎপাদক উপপাদ্য", "weight": "medium" },
+            { "id": "math-2-ch-4-t2", "titleBn": "দ্বিঘাত সমীকরণের সমাধান, নিশ্চায়ক (Discriminant) ও মূলের প্রকৃতি নির্ণয়", "weight": "high" },
+            { "id": "math-2-ch-4-t3", "titleBn": "দ্বিঘাত সমীকরণের মূল ও সহগের সম্পর্ক, প্রতিসম রাশি ও নতুন সমীকরণ গঠন", "weight": "high" },
+            { "id": "math-2-ch-4-t4", "titleBn": "দুটি দ্বিঘাত সমীকরণের সাধারণ মূল (Common Root) থাকার শর্ত", "weight": "high" },
+            { "id": "math-2-ch-4-t5", "titleBn": "ত্রিঘাত ও চতুর্ঘাত সমীকরণের মূল-সহগ সম্পর্ক এবং জটিল মূল জোড়ায় থাকার ধর্ম", "weight": "high" }
+          ]
+        },
+        {
+          "id": "math-2-ch-5",
+          "number": 5,
+          "titleBn": "দ্বিপদী বিস্তৃতি",
+          "titleEn": "Binomial Expansion",
+          "recommendedClass": "XII",
+          "estimatedHours": 10,
+          "topics": [
+            { "id": "math-2-ch-5-t1", "titleBn": "ধনাত্মক পূর্ণসংখ্যক সূচকের জন্য প্যাসকেলের ত্রিভুজ ও দ্বিপদী উপপাদ্য", "weight": "high" },
+            { "id": "math-2-ch-5-t2", "titleBn": "সাধারণ পদ (Tr+1), মধ্যপদ, x-বর্জিত পদ (x⁰) ও নির্দিষ্ট ঘাতের সহগ নির্ণয়", "weight": "high" },
+            { "id": "math-2-ch-5-t3", "titleBn": "দ্বিপদী সহগসমূহের ধর্মাবলি ও সমষ্টি সংক্রান্ত প্রমাণ", "weight": "high" },
+            { "id": "math-2-ch-5-t4", "titleBn": "ঋণাত্মক ও ভগ্নাংশ সূচকের জন্য (1 + x)ⁿ বিস্তৃতি ও শর্তাধীনে আসন্ন মান", "weight": "high" }
+          ]
+        },
+        {
+          "id": "math-2-ch-6",
+          "number": 6,
+          "titleBn": "কণিক",
+          "titleEn": "Conics",
+          "recommendedClass": "XII",
+          "estimatedHours": 16,
+          "topics": [
+            { "id": "math-2-ch-6-t1", "titleBn": "কণিকের সাধারণ ধারণা, উৎকেন্দ্রিকতা (Eccentricity — e) ও দ্বিঘাত সমীকরণ দ্বারা কণিক শনাক্তকরণ", "weight": "high" },
+            { "id": "math-2-ch-6-t2", "titleBn": "পরাবৃত্ত (Parabola): আদর্শ ও স্থানান্তরিত সমীকরণ, শীর্ষ, উপকেন্দ্র, নিয়ামক ও উপকেন্দ্রিক লম্ব", "weight": "high" },
+            { "id": "math-2-ch-6-t3", "titleBn": "উপবৃত্ত (Ellipse): কেন্দ্র, অক্ষদ্বয়, উপকেন্দ্র, উৎকেন্দ্রিকতা, নিয়ামক ও সমীকরণ নির্ণয়", "weight": "high" },
+            { "id": "math-2-ch-6-t4", "titleBn": "অধিবৃত্ত (Hyperbola) ও আয়তাকার অধিবৃত্ত: অসীমতট (Asymptote) এবং উপাদান নির্ণয়", "weight": "high" },
+            { "id": "math-2-ch-6-t5", "titleBn": "কণিকের স্পর্শক, অভিলম্ব ও প্যারামেট্রিক স্থানাঙ্ক সংক্রান্ত সমস্যাবলি", "weight": "high" }
+          ]
+        },
+        {
+          "id": "math-2-ch-7",
+          "number": 7,
+          "titleBn": "বিপরীত ত্রিকোণমিতিক ফাংশন ও ত্রিকোণমিতিক সমীকরণ",
+          "titleEn": "Inverse Trigonometric Functions and Trigonometric Equations",
+          "recommendedClass": "XII",
+          "estimatedHours": 12,
+          "topics": [
+            { "id": "math-2-ch-7-t1", "titleBn": "বিপরীত ত্রিকোণমিতিক ফাংশনের মুখ্য মান (Principal Value), ডোমেন-রেঞ্জ ও রূপান্তর", "weight": "high" },
+            { "id": "math-2-ch-7-t2", "titleBn": "বিপরীত ত্রিকোণমিতিক ফাংশনের যোগফল, বিয়োগফল ও গুণিতক সূত্রের অভেদ প্রমাণ", "weight": "high" },
+            { "id": "math-2-ch-7-t3", "titleBn": "ত্রিকোণমিতিক সমীকরণের সাধারণ সমাধান (sinθ = sinα, cosθ = cosα, tanθ = tanα)", "weight": "high" },
+            { "id": "math-2-ch-7-t4", "titleBn": "a cosθ + b sinθ = c আকারের সমীকরণ ও নির্দিষ্ট ব্যবধিতে সমাধান নির্ণয়", "weight": "high" }
+          ]
+        },
+        {
+          "id": "math-2-ch-8",
+          "number": 8,
+          "titleBn": "স্থিতিবিদ্যা",
+          "titleEn": "Statics",
+          "recommendedClass": "XII",
+          "estimatedHours": 14,
+          "topics": [
+            { "id": "math-2-ch-8-t1", "titleBn": "একই বিন্দুতে ক্রিয়াশীল বলের সামান্তরিক সূত্র, লব্ধির মান ও দিক এবং বলের লম্বাংশ উপপাদ্য", "weight": "high" },
+            { "id": "math-2-ch-8-t2", "titleBn": "ত্রিবলের সাম্যাবস্থা, বলের ত্রিভুজ সূত্র ও লামির উপপাদ্য (Lami's Theorem)", "weight": "high" },
+            { "id": "math-2-ch-8-t3", "titleBn": "সদৃশ ও অসদৃশ সমান্তরাল বল (Parallel Forces), লব্ধি ও ক্রিয়াবিন্দু নির্ণয়", "weight": "high" },
+            { "id": "math-2-ch-8-t4", "titleBn": "বলের ভ্রামক (Moment), ভ্যারিগননের উপপাদ্য ও যুগল (Couple)", "weight": "high" },
+            { "id": "math-2-ch-8-t5", "titleBn": "দৃঢ় বস্তুর সাম্যাবস্থার শর্ত, হেলানো তল ও লাঠির ভারসাম্য সংক্রান্ত সমস্যা", "weight": "medium" }
+          ]
+        },
+        {
+          "id": "math-2-ch-9",
+          "number": 9,
+          "titleBn": "সমতলে বস্তুকণার গতি",
+          "titleEn": "Motion of Particles in a Plane",
+          "recommendedClass": "XII",
+          "estimatedHours": 14,
+          "topics": [
+            { "id": "math-2-ch-9-t1", "titleBn": "আপেক্ষিক বেগ (Relative Velocity) এবং নদী-নৌকা ও বৃষ্টি সংক্রান্ত গাণিতিক সমস্যা", "weight": "high" },
+            { "id": "math-2-ch-9-t2", "titleBn": "সরলরৈখিক ত্বরণ ও মন্দনযুক্ত গতি: গতির সমীকরণ, n-তম সেকেন্ডে অতিক্রান্ত দূরত্ব", "weight": "high" },
+            { "id": "math-2-ch-9-t3", "titleBn": "উল্লম্ব তলে মুক্তভাবে পড়ন্ত ও নিক্ষিপ্ত বস্তুর গতি", "weight": "high" },
+            { "id": "math-2-ch-9-t4", "titleBn": "প্রাসের গতি (Projectile Motion): গতিপথের সমীকরণ, বিচরণকাল, অনুভূমিক পাল্লা ও সর্বোচ্চ উচ্চতা", "weight": "high" },
+            { "id": "math-2-ch-9-t5", "titleBn": "আনত তলে নিক্ষিপ্ত প্রাসের গতি ও একই পাল্লার দুটি প্রক্ষেপণ কোণ", "weight": "high" }
+          ]
+        },
+        {
+          "id": "math-2-ch-10",
+          "number": 10,
+          "titleBn": "বিস্তার পরিমাপ ও সম্ভাবনা",
+          "titleEn": "Measures of Dispersion and Probability",
+          "recommendedClass": "XII",
+          "estimatedHours": 10,
+          "topics": [
+            { "id": "math-2-ch-10-t1", "titleBn": "বিস্তার পরিমাপ: পরিসর, গড় ব্যবধান, ভেদাঙ্ক (Variance), পরিমিত ব্যবধান (Standard Deviation) ও বিভেদাঙ্ক (CV)", "weight": "high" },
+            { "id": "math-2-ch-10-t2", "titleBn": "সম্ভাবনার মৌলিক ধারণা, নমুনা ক্ষেত্র, ঘটনা, বর্জনশীল ও অবর্জনশীল ঘটনা", "weight": "high" },
+            { "id": "math-2-ch-10-t3", "titleBn": "সম্ভাবনার যোজন সূত্র, গুণন সূত্র ও শর্তাধীন সম্ভাবনা (Conditional Probability)", "weight": "high" },
+            { "id": "math-2-ch-10-t4", "titleBn": "স্বাধীন ও অধীন ঘটনা এবং বেইজের উপপাদ্য (Bayes' Theorem) ভিত্তিক গাণিতিক সমস্যা", "weight": "high" },
+            { "id": "math-2-ch-10-t5", "titleBn": "বিন্যাস-সমাবেশ ও ভেনচিত্র ব্যবহার করে সম্ভাবনা নির্ণয় (ছক্কা, মুদ্রা, তাস ও বল)", "weight": "high" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bio-1",
+      "code": "178",
+      "stream": "science",
+      "nameBn": "জীববিজ্ঞান ১ম পত্র (উদ্ভিদবিজ্ঞান)",
+      "nameEn": "Biology 1st Paper (Botany)",
+      "paper": 1,
+      "marks": { "cq": 50, "mcq": 25, "practical": 25, "total": 100 },
+      "chapters": [
+        {
+          "id": "bio-1-ch-1",
+          "number": 1,
+          "titleBn": "কোষ ও এর গঠন",
+          "titleEn": "Cell and its Structure",
+          "recommendedClass": "XI",
+          "estimatedHours": 14,
+          "topics": [
+            { "id": "bio-1-ch-1-t1", "titleBn": "আদিকোষ (Prokaryotic) ও প্রকৃতকোষ (Eukaryotic) এবং কোষ প্রাচীরের ভৌত-রাসায়নিক গঠন", "weight": "high" },
+            { "id": "bio-1-ch-1-t2", "titleBn": "কোষঝিল্লির গঠন: ফ্লুইড মোজাইক মডেল (Fluid Mosaic Model) ও কাজ", "weight": "high" },
+            { "id": "bio-1-ch-1-t3", "titleBn": "সাইটোপ্লাজমীয় অঙ্গাণু: রাইবোজোম, গলগি বডি, লাইসোজোম, এন্ডোপ্লাজমিক রেটিকুলাম ও পারঅক্সিজোম", "weight": "high" },
+            { "id": "bio-1-ch-1-t4", "titleBn": "মাইটোকন্ড্রিয়া ও প্লাস্টিড (ক্লোরোপ্লাস্টের গঠন ও কাজ)", "weight": "high" },
+            { "id": "bio-1-ch-1-t5", "titleBn": "নিউক্লিয়াস ও ক্রোমোজোমের ভৌত-রাসায়নিক গঠন", "weight": "high" },
+            { "id": "bio-1-ch-1-t6", "titleBn": "নিউক্লিক অ্যাসিড: DNA-এর দ্বিসূত্রক (Watson-Crick) গঠন, প্রতিলিপন (Replication) ও RNA-এর প্রকারভেদ", "weight": "high" },
+            { "id": "bio-1-ch-1-t7", "titleBn": "জেনেটিক কোড (Genetic Code) ও প্রোটিন সংশ্লেষণ (Transcription এবং Translation)", "weight": "high" }
+          ]
+        },
+        {
+          "id": "bio-1-ch-2",
+          "number": 2,
+          "titleBn": "কোষ বিভাজন",
+          "titleEn": "Cell Division",
+          "recommendedClass": "XI",
+          "estimatedHours": 8,
+          "topics": [
+            { "id": "bio-1-ch-2-t1", "titleBn": "কোষ চক্র (Cell Cycle: ইন্টারফেজ ও এম-ফেজ) এবং অ্যামাইটোসিস", "weight": "medium" },
+            { "id": "bio-1-ch-2-t2", "titleBn": "মাইটোসিস কোষ বিভাজনের ধাপসমূহ (প্রোফেজ থেকে টেলোফেজ), সাইটোকাইনেসিস ও গুরুত্ব", "weight": "high" },
+            { "id": "bio-1-ch-2-t3", "titleBn": "অনিয়ন্ত্রিত মাইটোসিস, টিউমার ও ক্যান্সার সৃষ্টি এবং নেক্রোসিস-অ্যাপোপটোসিস", "weight": "medium" },
+            { "id": "bio-1-ch-2-t4", "titleBn": "মিয়োসিস-১ (প্রোফেজ-১: লেপ্টোটিন, জাইগোটিন, প্যাকাইটিন, ডিপ্লোটিন, ডায়াকাইনেসিস) ও মিয়োসিস-২", "weight": "high" },
+            { "id": "bio-1-ch-2-t5", "titleBn": "ক্রসিং ওভারের (Crossing Over) কৌশল, গুরুত্ব ও মিয়োসিসের তাৎপর্য", "weight": "high" }
+          ]
+        },
+        {
+          "id": "bio-1-ch-3",
+          "number": 3,
+          "titleBn": "কোষ রসায়ন",
+          "titleEn": "Cell Chemistry",
+          "recommendedClass": "XI",
+          "estimatedHours": 10,
+          "topics": [
+            { "id": "bio-1-ch-3-t1", "titleBn": "কার্বোহাইড্রেট: মনোস্যাকারাইড (গ্লুকোজ, ফ্রুক্টোজ, রাইবোজ), ডাইস্যাকারাইড (সুক্রোজ, মল্টোজ) ও পলিস্যাকারাইড (স্টার্চ, সেলুলোজ, গ্লাইকোজেন)", "weight": "high" },
+            { "id": "bio-1-ch-3-t2", "titleBn": "অ্যামিনো এসিড ও প্রোটিনের শ্রেণিবিভাগ, গঠন ও জৈবিক গুরুত্ব", "weight": "high" },
+            { "id": "bio-1-ch-3-t3", "titleBn": "লিপিড: সরল, যৌগিক (ফসফোলিপিড) ও উদ্ভূত লিপিড (স্টেরয়েড, কোলেস্টেরল) এবং ট্রাইগ্লিসারাইড", "weight": "high" },
+            { "id": "bio-1-ch-3-t4", "titleBn": "এনজাইম (Enzymes): বৈশিষ্ট্য, লক-অ্যান্ড-কি ও ইনডিউসড ফিট মতবাদ এবং শ্রেণিবিভাগ", "weight": "high" },
+            { "id": "bio-1-ch-3-t5", "titleBn": "এনজাইমের ক্রিয়াকে প্রভাবিতকারী উপাদান (তাপমাত্রা, pH, কো-ফ্যাক্টর) ও শিল্পে এনজাইমের ব্যবহার", "weight": "medium" }
+          ]
+        },
+        {
+          "id": "bio-1-ch-4",
+          "number": 4,
+          "titleBn": "অণুজীব",
+          "titleEn": "Microorganisms",
+          "recommendedClass": "XI",
+          "estimatedHours": 11,
+          "topics": [
+            { "id": "bio-1-ch-4-t1", "titleBn": "ভাইরাসের (Virus) বৈশিষ্ট্য, জড় ও জীবীয় ধর্ম, শ্রেণিবিভাগ ও T₂ ব্যাকটেরিওফাজের গঠন", "weight": "high" },
+            { "id": "bio-1-ch-4-t2", "titleBn": "ভাইরাসের সংখ্যাবৃদ্ধি (লাইটিক ও লাইসোজেনিক চক্র) ও অর্থনৈতিক গুরুত্ব", "weight": "high" },
+            { "id": "bio-1-ch-4-t3", "titleBn": "ভাইরাসজনিত রোগ: ডেঙ্গু, পেঁপের রিংস্পট ও হেপাটাইটিস-বি (লক্ষণ, প্রতিরোধ ও প্রতিকার)", "weight": "high" },
+            { "id": "bio-1-ch-4-t4", "titleBn": "ব্যাকটেরিয়ার (Bacteria) আদর্শ গঠন, শ্রেণিবিভাগ, বংশবৃদ্ধি (দ্বি-বিভাজন) ও অর্থনৈতিক গুরুত্ব", "weight": "high" },
+            { "id": "bio-1-ch-4-t5", "titleBn": "ব্যাকটেরিয়াজনিত রোগ: ধানের ব্লাইট ও মানুষের কলেরা", "weight": "medium" },
+            { "id": "bio-1-ch-4-t6", "titleBn": "ম্যালেরিয়া পরজীবী (Plasmodium vivax): মানবদেহে (হেপাটিক ও এরিথ্রোসাইটিক) এবং মশকীর দেহে জীবনচক্র", "weight": "high" }
+          ]
+        },
+        {
+          "id": "bio-1-ch-5",
+          "number": 5,
+          "titleBn": "শৈবাল ও ছত্রাক",
+          "titleEn": "Algae and Fungi",
+          "recommendedClass": "XI",
+          "estimatedHours": 8,
+          "topics": [
+            { "id": "bio-1-ch-5-t1", "titleBn": "শৈবালের (Algae) সাধারণ বৈশিষ্ট্য, শ্রেণিবিভাগ ও Ulothrix-এর গঠন ও জনন", "weight": "high" },
+            { "id": "bio-1-ch-5-t2", "titleBn": "শৈবালের অর্থনৈতিক গুরুত্ব ও পরিবেশগত ভূমিকা", "weight": "medium" },
+            { "id": "bio-1-ch-5-t3", "titleBn": "ছত্রাকের (Fungi) বৈশিষ্ট্য, Agaricus-এর দৈহিক গঠন, জনন ও অর্থনৈতিক গুরুত্ব", "weight": "high" },
+            { "id": "bio-1-ch-5-t4", "titleBn": "ছত্রাকজনিত রোগ: গোলআলুর বিলম্বিত ধ্বসা রোগ (Phytophthora infestans) ও মানুষের দাদ রোগ", "weight": "high" },
+            { "id": "bio-1-ch-5-t5", "titleBn": "লাইকেন (Lichen): মিথোজীবিতা, গঠন, প্রকারভেদ ও গুরুত্ব", "weight": "medium" }
+          ]
+        },
+        {
+          "id": "bio-1-ch-6",
+          "number": 6,
+          "titleBn": "ব্রায়োফাইটা ও টেরিডোফাইটা",
+          "titleEn": "Bryophyta and Pteridophyta",
+          "recommendedClass": "XI",
+          "estimatedHours": 7,
+          "topics": [
+            { "id": "bio-1-ch-6-t1", "titleBn": "ব্রায়োফাইটার (মসবর্গীয়) সাধারণ বৈশিষ্ট্য ও উভচর উদ্ভিদ হিসেবে পরিচিতি", "weight": "high" },
+            { "id": "bio-1-ch-6-t2", "titleBn": "Riccia-এর বাহ্যিক ও অভ্যন্তরীণ গঠন এবং জনুঃক্রম", "weight": "high" },
+            { "id": "bio-1-ch-6-t3", "titleBn": "টেরিডোফাইটার (ফার্নবর্গীয়) বৈশিষ্ট্য ও প্রোক্যাম্বিয়াম/ভাস্কুলার ক্রিপ্টোগ্যামস", "weight": "high" },
+            { "id": "bio-1-ch-6-t4", "titleBn": "Pteris (সানফার্ন)-এর স্পোরোফাইটিক ও গ্যামিটোফাইটিক (প্রোথ্যালাস) গঠন এবং জনুঃক্রম", "weight": "high" }
+          ]
+        },
+        {
+          "id": "bio-1-ch-7",
+          "number": 7,
+          "titleBn": "নগ্নবীজী ও আবৃতবীজী উদ্ভিদ",
+          "titleEn": "Gymnosperms and Angiosperms",
+          "recommendedClass": "XI",
+          "estimatedHours": 11,
+          "topics": [
+            { "id": "bio-1-ch-7-t1", "titleBn": "নগ্নবীজী উদ্ভিদের (Gymnosperms) বৈশিষ্ট্য ও জীবন্ত জীবাশ্ম Cycas-এর গঠন, কোরালয়েড মূল ও প্রজনন", "weight": "high" },
+            { "id": "bio-1-ch-7-t2", "titleBn": "আবৃতবীজী উদ্ভিদের (Angiosperms) বৈশিষ্ট্য এবং নগ্নবীজী ও আবৃতবীজীর পার্থক্য", "weight": "high" },
+            { "id": "bio-1-ch-7-t3", "titleBn": "পুষ্পের অংশ, পুষ্পবিন্যাস (Inflorescence), অমরাবিন্যাস (Placentation) ও পুষ্পপত্রবিন্যাস (Aestivation)", "weight": "high" },
+            { "id": "bio-1-ch-7-t4", "titleBn": "পুষ্পসংকেত (Floral Formula) ও পুষ্পপ্রতীক (Floral Diagram) অঙ্কন পদ্ধতি", "weight": "high" },
+            { "id": "bio-1-ch-7-t5", "titleBn": "Poaceae (ধান) ও Malvaceae (জবা) গোত্রের শনাক্তকারী বৈশিষ্ট্য, পুষ্পসংকেত ও অর্থনৈতিক গুরুত্ব", "weight": "high" }
+          ]
+        },
+        {
+          "id": "bio-1-ch-8",
+          "number": 8,
+          "titleBn": "টিস্যু ও টিস্যুতন্ত্র",
+          "titleEn": "Tissue and Tissue System",
+          "recommendedClass": "XII",
+          "estimatedHours": 9,
+          "topics": [
+            { "id": "bio-1-ch-8-t1", "titleBn": "ভাজক টিস্যু (Meristematic Tissue): বৈশিষ্ট্য ও উৎপত্তি, অবস্থান, কোষ বিভাজন ও কাজ অনুসারে শ্রেণিবিভাগ", "weight": "high" },
+            { "id": "bio-1-ch-8-t2", "titleBn": "এপিডার্মাল টিস্যুতন্ত্র: ত্বক, রন্ধ্র (পত্ররন্ধ্র ও পানিরন্ধ্র) এবং উপাঙ্গ (রোম, ট্রাইকোম, বুলিফর্ম কোষ)", "weight": "high" },
+            { "id": "bio-1-ch-8-t3", "titleBn": "গ্রাউন্ড টিস্যুতন্ত্র: বহিঃস্টিলীয় (কর্টেক্স, এন্ডোডার্মিস) ও অন্তঃস্টিলীয় (পেরিসাইকেল, মজ্জা, মজ্জারশ্মি)", "weight": "medium" },
+            { "id": "bio-1-ch-8-t4", "titleBn": "ভাস্কুলার টিস্যুতন্ত্র: জাইলেম, ফ্লোয়েম ও ভাস্কুলার বান্ডলের প্রকারভেদ (সমপার্শ্বীয়, সমদ্বিপার্শ্বীয়, অরীয়, কেন্দ্রিক)", "weight": "high" },
+            { "id": "bio-1-ch-8-t5", "titleBn": "একবীজপত্রী উদ্ভিদের মূল ও কাণ্ডের অন্তর্গঠন (প্রস্থচ্ছেদ) ও পার্থক্য", "weight": "high" }
+          ]
+        },
+        {
+          "id": "bio-1-ch-9",
+          "number": 9,
+          "titleBn": "উদ্ভিদ শারীরতত্ত্ব",
+          "titleEn": "Plant Physiology",
+          "recommendedClass": "XII",
+          "estimatedHours": 14,
+          "topics": [
+            { "id": "bio-1-ch-9-t1", "titleBn": "উদ্ভিদের খনিজ লবণ পরিশোষণ: নিষ্ক্রিয় ও সক্রিয় (লুন্ডেগড়, প্রোটন পাম্প ও লেসিথিন বাহক মতবাদ)", "weight": "high" },
+            { "id": "bio-1-ch-9-t2", "titleBn": "প্রস্বেদন (Transpiration): প্রকারভেদ, পত্ররন্ধ্র খোলা-বন্ধ হওয়ার কৌশল (K⁺ প্রবাহ মতবাদ) ও গুরুত্ব", "weight": "high" },
+            { "id": "bio-1-ch-9-t3", "titleBn": "সালোকসংশ্লেষণ (Photosynthesis): রঞ্জক পদার্থ ও আলোক পর্যায় (অচক্রীয় ও চক্রীয় ফটোফসফোরাইলেশন)", "weight": "high" },
+            { "id": "bio-1-ch-9-t4", "titleBn": "আলোক নিরপেক্ষ পর্যায়: ক্যালভিন চক্র (C3 চক্র) ও হ্যাচ-স্ল্যাক চক্র (C4 চক্র) এবং C3 বনাম C4 উদ্ভিদ", "weight": "high" },
+            { "id": "bio-1-ch-9-t5", "titleBn": "শ্বসন (Respiration): গ্লাইকোলাইসিস, অ্যাসিটাইল কো-এ সৃষ্টি, ক্রেবস চক্র ও ইলেকট্রন ট্রান্সপোর্ট সিস্টেম (ETS)", "weight": "high" },
+            { "id": "bio-1-ch-9-t6", "titleBn": "সবাত ও অবাত শ্বসন (ফার্মেন্টেশন), ATP হিসাব ও শ্বসন হার (RQ)", "weight": "high" }
+          ]
+        },
+        {
+          "id": "bio-1-ch-10",
+          "number": 10,
+          "titleBn": "উদ্ভিদ প্রজনন",
+          "titleEn": "Plant Reproduction",
+          "recommendedClass": "XII",
+          "estimatedHours": 8,
+          "topics": [
+            { "id": "bio-1-ch-10-t1", "titleBn": "আবৃতবীজী উদ্ভিদের যৌন জনন: পুং-গ্যামিটোফাইট ও স্ত্রী-গ্যামিটোফাইট (ভ্রূণথলি) সৃষ্টি", "weight": "high" },
+            { "id": "bio-1-ch-10-t2", "titleBn": "নিষেক (Fertilization) ও দ্বি-নিষেক (Double Fertilization) এবং ভ্রূণ ও শস্য (Endosperm) গঠন", "weight": "high" },
+            { "id": "bio-1-ch-10-t3", "titleBn": "পার্থেনোজেনেসিস (অপুংজনি), অ্যাপোস্পোরি, অ্যাপোগ্যামি ও অ্যাডভেন্টিভ ভ্রূণ", "weight": "high" },
+            { "id": "bio-1-ch-10-t4", "titleBn": "কৃত্রিম প্রজনন (সংকরায়ণ বা Hybridization): ধাপ ও উদ্ভিদ প্রজননবিদ্যায় গুরুত্ব", "weight": "medium" }
+          ]
+        },
+        {
+          "id": "bio-1-ch-11",
+          "number": 11,
+          "titleBn": "জীবপ্রযুক্তি",
+          "titleEn": "Biotechnology",
+          "recommendedClass": "XII",
+          "estimatedHours": 10,
+          "topics": [
+            { "id": "bio-1-ch-11-t1", "titleBn": "টিস্যু কালচার (Tissue Culture): ধাপসমূহ (এক্সপ্লান্ট থেকে চারাসৃষ্টি) ও কৃষিক্ষেত্রে প্রয়োগ", "weight": "high" },
+            { "id": "bio-1-ch-11-t2", "titleBn": "রিকম্বিন্যান্ট DNA প্রযুক্তি (Genetic Engineering): রেস্ট্রিকশন এনজাইম, লাইগেজ ও প্লাজমিড ভেক্টর", "weight": "high" },
+            { "id": "bio-1-ch-11-t3", "titleBn": "জিন ক্লোনিং-এর ধাপসমূহ এবং চিকিৎসায় (মানব ইনসুলিন ও ইন্টারফেরন উৎপাদন) প্রয়োগ", "weight": "high" },
+            { "id": "bio-1-ch-11-t4", "titleBn": "কৃষিতে ট্রান্সজেনিক উদ্ভিদ (Bt-বেগুন, গোল্ডেন রাইস) ও জৈব নিরাপত্তা (Biosafety)", "weight": "high" },
+            { "id": "bio-1-ch-11-t5", "titleBn": "জিনোম সিকোয়েন্সিং (Genome Sequencing) ও DNA ফিঙ্গারপ্রিন্টিং", "weight": "medium" }
+          ]
+        },
+        {
+          "id": "bio-1-ch-12",
+          "number": 12,
+          "titleBn": "জীবের পরিবেশ, বিস্তার ও সংরক্ষণ",
+          "titleEn": "Environment, Distribution and Conservation of Organisms",
+          "recommendedClass": "XII",
+          "estimatedHours": 8,
+          "topics": [
+            { "id": "bio-1-ch-12-t1", "titleBn": "বাস্তুতন্ত্র ও জীবসম্প্রদায় এবং জলের ঘাটতি ও লবণাক্ততার ভিত্তিতে উদ্ভিদের অভিযোজন (Hydrophyte, Xerophyte, Halophyte)", "weight": "high" },
+            { "id": "bio-1-ch-12-t2", "titleBn": "বাংলাদেশের বনাঞ্চল (ম্যানগ্রোভ বা সুন্দরবন, শালবন ও চিরসবুজ পাহাড়ি বন) ও বিপন্ন প্রজাতি", "weight": "high" },
+            { "id": "bio-1-ch-12-t3", "titleBn": "প্রাণীভৌগোলিক অঞ্চল (ওরিয়েন্টাল অঞ্চলসহ ৬টি অঞ্চল) ও এনডেমিক জীব", "weight": "medium" },
+            { "id": "bio-1-ch-12-t4", "titleBn": "জীববৈচিত্র্য সংরক্ষণ: ইন-সিটু (In-situ) ও এক্স-সিটু (Ex-situ) সংরক্ষণ পদ্ধতি", "weight": "high" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bio-2",
+      "code": "179",
+      "stream": "science",
+      "nameBn": "জীববিজ্ঞান ২য় পত্র (প্রাণিবিজ্ঞান)",
+      "nameEn": "Biology 2nd Paper (Zoology)",
+      "paper": 2,
+      "marks": { "cq": 50, "mcq": 25, "practical": 25, "total": 100 },
+      "chapters": [
+        {
+          "id": "bio-2-ch-1",
+          "number": 1,
+          "titleBn": "প্রাণীর বিভিন্নতা ও শ্রেণিবিন্যাস",
+          "titleEn": "Animal Diversity and Classification",
+          "recommendedClass": "XI",
+          "estimatedHours": 10,
+          "topics": [
+            { "id": "bio-2-ch-1-t1", "titleBn": "প্রাণিবৈচিত্র্য ও শ্রেণিবিন্যাসের ভিত্তি (প্রতিসাম্য, খণ্ডকায়ন, নটোকর্ড, ভ্রূণস্তর ও সিলোম)", "weight": "high" },
+            { "id": "bio-2-ch-1-t2", "titleBn": "দ্বিপদ ও ত্রিপদ নামকরণ (ICZN) এবং নন-কর্ডেট পর্বসমূহ (Porifera থেকে Echinodermata)", "weight": "high" },
+            { "id": "bio-2-ch-1-t3", "titleBn": "Chordata পর্বের মৌলিক বৈশিষ্ট্য ও উপপর্বসমূহ (Urochordata, Cephalochordata, Vertebrata)", "weight": "high" },
+            { "id": "bio-2-ch-1-t4", "titleBn": "Vertebrata উপপর্বের শ্রেণিসমূহ (Cyclostomata/Myxini, Chondrichthyes, Actinopterygii, Amphibia, Reptilia, Aves, Mammalia)", "weight": "high" }
+          ]
+        },
+        {
+          "id": "bio-2-ch-2",
+          "number": 2,
+          "titleBn": "প্রাণীর পরিচিতি (হাইড্রা, ঘাসফড়িং ও রুই মাছ)",
+          "titleEn": "Introduction to Animals (Hydra, Grasshopper and Rohu Fish)",
+          "recommendedClass": "XI",
+          "estimatedHours": 16,
+          "topics": [
+            { "id": "bio-2-ch-2-t1", "titleBn": "হাইড্রা (Hydra vulgaris): এপিডার্মিস ও গ্যাস্ট্রোডার্মিসের কোষ, নিডোসাইট ও নেমাটোসিস্টের কৌশল", "weight": "high" },
+            { "id": "bio-2-ch-2-t2", "titleBn": "হাইড্রার খাদ্যগ্রহণ ও পরিপাক, চলন (লুপিং ও সমারসল্টিং), জনন ও মিথোজীবিতা", "weight": "high" },
+            { "id": "bio-2-ch-2-t3", "titleBn": "ঘাসফড়িং (Poekilocerus pictus): বাহ্যিক গঠন, মুখোপাঙ্গ, পৌষ্টিকতন্ত্র ও মুক্ত রক্ত সংবহনতন্ত্র", "weight": "high" },
+            { "id": "bio-2-ch-2-t4", "titleBn": "ঘাসফড়িং-এর ট্রাকিয়াল শ্বসনতন্ত্র, মালপিজিয়ান নালিকা (রেচন), পুঞ্জাক্ষি (সুপারপজিশন ও অ্যাপজিশন দর্শন) ও রূপান্তর", "weight": "high" },
+            { "id": "bio-2-ch-2-t5", "titleBn": "রুই মাছ (Labeo rohita): বাহ্যিক গঠন, রক্ত সংবহনতন্ত্র (ভেনাস হৃৎপিণ্ড), ফুলকা দ্বারা শ্বসন ও পটকা (বায়ুথলি)", "weight": "high" },
+            { "id": "bio-2-ch-2-t6", "titleBn": "রুই মাছের প্রজনন, জীবনবৃত্তান্ত ও প্রাকৃতিক মৎস্য প্রজনন ক্ষেত্র সংরক্ষণ", "weight": "medium" }
+          ]
+        },
+        {
+          "id": "bio-2-ch-3",
+          "number": 3,
+          "titleBn": "মানব শারীরতত্ত্ব: পরিপাক ও শোষণ",
+          "titleEn": "Human Physiology: Digestion and Absorption",
+          "recommendedClass": "XI",
+          "estimatedHours": 10,
+          "topics": [
+            { "id": "bio-2-ch-3-t1", "titleBn": "মানব পৌষ্টিকনালি ও পৌষ্টিকগ্রন্থির (লালাগ্রন্থি, যকৃৎ ও অগ্ন্যাশয়) গঠন ও কাজ", "weight": "high" },
+            { "id": "bio-2-ch-3-t2", "titleBn": "মুখগহ্বর, পাকস্থলী ও ক্ষুদ্রান্ত্রে শর্করা, আমিষ ও স্নেহজাতীয় খাদ্যের যান্ত্রিক ও রাসায়নিক পরিপাক", "weight": "high" },
+            { "id": "bio-2-ch-3-t3", "titleBn": "পরিপাকে হরমোনের (গ্যাস্ট্রিন, সিক্রেটিন, কলিসিস্টোকাইনিন) ভূমিকা ও স্নায়বিক নিয়ন্ত্রণ", "weight": "medium" },
+            { "id": "bio-2-ch-3-t4", "titleBn": "ক্ষুদ্রান্ত্রের ভিলাইয়ের মাধ্যমে পরিপাককৃত খাদ্য শোষণ ও বৃহদান্ত্রের ভূমিকা", "weight": "high" },
+            { "id": "bio-2-ch-3-t5", "titleBn": "স্থূলতা (Obesity): BMI নির্ণয়, কারণ ও স্বাস্থ্যঝুঁকি", "weight": "medium" }
+          ]
+        },
+        {
+          "id": "bio-2-ch-4",
+          "number": 4,
+          "titleBn": "মানব শারীরতত্ত্ব: রক্ত ও সঞ্চালন",
+          "titleEn": "Human Physiology: Blood and Circulation",
+          "recommendedClass": "XI",
+          "estimatedHours": 12,
+          "topics": [
+            { "id": "bio-2-ch-4-t1", "titleBn": "রক্তরস, রক্তকণিকা (RBC, WBC, অণুচক্রিকা) ও রক্ত তঞ্চন (Blood Clotting) কৌশল", "weight": "high" },
+            { "id": "bio-2-ch-4-t2", "titleBn": "লসিকা ও লসিকাতন্ত্রের গঠন ও কাজ", "weight": "medium" },
+            { "id": "bio-2-ch-4-t3", "titleBn": "মানব হৃৎপিণ্ডের গঠন, হৃৎ-চক্র (Cardiac Cycle), সিস্টোল-ডায়াস্টোল ও মায়োজেনিক নিয়ন্ত্রণ (SA নোড, AV নোড)", "weight": "high" },
+            { "id": "bio-2-ch-4-t4", "titleBn": "সিস্টেমিক, পালমোনারি ও করোনারি রক্ত সংবহন এবং রক্তচাপ-ব্যারোরিসেপ্টর", "weight": "high" },
+            { "id": "bio-2-ch-4-t5", "titleBn": "হৃদরোগসমূহ: অ্যানজিনা, হার্ট অ্যাটাক (MI), হার্ট ফেইলিউর ও চিকিৎসা (পেসমেকার, বাইপাস ও এনজিওপ্লাস্টি)", "weight": "high" }
+          ]
+        },
+        {
+          "id": "bio-2-ch-5",
+          "number": 5,
+          "titleBn": "মানব শারীরতত্ত্ব: শ্বসন ও শ্বাসক্রিয়া",
+          "titleEn": "Human Physiology: Respiration and Breathing",
+          "recommendedClass": "XI",
+          "estimatedHours": 8,
+          "topics": [
+            { "id": "bio-2-ch-5-t1", "titleBn": "মানব শ্বসনতন্ত্রের অঙ্গসমূহ (নাসারন্ধ্র থেকে অ্যালভিওলাস), সারফ্যাকট্যান্ট ও ফুসফুসের গঠন", "weight": "high" },
+            { "id": "bio-2-ch-5-t2", "titleBn": "শ্বাস-প্রশ্বাস কৌশল (ডায়াফ্রাম ও ইন্টারকোস্টাল পেশির ভূমিকা) এবং স্নায়বিক ও রাসায়নিক নিয়ন্ত্রণ", "weight": "high" },
+            { "id": "bio-2-ch-5-t3", "titleBn": "অক্সিজেন (অক্সিহিমোগ্লোবিন) ও কার্বন ডাইঅক্সাইড (বাইকার্বনেট ও ক্লোরাইড শিফট) পরিবহন", "weight": "high" },
+            { "id": "bio-2-ch-5-t4", "titleBn": "শ্বসননালির রোগসমূহ: সাইনুসাইটিস ও ওটিটিস মিডিয়া এবং কৃত্রিম শ্বাস-প্রশ্বাস", "weight": "medium" }
+          ]
+        },
+        {
+          "id": "bio-2-ch-6",
+          "number": 6,
+          "titleBn": "মানব শারীরতত্ত্ব: বর্জ্য ও নিষ্কাশন",
+          "titleEn": "Human Physiology: Waste and Excretion",
+          "recommendedClass": "XII",
+          "estimatedHours": 8,
+          "topics": [
+            { "id": "bio-2-ch-6-t1", "titleBn": "রেচন পদার্থ (নাইট্রোজেনঘটিত বর্জ্য ও ইউরিয়া চক্র) এবং বৃক্কের বাহ্যিক ও অভ্যন্তরীণ গঠন", "weight": "high" },
+            { "id": "bio-2-ch-6-t2", "titleBn": "নেফ্রনের (Nephron) গঠন, অতিপরিস্রাবণ, পুনঃশোষণ ও ক্ষরণ — মূত্র সৃষ্টির কৌশল", "weight": "high" },
+            { "id": "bio-2-ch-6-t3", "titleBn": "অসমোরেগুলেশনে বৃক্ক ও ADH/অ্যালডোস্টেরন হরমোনের ভূমিকা", "weight": "high" },
+            { "id": "bio-2-ch-6-t4", "titleBn": "তাৎক্ষণিক বৃক্ক বিকল, ডায়ালাইসিস (হিমোডায়ালাইসিস ও পেরিটোনিয়াল ডায়ালাইসিস) ও বৃক্ক প্রতিস্থাপন", "weight": "high" }
+          ]
+        },
+        {
+          "id": "bio-2-ch-7",
+          "number": 7,
+          "titleBn": "মানব শারীরতত্ত্ব: চলন ও অঙ্গচালনা",
+          "titleEn": "Human Physiology: Locomotion and Movement",
+          "recommendedClass": "XII",
+          "estimatedHours": 9,
+          "topics": [
+            { "id": "bio-2-ch-7-t1", "titleBn": "মানব কঙ্কালতন্ত্রের শ্রেণিবিভাগ: অক্ষীয় কঙ্কাল (করোটি, মেরুদণ্ড, বক্ষপিঞ্জর) ও উপাঙ্গীয় কঙ্কাল", "weight": "high" },
+            { "id": "bio-2-ch-7-t2", "titleBn": "নিরেট অস্থি (হ্যাভারসিয়ান তন্ত্র), স্পঞ্জি অস্থি ও তরুণাস্থির গঠন এবং পার্থক্য", "weight": "high" },
+            { "id": "bio-2-ch-7-t3", "titleBn": "পেশি টিস্যুর প্রকারভেদ (ঐচ্ছিক, অনৈচ্ছিক ও হৃদ্‌পেশি) এবং লিভারতন্ত্রের মাধ্যমে হাঁটু/কনুই সঞ্চালন", "weight": "high" },
+            { "id": "bio-2-ch-7-t4", "titleBn": "অস্থিভঙ্গ ও প্রাথমিক চিকিৎসা এবং অস্থিসন্ধির আঘাত (মচকানো ও স্থানচ্যুতি)", "weight": "medium" }
+          ]
+        },
+        {
+          "id": "bio-2-ch-8",
+          "number": 8,
+          "titleBn": "মানব শারীরতত্ত্ব: সমন্বয় ও নিয়ন্ত্রণ",
+          "titleEn": "Human Physiology: Coordination and Control",
+          "recommendedClass": "XII",
+          "estimatedHours": 14,
+          "topics": [
+            { "id": "bio-2-ch-8-t1", "titleBn": "স্নায়ুতন্ত্র: মস্তিষ্কের অংশ (সেরেব্রাম, সেরেবেলাম, মেডুলা), সুষুম্নাকাণ্ড ও স্নায়ু আবেগ পরিবহন (সিন্যাপ্স)", "weight": "high" },
+            { "id": "bio-2-ch-8-t2", "titleBn": "১২ জোড়া করোটিক স্নায়ুর (Cranial Nerves) নাম, প্রকৃতি, উৎপত্তি ও কাজ", "weight": "high" },
+            { "id": "bio-2-ch-8-t3", "titleBn": "স্বয়ংক্রিয় স্নায়ুতন্ত্র (সিমপ্যাথেটিক ও প্যারাসিমপ্যাথেটিক) এবং সংবেদী অঙ্গ: মানব চোখ", "weight": "high" },
+            { "id": "bio-2-ch-8-t4", "titleBn": "চোখের গঠন, দর্শন কৌশল ও উপযোজন এবং মানব কানের গঠন, শ্রবণ ও ভারসাম্য রক্ষা কৌশল", "weight": "high" },
+            { "id": "bio-2-ch-8-t5", "titleBn": "অন্তঃক্ষরা গ্রন্থিতন্ত্র: পিটুইটারি, থাইরয়েড, প্যারাথাইরয়েড, অ্যাড্রেনাল ও আইলেটস অব ল্যাঙ্গারহ্যান্স (ইনসুলিন-গ্লুকাগন)", "weight": "high" }
+          ]
+        },
+        {
+          "id": "bio-2-ch-9",
+          "number": 9,
+          "titleBn": "মানব জীবনের ধারাবাহিকতা",
+          "titleEn": "Continuity of Human Life",
+          "recommendedClass": "XII",
+          "estimatedHours": 9,
+          "topics": [
+            { "id": "bio-2-ch-9-t1", "titleBn": "পুরুষ ও স্ত্রী প্রজননতন্ত্র এবং গ্যামিটোজেনেসিস (স্পার্মাটোজেনেসিস ও উওজেনেসিস)", "weight": "high" },
+            { "id": "bio-2-ch-9-t2", "titleBn": "রজঃচক্র (Menstrual Cycle) ও হরমোনাল নিয়ন্ত্রণ", "weight": "high" },
+            { "id": "bio-2-ch-9-t3", "titleBn": "নিষেক, ইম্প্লান্টেশন, ভ্রূণীয় স্তর (এক্টোডার্ম, মেসোডার্ম, এন্ডোডার্ম)-এর পরিণতি ও অমরা (Placenta)", "weight": "high" },
+            { "id": "bio-2-ch-9-t4", "titleBn": "গর্ভনিরোধক পদ্ধতি, প্রজনন প্রযুক্তি (IVF) ও যৌনবাহিত রোগ (সিফিলিস, গনোরিয়া, এইডস)", "weight": "medium" }
+          ]
+        },
+        {
+          "id": "bio-2-ch-10",
+          "number": 10,
+          "titleBn": "মানবদেহের প্রতিরক্ষা",
+          "titleEn": "Human Body Defense (Immunity)",
+          "recommendedClass": "XII",
+          "estimatedHours": 8,
+          "topics": [
+            { "id": "bio-2-ch-10-t1", "titleBn": "প্রথম প্রতিরক্ষা স্তর: ত্বক, শ্লেষ্মা ঝিল্লি, লাইসোজাইম, পাকস্থলীর এসিড ও প্রাকৃতিক ভৌত-রাসায়নিক বাধা", "weight": "high" },
+            { "id": "bio-2-ch-10-t2", "titleBn": "দ্বিতীয় প্রতিরক্ষা স্তর: ফ্যাগোসাইটোসিস (ম্যাক্রোফেজ ও নিউট্রোফিল), NK কোষ, প্রদাহ, ইন্টারফেরন ও জ্বর", "weight": "high" },
+            { "id": "bio-2-ch-10-t3", "titleBn": "তৃতীয় প্রতিরক্ষা স্তর: B-লিম্ফোসাইট ও T-লিম্ফোসাইট এবং অর্জিত প্রতিরক্ষা", "weight": "high" },
+            { "id": "bio-2-ch-10-t4", "titleBn": "অ্যান্টিজেন ও অ্যান্টিবডির (IgG, IgA, IgM, IgD, IgE) গঠন ও কাজ এবং ভ্যাকসিনের (টিকা) ক্রিয়াকৌশল", "weight": "high" }
+          ]
+        },
+        {
+          "id": "bio-2-ch-11",
+          "number": 11,
+          "titleBn": "জিনতত্ত্ব ও বিবর্তন",
+          "titleEn": "Genetics and Evolution",
+          "recommendedClass": "XII",
+          "estimatedHours": 14,
+          "topics": [
+            { "id": "bio-2-ch-11-t1", "titleBn": "জিনতত্ত্বের পরিভাষা ও মেন্ডেলের প্রথম সূত্র (৩:১) এবং দ্বিতীয় সূত্র (৯:৩:৩:১)", "weight": "high" },
+            { "id": "bio-2-ch-11-t2", "titleBn": "মেন্ডেলের সূত্রের ব্যতিক্রম: অসম্পূর্ণ প্রকটতা (১:২:১), সমপ্রকটতা, লিথাল জিন (২:১) ও এপিস্ট্যাসিস (১৩:৩, ৯:৭)", "weight": "high" },
+            { "id": "bio-2-ch-11-t3", "titleBn": "পলিজেনিক ইনহেরিট্যান্স, লিঙ্গ নির্ধারণ নীতি (XX-XY) ও সেক্স-লিঙ্কড ডিসঅর্ডার (বর্ণান্ধতা, হিমোফিলিয়া)", "weight": "high" },
+            { "id": "bio-2-ch-11-t4", "titleBn": "ABO রক্তের গ্রুপ ও Rh ফ্যাক্টর (এরিথ্রোব্লাস্টোসিস ফিটালিস) বংশগতি", "weight": "high" },
+            { "id": "bio-2-ch-11-t5", "titleBn": "বিবর্তনের মতবাদ (ল্যামার্কবাদ, ডারউইনবাদ ও নব্য-ডারউইনবাদ) এবং বিবর্তনের প্রমাণ (সমসংস্থ-সমবৃত্তীয় অঙ্গ, জীবাশ্ম)", "weight": "high" }
+          ]
+        },
+        {
+          "id": "bio-2-ch-12",
+          "number": 12,
+          "titleBn": "প্রাণীর আচরণ",
+          "titleEn": "Animal Behaviour",
+          "recommendedClass": "XII",
+          "estimatedHours": 8,
+          "topics": [
+            { "id": "bio-2-ch-12-t1", "titleBn": "আচরণের প্রকৃতি (Nature of Behaviour), ইথোলজি (Ethology), প্রেষণা (Motivation), রিলিজার (Releaser) ও আচরণের বংশগতীয় ভিত্তি", "weight": "medium" },
+            { "id": "bio-2-ch-12-t2", "titleBn": "সহজাত আচরণ (Innate Behaviour): ট্যাক্সিস (Taxes) ও এর প্রকারভেদ (ফটোট্যাক্সিস, জিওট্যাক্সিস, কেমোট্যাক্সিস, থার্মোট্যাক্সিস, রিওট্যাক্সিস)", "weight": "high" },
+            { "id": "bio-2-ch-12-t3", "titleBn": "প্রতিবর্ত ক্রিয়া (Reflex Action): প্রকারভেদ, প্রতিবর্ত চাপ (Reflex Arc) ও মৌলিক বৈশিষ্ট্য", "weight": "high" },
+            { "id": "bio-2-ch-12-t4", "titleBn": "সহজাত আবেগ বা প্রবৃত্তি (Instinct): মাকড়সার জাল বোনা, পাখির পরিযান (Migration) ও বাসা তৈরি এবং মাছ-পাখির অপত্য যত্ন (Parental Care)", "weight": "high" },
+            { "id": "bio-2-ch-12-t5", "titleBn": "অর্জিত আচরণ বা শিখন (Learned Behaviour): অভ্যাসগত শিখন (Habituation), অনুকরণ (Imitation) ও সাপেক্ষ প্রতিবর্ত ক্রিয়া (Conditioned Reflex — প্যাভলভের পরীক্ষা)", "weight": "high" },
+            { "id": "bio-2-ch-12-t6", "titleBn": "সামাজিক আচরণ (Social Behaviour): পরার্থপরতা (Altruism) ও মৌমাছির সামাজিক সংগঠন, শ্রমবণ্টন ও যোগাযোগ (Waggle Dance)", "weight": "high" }
           ]
         }
       ]
