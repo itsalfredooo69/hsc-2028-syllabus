@@ -87,9 +87,9 @@ export function isSubjectFourthBadge(
 
 export function flattenSyllabus(syllabus: SyllabusData): FlattenedChapter[] {
   const list: FlattenedChapter[] = [];
-  for (const subject of syllabus.subjects) {
-    for (const paper of subject.papers) {
-      for (const chapter of paper.chapters) {
+  for (const subject of syllabus.subjects ?? []) {
+    for (const paper of subject.papers ?? []) {
+      for (const chapter of paper.chapters ?? []) {
         list.push({ subject, paper, chapter });
       }
     }

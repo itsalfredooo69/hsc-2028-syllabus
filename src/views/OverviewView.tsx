@@ -253,7 +253,7 @@ export const OverviewView: React.FC<OverviewViewProps> = ({
           </p>
         </div>
 
-        <div className="grid grid-cols-1 gap-3 md:grid-cols-2">
+        <div className="grid grid-cols-1 gap-3 md:grid-cols-2 lg:grid-cols-3">
           {syllabus.subjects.map((subject) => {
             const isFourth = isSubjectFourthBadge(subject.id, fourthSubject);
             return subject.papers.map((paper) => {
@@ -383,7 +383,13 @@ export const OverviewView: React.FC<OverviewViewProps> = ({
                         {display}
                       </p>
                       <p className="text-xs text-[var(--text-muted)]">
-                        {subject.name} {paper.paperNumber === 1 ? '১ম পত্র' : '২য় পত্র'} ·{' '}
+                        {paper.shortLabelBn ||
+                          (paper.isSinglePaper
+                            ? subject.nameBn || subject.name
+                            : `${subject.name} ${
+                                paper.paperNumber === 1 ? '১ম পত্র' : '২য় পত্র'
+                              }`)}{' '}
+                        ·{' '}
                         <span className="font-mono-num tabular-nums">
                           {st.completedTopics}/{st.totalTopics} topics
                         </span>

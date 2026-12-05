@@ -2,6 +2,7 @@ export interface Topic {
   id: string;
   title: string;
   titleBn?: string;
+  weight?: 'high' | 'medium' | 'low';
 }
 
 export interface Chapter {
@@ -9,16 +10,29 @@ export interface Chapter {
   number: number;
   title: string;
   titleBn?: string;
+  recommendedClass?: string;
+  estimatedHours?: number;
   topics: Topic[];
+}
+
+export interface PaperMarks {
+  cq: number;
+  mcq: number;
+  practical: number;
+  total: number;
 }
 
 export interface Paper {
   id: string;
   subjectId: string;
   paperNumber: 1 | 2;
+  isSinglePaper?: boolean;
   title: string;
   titleBn?: string;
+  shortLabelBn?: string;
   code?: string;
+  stream?: string;
+  marks?: PaperMarks;
   chapters: Chapter[];
 }
 
@@ -27,6 +41,7 @@ export interface Subject {
   name: string;
   nameBn: string;
   code: string;
+  stream?: string;
   papers: Paper[];
 }
 

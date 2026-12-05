@@ -60,7 +60,10 @@ export const SyllabusView: React.FC<SyllabusViewProps> = ({
       for (const p of s.papers) {
         opts.push({
           id: p.id,
-          label: `${s.nameBn} ${p.paperNumber === 1 ? '১ম পত্র' : '২য় পত্র'}`,
+          label:
+            p.shortLabelBn ||
+            p.titleBn ||
+            `${s.nameBn} ${p.paperNumber === 1 ? '১ম পত্র' : '২য় পত্র'}`,
         });
       }
     }

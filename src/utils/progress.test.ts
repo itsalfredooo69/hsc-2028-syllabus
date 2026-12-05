@@ -7,8 +7,11 @@ import {
   computeExamCountdown,
   parseAndValidateBackup,
   mergeLedgerStates,
+  flattenSyllabus,
 } from './progress';
 import { computeAccentTokens, contrastRatio } from './accent';
+import { normalizeSyllabusData } from './normalizeSyllabus';
+import rawFullSyllabus from '../data/hscSyllabus.json';
 import type { Chapter, ExamEntry, LedgerState } from '../types/syllabus';
 
 const sampleChapter: Chapter = {
@@ -175,4 +178,15 @@ test('backup validation and merge preserves progress cleanly', () => {
   assert.equal(merged.chapterProgress.c2.completed, true);
   assert.equal(merged.chapterMeta.c1.note, 'Keep me');
   assert.equal(merged.chapterMeta.c2.difficulty, 'hard');
+});
+
+test('normalizeSyllabusData adapts full NCTB hscSyllabus.json cleanly', () => {
+  const normalized = normalizeSyllabusData(rawFullSyllabus);
+  assert.equal(normalized.subjects.length, 7);
+  const all = flattenSyllabus(normalized);
+  assert.ok(all.length > 100);
+  const ict = normalized.subjects.find((s) => s.id === 'ict');
+  assert.ok(ict);
+  assert.equal(ict.papers.length, 1);
+  assert.equal(ict.papers[0].isSinglePaper, true);
 });

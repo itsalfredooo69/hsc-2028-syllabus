@@ -133,7 +133,12 @@ export const ChapterRow: React.FC<ChapterRowProps> = React.memo(
                   </>
                 )}
                 <span>
-                  {subject.name} {paper.paperNumber === 1 ? '১ম পত্র' : '২য় পত্র'}
+                  {paper.shortLabelBn ||
+                    (paper.isSinglePaper
+                      ? subject.nameBn || subject.name
+                      : `${subject.name} ${
+                          paper.paperNumber === 1 ? '১ম পত্র' : '২য় পত্র'
+                        }`)}
                 </span>
                 <span aria-hidden="true">·</span>
                 <span className="font-mono-num tabular-nums">
@@ -143,6 +148,20 @@ export const ChapterRow: React.FC<ChapterRowProps> = React.memo(
                     ? 'Completed'
                     : 'Not started'}
                 </span>
+                {chapter.recommendedClass && (
+                  <>
+                    <span aria-hidden="true">·</span>
+                    <span>Class {chapter.recommendedClass}</span>
+                  </>
+                )}
+                {typeof chapter.estimatedHours === 'number' && (
+                  <>
+                    <span aria-hidden="true">·</span>
+                    <span className="font-mono-num tabular-nums">
+                      ~{chapter.estimatedHours}h
+                    </span>
+                  </>
+                )}
                 {difficultyLabel && (
                   <>
                     <span aria-hidden="true">·</span>

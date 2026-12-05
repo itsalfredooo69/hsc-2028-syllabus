@@ -1,6 +1,7 @@
 import { useState } from 'react';
 import rawSyllabus from './data/hscSyllabus.json';
 import type { ExamEntry, SyllabusData } from './types/syllabus';
+import { normalizeSyllabusData } from './utils/normalizeSyllabus';
 import { useLedgerStore } from './hooks/useLedgerStore';
 import { useStudyTimer } from './hooks/useStudyTimer';
 import { useOnlineStatus } from './hooks/usePWAInstall';
@@ -15,7 +16,7 @@ import { AppearanceModal } from './components/AppearanceModal';
 import { BackupModal } from './components/BackupModal';
 import { ExamModal } from './components/ExamModal';
 
-const syllabus = rawSyllabus as SyllabusData;
+const syllabus: SyllabusData = normalizeSyllabusData(rawSyllabus);
 
 export default function App() {
   const {

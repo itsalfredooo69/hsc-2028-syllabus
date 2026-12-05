@@ -28,7 +28,7 @@ export function createDefaultExams(): ExamEntry[] {
       id: 'college-test-exam',
       title: 'College Test Exam',
       date: '2027-10-15',
-      boundPaperIds: ['physics-1st', 'chemistry-1st'],
+      boundPaperIds: ['ban-1', 'eng-1', 'ict', 'phy-1', 'chem-1', 'math-1', 'bio-1'],
       boundChapterIds: [],
       isDefault: true,
     },
@@ -125,6 +125,21 @@ export async function loadInitialLedgerState(): Promise<LedgerState> {
   } else {
     chosen = createInitialLedgerState();
   }
+
+  // Migrate any Step 1 placeholder exam paper IDs to full NCTB paper IDs
+  chosen = {
+    ...chosen,
+    exams: (chosen.exams ?? []).map((ex) => ({
+      ...ex,
+      boundPaperIds: (ex.boundPaperIds ?? []).map((pid) =>
+        pid === 'physics-1st'
+          ? 'phy-1'
+          : pid === 'chemistry-1st'
+          ? 'chem-1'
+          : pid
+      ),
+    })),
+  };
 
   // Ensure both layers are synced on startup
   writeLocalMirrorSync(chosen);

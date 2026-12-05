@@ -64,9 +64,13 @@ export const TimelineView: React.FC<TimelineViewProps> = ({
         list.push({
           id: chapter.id,
           title: chapter.titleBn || chapter.title,
-          subjectPaper: `${subject.name} ${
-            paper.paperNumber === 1 ? '১ম পত্র' : '২য় পত্র'
-          }`,
+          subjectPaper:
+            paper.shortLabelBn ||
+            (paper.isSinglePaper
+              ? subject.nameBn || subject.name
+              : `${subject.name} ${
+                  paper.paperNumber === 1 ? '১ম পত্র' : '২য় পত্র'
+                }`),
           completedAt: ts,
           completedDay,
           targetDate,
