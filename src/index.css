@@ -1,0 +1,127 @@
+@import "tailwindcss";
+
+:root,
+[data-theme="light"] {
+  color-scheme: light;
+  --bg-canvas: #F5F4F0;
+  --bg-card: #FFFFFF;
+  --bg-elevated: #ECEAE4;
+  --border-hairline: #DCDAD2;
+  --text-main: #141412;
+  --text-muted: #5C5B55;
+  --backdrop: rgba(20, 20, 18, 0.35);
+
+  --accent-solid: #FFE100;
+  --accent-on-solid: #11110F;
+  --accent-ink: #8A6800;
+  --accent-soft: rgba(255, 225, 0, 0.16);
+
+  --status-success: #15803D;
+  --status-warn: #B45309;
+  --status-danger: #B91C1C;
+}
+
+[data-theme="dark"] {
+  color-scheme: dark;
+  --bg-canvas: #121210;
+  --bg-card: #191916;
+  --bg-elevated: #23231F;
+  --border-hairline: #2E2E29;
+  --text-main: #F2F1EC;
+  --text-muted: #9B9A92;
+  --backdrop: rgba(0, 0, 0, 0.65);
+
+  --accent-solid: #FFE100;
+  --accent-on-solid: #11110F;
+  --accent-ink: #FFE100;
+  --accent-soft: rgba(255, 225, 0, 0.18);
+
+  --status-success: #4ADE80;
+  --status-warn: #FBBF24;
+  --status-danger: #F87171;
+}
+
+[data-theme="oled"] {
+  color-scheme: dark;
+  --bg-canvas: #000000;
+  --bg-card: #060606;
+  --bg-elevated: #111111;
+  --border-hairline: #222220;
+  --text-main: #F7F7F5;
+  --text-muted: #8E8D86;
+  --backdrop: rgba(0, 0, 0, 0.85);
+
+  --accent-solid: #FFE100;
+  --accent-on-solid: #11110F;
+  --accent-ink: #FFE100;
+  --accent-soft: rgba(255, 225, 0, 0.18);
+
+  --status-success: #4ADE80;
+  --status-warn: #FBBF24;
+  --status-danger: #F87171;
+}
+
+@layer base {
+  html,
+  body {
+    background-color: var(--bg-canvas);
+    color: var(--text-main);
+    font-family: 'Plus Jakarta Sans', 'Anek Bangla', system-ui, -apple-system, sans-serif;
+    font-weight: 400;
+    overflow-x: hidden;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  * {
+    border-color: var(--border-hairline);
+  }
+
+  button:focus-visible,
+  input:focus-visible,
+  select:focus-visible,
+  textarea:focus-visible,
+  a:focus-visible {
+    outline: 2px solid var(--accent-ink);
+    outline-offset: 2px;
+  }
+}
+
+.font-display {
+  font-family: 'Cormorant Garamond', 'Noto Serif Bengali', Georgia, serif;
+}
+
+.font-bn-serif {
+  font-family: 'Noto Serif Bengali', 'Cormorant Garamond', Georgia, serif;
+}
+
+.font-sans-ui {
+  font-family: 'Plus Jakarta Sans', 'Anek Bangla', system-ui, sans-serif;
+}
+
+.font-mono-num {
+  font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+  font-variant-numeric: tabular-nums;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Native date/select surface compliance across themes */
+input,
+select,
+textarea {
+  background-color: var(--bg-card);
+  color: var(--text-main);
+  border-color: var(--border-hairline);
+}
+
+/* Hide scrollbars cleanly in horizontal filter strips */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}

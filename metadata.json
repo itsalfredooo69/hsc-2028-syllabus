@@ -1,0 +1,6 @@
+{
+  "name": "HSC Academic Syllabus 2026–2027",
+  "description": "Science Stream • HSC 2028 Batch — অধ্যায় ও টপিকভিত্তিক পূর্ণাঙ্গ পাঠ্যসূচি, Exam Countdown ও Study Ledger",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,221 @@
+{
+  "batch": "HSC 2028",
+  "stream": "Science",
+  "academicYear": "2026–2027",
+  "subjects": [
+    {
+      "id": "physics",
+      "name": "Physics",
+      "nameBn": "পদার্থবিজ্ঞান",
+      "code": "174",
+      "papers": [
+        {
+          "id": "physics-1st",
+          "subjectId": "physics",
+          "paperNumber": 1,
+          "title": "Physics 1st Paper",
+          "titleBn": "পদার্থবিজ্ঞান ১ম পত্র",
+          "code": "174",
+          "chapters": [
+            {
+              "id": "phy-1-ch-1",
+              "number": 1,
+              "title": "Physical World and Measurement",
+              "titleBn": "ভৌত জগৎ ও পরিমাপ",
+              "topics": [
+                {
+                  "id": "phy-1-ch-1-t-1",
+                  "title": "Scope of Physics & Fundamental Forces",
+                  "titleBn": "পদার্থবিজ্ঞানের পরিসর ও মৌলিক বল"
+                },
+                {
+                  "id": "phy-1-ch-1-t-2",
+                  "title": "Physical Quantities, SI Units & Dimensions",
+                  "titleBn": "ভৌত রাশি, এসআই একক ও মাত্রা বিশ্লেষণ"
+                },
+                {
+                  "id": "phy-1-ch-1-t-3",
+                  "title": "Vernier Calipers & Screw Gauge Measurements",
+                  "titleBn": "ভার্নিয়ার ক্যালিপার্স ও স্ক্রু গজের সাহায্যে পরিমাপ"
+                },
+                {
+                  "id": "phy-1-ch-1-t-4",
+                  "title": "Measurement Errors, Percentage Error & Significant Figures",
+                  "titleBn": "পরিমাপের ত্রুটি, শতকরা ত্রুটি ও তাৎপর্যপূর্ণ অঙ্ক"
+                }
+              ]
+            },
+            {
+              "id": "phy-1-ch-2",
+              "number": 2,
+              "title": "Vector",
+              "titleBn": "ভেক্টর",
+              "topics": [
+                {
+                  "id": "phy-1-ch-2-t-1",
+                  "title": "Scalar vs Vector & Types of Vectors",
+                  "titleBn": "স্কেলার ও ভেক্টর রাশি এবং বিভিন্ন প্রকার ভেক্টর"
+                },
+                {
+                  "id": "phy-1-ch-2-t-2",
+                  "title": "Parallelogram Law & Vector Resolution",
+                  "titleBn": "ভেক্টর যোগের সামান্তরিক সূত্র ও উপাংশে বিভাজন"
+                },
+                {
+                  "id": "phy-1-ch-2-t-3",
+                  "title": "River-Boat & Rain-Umbrella Relative Velocity",
+                  "titleBn": "নদী-নৌকা ও বৃষ্টি-ছাতা সংক্রান্ত আপেক্ষিক বেগ"
+                },
+                {
+                  "id": "phy-1-ch-2-t-4",
+                  "title": "Dot Product & Cross Product Applications",
+                  "titleBn": "স্কেলার গুণন (ডট) ও ভেক্টর গুণন (ক্রস)"
+                },
+                {
+                  "id": "phy-1-ch-2-t-5",
+                  "title": "Vector Calculus: Gradient, Divergence & Curl",
+                  "titleBn": "ভেক্টর ক্যালকুলাস: গ্রেডিয়েন্ট, ডাইভারজেন্স ও কার্ল"
+                }
+              ]
+            },
+            {
+              "id": "phy-1-ch-3",
+              "number": 3,
+              "title": "Dynamics",
+              "titleBn": "গতিবিদ্যা",
+              "topics": [
+                {
+                  "id": "phy-1-ch-3-t-1",
+                  "title": "Reference Frame, Position, Velocity & Acceleration Graphs",
+                  "titleBn": "প্রসঙ্গ কাঠামো এবং সরণ-বেগ-ত্বরণ লেখচিত্র"
+                },
+                {
+                  "id": "phy-1-ch-3-t-2",
+                  "title": "Equations of Uniformly Accelerated Linear Motion",
+                  "titleBn": "সুষম ত্বরণে রৈখিক গতির সমীকরণসমূহ"
+                },
+                {
+                  "id": "phy-1-ch-3-t-3",
+                  "title": "Projectile Motion: Range, Max Height & Trajectory",
+                  "titleBn": "প্রাসের গতি: পাল্লা, সর্বাধিক উচ্চতা ও গতিপথ"
+                },
+                {
+                  "id": "phy-1-ch-3-t-4",
+                  "title": "Uniform Circular Motion & Centripetal Acceleration",
+                  "titleBn": "সুষম বৃত্তাকার গতি ও কেন্দ্রমুখী ত্বরণ"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chemistry",
+      "name": "Chemistry",
+      "nameBn": "রসায়ন",
+      "code": "176",
+      "papers": [
+        {
+          "id": "chemistry-1st",
+          "subjectId": "chemistry",
+          "paperNumber": 1,
+          "title": "Chemistry 1st Paper",
+          "titleBn": "রসায়ন ১ম পত্র",
+          "code": "176",
+          "chapters": [
+            {
+              "id": "chem-1-ch-1",
+              "number": 1,
+              "title": "Safe Use of Laboratory",
+              "titleBn": "ল্যাবরেটরির নিরাপদ ব্যবহার",
+              "topics": [
+                {
+                  "id": "chem-1-ch-1-t-1",
+                  "title": "Lab Apron, Safety Goggles & Hazard Symbols",
+                  "titleBn": "ল্যাব পোশাক, নিরাপত্তা চশমা ও ঝুঁকিপূর্ণ চিহ্ন"
+                },
+                {
+                  "id": "chem-1-ch-1-t-2",
+                  "title": "Glassware Cleaning, Burette, Pipette & Analytical Balance",
+                  "titleBn": "কাচসামগ্রী পরিষ্কার, ব্যুরেট, পিপেট ও পল-বুঙ্গি নিক্তি"
+                },
+                {
+                  "id": "chem-1-ch-1-t-3",
+                  "title": "Semi-micro & Micro Analytical Methods",
+                  "titleBn": "সেমিমাইক্রো ও মাইক্রো বিশ্লেষণ পদ্ধতি"
+                },
+                {
+                  "id": "chem-1-ch-1-t-4",
+                  "title": "First Aid & Chemical Waste Disposal",
+                  "titleBn": "প্রাথমিক চিকিৎসা ও রাসায়নিক বর্জ্য অপসারণ"
+                }
+              ]
+            },
+            {
+              "id": "chem-1-ch-2",
+              "number": 2,
+              "title": "Qualitative Chemistry",
+              "titleBn": "গুণগত রসায়ন",
+              "topics": [
+                {
+                  "id": "chem-1-ch-2-t-1",
+                  "title": "Rutherford & Bohr Atomic Models and Spectral Series",
+                  "titleBn": "রাদারফোর্ড ও বোর পরমাণু মডেল এবং পারমাণবিক বর্ণালী"
+                },
+                {
+                  "id": "chem-1-ch-2-t-2",
+                  "title": "Quantum Numbers, Orbitals & Electronic Configuration",
+                  "titleBn": "কোয়ান্টাম সংখ্যা, অরবিটাল ও ইলেকট্রন বিন্যাস"
+                },
+                {
+                  "id": "chem-1-ch-2-t-3",
+                  "title": "Solubility, Solubility Product (Ksp) & Ionic Product (Kip)",
+                  "titleBn": "দ্রাব্যতা, দ্রাব্যতা গুণফল ও আয়নিক গুণফল"
+                },
+                {
+                  "id": "chem-1-ch-2-t-4",
+                  "title": "Common Ion Effect & Wet Test Identification of Ions",
+                  "titleBn": "সম-আয়ন প্রভাব ও সিক্ত পরীক্ষায় আয়ন শনাক্তকরণ"
+                },
+                {
+                  "id": "chem-1-ch-2-t-5",
+                  "title": "Chromatography, Crystallization & Solvent Extraction",
+                  "titleBn": "ক্রোমাটোগ্রাফি, কেলাসন ও দ্রাবক নিষ্কাশন"
+                }
+              ]
+            },
+            {
+              "id": "chem-1-ch-3",
+              "number": 3,
+              "title": "Periodic Properties and Chemical Bonding",
+              "titleBn": "মৌলের পর্যায়বৃত্ত ধর্ম ও রাসায়নিক বন্ধন",
+              "topics": [
+                {
+                  "id": "chem-1-ch-3-t-1",
+                  "title": "s, p, d, f Block Elements & Periodic Trends",
+                  "titleBn": "s, p, d, f ব্লক মৌল ও পর্যায়বৃত্ত ধর্ম"
+                },
+                {
+                  "id": "chem-1-ch-3-t-2",
+                  "title": "Ionization Energy, Electron Affinity & Electronegativity",
+                  "titleBn": "আয়নীকরণ শক্তি, ইলেকট্রন আসক্তি ও তড়িৎ ঋণাত্মকতা"
+                },
+                {
+                  "id": "chem-1-ch-3-t-3",
+                  "title": "Hybridization, VSEPR Theory & Molecular Geometry",
+                  "titleBn": "সংকরায়ণ, VSEPR তত্ত্ব ও অণুর আকৃতি"
+                },
+                {
+                  "id": "chem-1-ch-3-t-4",
+                  "title": "Fajan's Rule, Polarization & Hydrogen Bonding",
+                  "titleBn": "ফাজানের নীতি, পোলারায়ন ও হাইড্রোজেন বন্ধন"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
